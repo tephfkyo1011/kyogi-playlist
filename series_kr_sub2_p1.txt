@@ -5,7 +5,7 @@
   "groups": [
     {
       "name": "Vagabond (2019)",
-      "info": "EP 1",
+      "info": "EP 2",
       "image": "https://www.123-hdc.com/wp-content/uploads/2019/11/Vagabond-2019-250x350.png",
       "stations": [
         {
@@ -13,6 +13,14 @@
           "info": "ซับไทย",
           "image": "https://www.123-hdc.com/wp-content/uploads/2019/11/Vagabond-2019-250x350.png",
           "url": "https://main.24playerhd.com/m3u8/6bccbb091267ce81454ed33d/6bccbb091267ce81454ed33d438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2019/11/Vagabond-2019-250x350.png",
+          "url": "https://main.24playerhd.com/m3u8/cdc10fdc03a752f5596235a1/cdc10fdc03a752f5596235a1438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdc.com"
         }
