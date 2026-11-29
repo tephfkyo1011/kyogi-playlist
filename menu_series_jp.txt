@@ -9,6 +9,13 @@
       "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/Extraordinary-Attorney-Minami-2026-%E0%B8%A1%E0%B8%B4%E0%B8%99%E0%B8%B2%E0%B8%A1%E0%B8%B4-%E0%B8%97%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%AD%E0%B8%B1%E0%B8%88%E0%B8%89%E0%B8%A3%E0%B8%B4%E0%B8%A2%E0%B8%B0-300x450.jpg",
       "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/series_jp_sub1_p1.txt",
       "import": false
+    },
+    {
+      "name": "📂 ปี 2025",
+      "info": "1 เรื่อง",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRppN-qfXk2lVnEdH-lIj9xXZ_GV6CY4Cc1EDtZSIJgSQ&s=10",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/series_jp_sub2_p1.txt",
+      "import": false
     }
   ]
 }
