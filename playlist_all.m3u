@@ -1827,6 +1827,9 @@ https://test1.ok-720.com/api/stream/d0b80878587a2a0cb42bcd94df1dacca39ac5e40d031
 #EXTINF:-1 tvg-name="Dr.Ashura (2025) หัตถ์อาชูระ - ตอนที่ 10 [พากย์ไทย]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRppN-qfXk2lVnEdH-lIj9xXZ_GV6CY4Cc1EDtZSIJgSQ&s=10" group-title="🇯🇵 ซีรีส์ญี่ปุ่น - ปี 2025",Dr.Ashura (2025) หัตถ์อาชูระ - ตอนที่ 10 [พากย์ไทย]
 #EXTVLCOPT:http-referrer=https://myserieshd.com/
 https://test1.ok-720.com/api/stream/82b8082b097b2a09e3299fc2df43f79a3ffb5110da61634f016d5f07fe56af80/playerlist.m3u8?token=cecb3f383295787b88f8f42e8f8961898e734d2af48dad21908e59ba2a7dd38f&expires=1795926954&parent=myserieshd.com&sid=735b2495
+#EXTINF:-1 tvg-name="Final Table (2026) สงครามนักปรุง - ตอนที่ 12 [ซับไทย]" tvg-logo="https://www.123-hdc.com/wp-content/uploads/2026/10/Final-Table-2026-%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9B%E0%B8%A3%E0%B8%B8%E0%B8%87-300x450.jpg" group-title="🇰🇷 ซีรีส์เกาหลี - ปี 2026",Final Table (2026) สงครามนักปรุง - ตอนที่ 12 [ซับไทย]
+#EXTVLCOPT:http-referrer=https://www.123-hdc.com
+https://main.24playerhd.com/m3u8/12b517589782fcff9973a45c/12b517589782fcff9973a45c438.m3u8
 #EXTINF:-1 tvg-name="CH5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/TATV5_Logo_HD.png" group-title="📺 Digital TV - ฟรีทีวีดิจิทัล",CH5
 https://nodelive.thaitv5hd.com/hls/tv5hdlive-for-thaitv5hdcom/stream_1.m3u8
 #EXTINF:-1 tvg-name="McotHD" tvg-logo="https://i.postimg.cc/8cpTGLZf/IMG-2397.png" group-title="📺 Digital TV - ฟรีทีวีดิจิทัล",McotHD
