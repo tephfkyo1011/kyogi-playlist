@@ -1803,6 +1803,9 @@ https://test1.ok-720.com/api/stream/81bc03780d7b2e5db72bc09cd543a59b6ef95042df30
 #EXTINF:-1 tvg-name="Dr.Ashura (2025) หัตถ์อาชูระ - ตอนที่ 2 [พากย์ไทย]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRppN-qfXk2lVnEdH-lIj9xXZ_GV6CY4Cc1EDtZSIJgSQ&s=10" group-title="🇯🇵 ซีรีส์ญี่ปุ่น - ปี 2025",Dr.Ashura (2025) หัตถ์อาชูระ - ตอนที่ 2 [พากย์ไทย]
 #EXTVLCOPT:http-referrer=https://myserieshd.com/
 https://test1.ok-720.com/api/stream/d7bd59780d2c7659b128ccc0d647a6c93efc0345da31351a5f6f0e5af953ab88/playerlist.m3u8?token=9636ede59670341b06a7d42ce9f0be4ac8a5ed8f342213a12fac62dd49bebf41&expires=1795926672&parent=myserieshd.com&sid=735b2495
+#EXTINF:-1 tvg-name="Dr.Ashura (2025) หัตถ์อาชูระ - ตอนที่ 3 [พากย์ไทย]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRppN-qfXk2lVnEdH-lIj9xXZ_GV6CY4Cc1EDtZSIJgSQ&s=10" group-title="🇯🇵 ซีรีส์ญี่ปุ่น - ปี 2025",Dr.Ashura (2025) หัตถ์อาชูระ - ตอนที่ 3 [พากย์ไทย]
+#EXTVLCOPT:http-referrer=https://myserieshd.com/
+https://test1.ok-720.com/api/stream/d0bb0a7f0a7c2908e07b98c68640a0cb3cfb03468f67601d013c0a0fac53f98b/playerlist.m3u8?token=e4b8646150a6a4fb09238d8e4103c1f8245894adc13960886909b23dd3ab4783&expires=1795926750&parent=myserieshd.com&sid=735b2495
 #EXTINF:-1 tvg-name="CH5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/TATV5_Logo_HD.png" group-title="📺 Digital TV - ฟรีทีวีดิจิทัล",CH5
 https://nodelive.thaitv5hd.com/hls/tv5hdlive-for-thaitv5hdcom/stream_1.m3u8
 #EXTINF:-1 tvg-name="McotHD" tvg-logo="https://i.postimg.cc/8cpTGLZf/IMG-2397.png" group-title="📺 Digital TV - ฟรีทีวีดิจิทัล",McotHD
