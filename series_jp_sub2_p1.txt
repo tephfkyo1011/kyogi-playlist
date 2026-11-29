@@ -5,7 +5,7 @@
   "groups": [
     {
       "name": "Dr.Ashura (2025) หัตถ์อาชูระ",
-      "info": "EP 5",
+      "info": "EP 6",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRppN-qfXk2lVnEdH-lIj9xXZ_GV6CY4Cc1EDtZSIJgSQ&s=10",
       "stations": [
         {
@@ -45,6 +45,14 @@
           "info": "พากย์ไทย",
           "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRppN-qfXk2lVnEdH-lIj9xXZ_GV6CY4Cc1EDtZSIJgSQ&s=10",
           "url": "https://test1.ok-720.com/api/stream/d4ec587a0a7b775cb42cccc5831da49a6bab56458d67644f543c5b07f855f9d8/playerlist.m3u8?token=994c7322241da622c8ab7409e804e44fce9f784e04d5a55c91b8cd31ecfb0528&expires=1795926804&parent=myserieshd.com&sid=735b2495",
+          "playInNatPlayer": "true",
+          "referer": "https://myserieshd.com/"
+        },
+        {
+          "name": "ตอนที่ 6",
+          "info": "พากย์ไทย",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRppN-qfXk2lVnEdH-lIj9xXZ_GV6CY4Cc1EDtZSIJgSQ&s=10",
+          "url": "https://test1.ok-720.com/api/stream/d2b103755e2c2c5ee627c093831da6cb6baa561788373018033e545daa5da888/playerlist.m3u8?token=f25fcc6ee9b8d3b2f115d746d50ed23cd193ff6b5650e5171e8f72252e49af69&expires=1795926853&parent=myserieshd.com&sid=735b2495",
           "playInNatPlayer": "true",
           "referer": "https://myserieshd.com/"
         }
