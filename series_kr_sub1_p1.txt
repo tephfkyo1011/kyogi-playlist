@@ -324,7 +324,7 @@
     },
     {
       "name": "100 Days of Deception (2026) 100 วันปฏิบัติการลวง",
-      "info": "EP 15",
+      "info": "EP 16",
       "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
       "stations": [
         {
@@ -430,6 +430,14 @@
           "info": "ซับไทย",
           "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
           "url": "https://main.24playerhd.com/m3u8/ee0f283e1b6d0b8bc1b7cee3/ee0f283e1b6d0b8bc1b7cee3438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com/"
+        },
+        {
+          "name": "ตอนที่ 16",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/m3u8/82adbd90ffccc26e3fd7889f/82adbd90ffccc26e3fd7889f438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdc.com/"
         }
