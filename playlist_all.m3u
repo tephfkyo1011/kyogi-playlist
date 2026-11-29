@@ -1797,6 +1797,9 @@ https://main.24playerhd.com/m3u8/b2bd7d2270eba4deed658ad1/b2bd7d2270eba4deed658a
 #EXTINF:-1 tvg-name="The Perfect Lie (2026) รักซ่อนลวง - ตอนที่ 10 [ซับไทย]" tvg-logo="https://www.123-hdc.com/wp-content/uploads/2026/10/The-Perfect-Lie-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-300x450.jpg" group-title="🇰🇷 ซีรีส์เกาหลี - ปี 2026",The Perfect Lie (2026) รักซ่อนลวง - ตอนที่ 10 [ซับไทย]
 #EXTVLCOPT:http-referrer=https://www.123-hdc.com
 https://main.24playerhd.com/m3u8/3c57e8b42e4f9b793eaf22e3/3c57e8b42e4f9b793eaf22e3438.m3u8
+#EXTINF:-1 tvg-name="Dr.Ashura (2025) หัตถ์อาชูระ - ตอนที่ 1 [พากย์ไทย]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRppN-qfXk2lVnEdH-lIj9xXZ_GV6CY4Cc1EDtZSIJgSQ&s=10" group-title="🇯🇵 ซีรีส์ญี่ปุ่น - ปี 2025",Dr.Ashura (2025) หัตถ์อาชูระ - ตอนที่ 1 [พากย์ไทย]
+#EXTVLCOPT:http-referrer=https://myserieshd.com/
+https://test1.ok-720.com/api/stream/81bc03780d7b2e5db72bc09cd543a59b6ef95042df30661e04365b0cab50fe89/playerlist.m3u8?token=2fb0d6c6eddf847cd7de50d8cf436b21f6f9fa535d4d96e07a536d2d31f41457&expires=1795926598&parent=myserieshd.com&sid=735b2495
 #EXTINF:-1 tvg-name="CH5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/TATV5_Logo_HD.png" group-title="📺 Digital TV - ฟรีทีวีดิจิทัล",CH5
 https://nodelive.thaitv5hd.com/hls/tv5hdlive-for-thaitv5hdcom/stream_1.m3u8
 #EXTINF:-1 tvg-name="McotHD" tvg-logo="https://i.postimg.cc/8cpTGLZf/IMG-2397.png" group-title="📺 Digital TV - ฟรีทีวีดิจิทัล",McotHD
