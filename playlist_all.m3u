@@ -1869,6 +1869,9 @@ https://main.24playerhd.com/m3u8/69abb17a27b1858cd3c77083/69abb17a27b1858cd3c770
 #EXTINF:-1 tvg-name="Vagabond (2019) - ตอนที่ 10 [ซับไทย]" tvg-logo="https://www.123-hdc.com/wp-content/uploads/2019/11/Vagabond-2019-250x350.png" group-title="🇰🇷 ซีรีส์เกาหลี - รวมทั้งหมด",Vagabond (2019) - ตอนที่ 10 [ซับไทย]
 #EXTVLCOPT:http-referrer=https://www.123-hdc.com
 https://main.24playerhd.com/m3u8/030d7142051c91e6f64c4ff1/030d7142051c91e6f64c4ff1438.m3u8
+#EXTINF:-1 tvg-name="Vagabond (2019) - ตอนที่ 11 [ซับไทย]" tvg-logo="https://www.123-hdc.com/wp-content/uploads/2019/11/Vagabond-2019-250x350.png" group-title="🇰🇷 ซีรีส์เกาหลี - รวมทั้งหมด",Vagabond (2019) - ตอนที่ 11 [ซับไทย]
+#EXTVLCOPT:http-referrer=https://www.123-hdc.com
+https://main.24playerhd.com/m3u8/cb4c00fb82d4bd91fee34bba/cb4c00fb82d4bd91fee34bba438.m3u8
 #EXTINF:-1 tvg-name="CH5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/TATV5_Logo_HD.png" group-title="📺 Digital TV - ฟรีทีวีดิจิทัล",CH5
 https://nodelive.thaitv5hd.com/hls/tv5hdlive-for-thaitv5hdcom/stream_1.m3u8
 #EXTINF:-1 tvg-name="McotHD" tvg-logo="https://i.postimg.cc/8cpTGLZf/IMG-2397.png" group-title="📺 Digital TV - ฟรีทีวีดิจิทัล",McotHD
