@@ -5,7 +5,7 @@
   "groups": [
     {
       "name": "Vagabond (2019)",
-      "info": "EP 13",
+      "info": "EP 14",
       "image": "https://www.123-hdc.com/wp-content/uploads/2019/11/Vagabond-2019-250x350.png",
       "stations": [
         {
@@ -109,6 +109,14 @@
           "info": "ซับไทย",
           "image": "https://www.123-hdc.com/wp-content/uploads/2019/11/Vagabond-2019-250x350.png",
           "url": "https://main.24playerhd.com/m3u8/10835479b0324f83f4c8254a/10835479b0324f83f4c8254a438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.serieday-z.com/"
+        },
+        {
+          "name": "ตอนที่ 14",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2019/11/Vagabond-2019-250x350.png",
+          "url": "https://main.24playerhd.com/m3u8/4567cd1bebf7f178848471aa/4567cd1bebf7f178848471aa438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.serieday-z.com/"
         }
