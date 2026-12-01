@@ -5,7 +5,7 @@
   "groups": [
     {
       "name": "Vagabond (2019)",
-      "info": "EP 15",
+      "info": "EP 16 END",
       "image": "https://www.123-hdc.com/wp-content/uploads/2019/11/Vagabond-2019-250x350.png",
       "stations": [
         {
@@ -125,6 +125,14 @@
           "info": "ซับไทย",
           "image": "https://www.123-hdc.com/wp-content/uploads/2019/11/Vagabond-2019-250x350.png",
           "url": "https://main.24playerhd.com/m3u8/4c8e64c2570ebf45fd620b9d/4c8e64c2570ebf45fd620b9d438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.serieday-z.com/"
+        },
+        {
+          "name": "ตอนที่ 16 END",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2019/11/Vagabond-2019-250x350.png",
+          "url": "https://main.24playerhd.com/m3u8/edb73c878e06612ae789a6c2/edb73c878e06612ae789a6c2438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.serieday-z.com/"
         }
