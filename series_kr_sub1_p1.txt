@@ -229,7 +229,7 @@
     },
     {
       "name": "Final Table (2026) สงครามนักปรุง",
-      "info": "EP 12",
+      "info": "EP 12 END",
       "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/Final-Table-2026-%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9B%E0%B8%A3%E0%B8%B8%E0%B8%87-300x450.jpg",
       "stations": [
         {
