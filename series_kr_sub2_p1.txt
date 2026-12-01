@@ -5,7 +5,7 @@
   "groups": [
     {
       "name": "Vagabond (2019)",
-      "info": "EP 22 END",
+      "info": "EP 23 END",
       "image": "https://www.123-hdc.com/wp-content/uploads/2019/11/Vagabond-2019-250x350.png",
       "stations": [
         {
@@ -181,6 +181,14 @@
           "info": "พากย์ไทย",
           "image": "https://www.123-hdc.com/wp-content/uploads/2019/11/Vagabond-2019-250x350.png",
           "url": "https://main.24playerhd.com/m3u8/37d276c1463b46a4a9953238/37d276c1463b46a4a9953238438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 8",
+          "info": "พากย์ไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2019/11/Vagabond-2019-250x350.png",
+          "url": "https://main.24playerhd.com/m3u8/0150cc9ee27a5c6ccf15f9a7/0150cc9ee27a5c6ccf15f9a7438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdc.com"
         }
