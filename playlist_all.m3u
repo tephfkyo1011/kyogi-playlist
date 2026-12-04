@@ -1945,6 +1945,9 @@ https://vdohls.com/sNPdV_FM-UDjm/video.m3u8
 #EXTVLCOPT:http-referrer=https://www.123-hdr.com/
 #EXTVLCOPT:http-user-agent=https://main.24playerhd.com/m3u8/98ee0d5b75b4d5de6f69eed2/98ee0d5b75b4d5de6f69eed2438.m3u8
 https://main.24playerhd.com/m3u8/d1701e29e3d05b6d04af6a72/d1701e29e3d05b6d04af6a72438.m3u8
+#EXTINF:-1 tvg-name="What a Boss Wants (2026) - ตอนที่ 8 [ซับไทย]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT783Ls2q1KYcQvELDljx0byUGXaIhjxShazhabdjG7gA&s=10" group-title="🇰🇷 ซีรีส์เกาหลี - ปี 2026",What a Boss Wants (2026) - ตอนที่ 8 [ซับไทย]
+#EXTVLCOPT:http-referrer=https://www.123-hdr.com/
+https://main.24playerhd.com/m3u8/57a56ba6ffa9e7fdec4a790e/57a56ba6ffa9e7fdec4a790e438.m3u8
 #EXTINF:-1 tvg-name="CH5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/TATV5_Logo_HD.png" group-title="📺 Digital TV - ฟรีทีวีดิจิทัล",CH5
 https://nodelive.thaitv5hd.com/hls/tv5hdlive-for-thaitv5hdcom/stream_1.m3u8
 #EXTINF:-1 tvg-name="McotHD" tvg-logo="https://i.postimg.cc/8cpTGLZf/IMG-2397.png" group-title="📺 Digital TV - ฟรีทีวีดิจิทัล",McotHD
