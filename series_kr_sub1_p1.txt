@@ -625,7 +625,7 @@
     },
     {
       "name": "Good Partner 2 (2026) คู่หูทนายตัวแม่ 2",
-      "info": "EP 4",
+      "info": "EP 5",
       "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/Good-Partner-2-2026-%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%AB%E0%B8%B9%E0%B8%97%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B9%81%E0%B8%A1%E0%B9%88-2-300x450.jpg",
       "stations": [
         {
@@ -657,6 +657,14 @@
           "info": "ซับไทย",
           "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/Good-Partner-2-2026-%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%AB%E0%B8%B9%E0%B8%97%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B9%81%E0%B8%A1%E0%B9%88-2-300x450.jpg",
           "url": "https://main.24playerhd.com/m3u8/a6b410e477e96b2bc5abda83/a6b410e477e96b2bc5abda83438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/Good-Partner-2-2026-%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%AB%E0%B8%B9%E0%B8%97%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B9%81%E0%B8%A1%E0%B9%88-2-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/be4f34268d19690c40dc3970/be4f34268d19690c40dc3970438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdc.com"
         }
