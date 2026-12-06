@@ -2041,6 +2041,9 @@ https://main.24playerhd.com/m3u8/0150cc9ee27a5c6ccf15f9a7/0150cc9ee27a5c6ccf15f9
 #EXTINF:-1 tvg-name="Vagabond (2019) - ตอนที่ 2 [พากย์ไทย]" tvg-logo="https://www.123-hdr.com/wp-content/uploads/2019/11/Vagabond-2019-250x350.png" group-title="🇰🇷 ซีรีส์เกาหลี - รวมทั้งหมด",Vagabond (2019) - ตอนที่ 2 [พากย์ไทย]
 #EXTVLCOPT:http-referrer=https://www.123-hdr.com/
 https://main.24playerhd.com/m3u8/e3ebaea17288265ae29f3dbf/e3ebaea17288265ae29f3dbf438.m3u8
+#EXTINF:-1 tvg-name="Crash Landing On You (2019) ปักหมุดรักฉุกเฉิน - ตอนที่ 1 [ซับไทย]" tvg-logo="https://www.123-hdr.com/wp-content/uploads/2020/01/Crash-Landing-On-You-2019-%E0%B8%9B%E0%B8%B1%E0%B8%81%E0%B8%AB%E0%B8%A1%E0%B8%B8%E0%B8%94%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%89%E0%B8%B8%E0%B8%81%E0%B9%80%E0%B8%89%E0%B8%B4%E0%B8%99-1-250x350.png" group-title="🇰🇷 ซีรีส์เกาหลี - รวมทั้งหมด",Crash Landing On You (2019) ปักหมุดรักฉุกเฉิน - ตอนที่ 1 [ซับไทย]
+#EXTVLCOPT:http-referrer=https://www.123-hdr.com/
+https://hot.24playerhd.com/ioshls/bf9330cb41ca8ce256c97cdf069195a2/bf9330cb41ca8ce256c97cdf069195a2.m3u8
 #EXTINF:-1 tvg-name="CH5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/TATV5_Logo_HD.png" group-title="📺 Digital TV - ฟรีทีวีดิจิทัล",CH5
 https://nodelive.thaitv5hd.com/hls/tv5hdlive-for-thaitv5hdcom/stream_1.m3u8
 #EXTINF:-1 tvg-name="McotHD" tvg-logo="https://i.postimg.cc/8cpTGLZf/IMG-2397.png" group-title="📺 Digital TV - ฟรีทีวีดิจิทัล",McotHD
