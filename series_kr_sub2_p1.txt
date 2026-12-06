@@ -411,7 +411,7 @@
     },
     {
       "name": "Crash Landing On You (2019) ปักหมุดรักฉุกเฉิน",
-      "info": "EP 11",
+      "info": "EP 12",
       "image": "https://www.123-hdr.com/wp-content/uploads/2020/01/Crash-Landing-On-You-2019-%E0%B8%9B%E0%B8%B1%E0%B8%81%E0%B8%AB%E0%B8%A1%E0%B8%B8%E0%B8%94%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%89%E0%B8%B8%E0%B8%81%E0%B9%80%E0%B8%89%E0%B8%B4%E0%B8%99-1-250x350.png",
       "stations": [
         {
@@ -502,6 +502,15 @@
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2020/01/Crash-Landing-On-You-2019-%E0%B8%9B%E0%B8%B1%E0%B8%81%E0%B8%AB%E0%B8%A1%E0%B8%B8%E0%B8%94%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%89%E0%B8%B8%E0%B8%81%E0%B9%80%E0%B8%89%E0%B8%B4%E0%B8%99-1-250x350.png",
           "url": "https://ok.ru/videoembed/2090517924569?autoplay=1",
+          "embed": "true",
+          "referer": "https://ok.ru/",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
+        },
+        {
+          "name": "ตอนที่ 12",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2020/01/Crash-Landing-On-You-2019-%E0%B8%9B%E0%B8%B1%E0%B8%81%E0%B8%AB%E0%B8%A1%E0%B8%B8%E0%B8%94%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%89%E0%B8%B8%E0%B8%81%E0%B9%80%E0%B8%89%E0%B8%B4%E0%B8%99-1-250x350.png",
+          "url": "https://ok.ru/videoembed/2090517990105?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
