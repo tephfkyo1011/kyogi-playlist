@@ -411,7 +411,7 @@
     },
     {
       "name": "Crash Landing On You (2019) ปักหมุดรักฉุกเฉิน",
-      "info": "EP 6",
+      "info": "EP 7",
       "image": "https://www.123-hdr.com/wp-content/uploads/2020/01/Crash-Landing-On-You-2019-%E0%B8%9B%E0%B8%B1%E0%B8%81%E0%B8%AB%E0%B8%A1%E0%B8%B8%E0%B8%94%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%89%E0%B8%B8%E0%B8%81%E0%B9%80%E0%B8%89%E0%B8%B4%E0%B8%99-1-250x350.png",
       "stations": [
         {
@@ -459,6 +459,14 @@
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2020/01/Crash-Landing-On-You-2019-%E0%B8%9B%E0%B8%B1%E0%B8%81%E0%B8%AB%E0%B8%A1%E0%B8%B8%E0%B8%94%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%89%E0%B8%B8%E0%B8%81%E0%B9%80%E0%B8%89%E0%B8%B4%E0%B8%99-1-250x350.png",
           "url": "https://hot.24playerhd.com/ioshls/1958240f75a276285e5ccd3a017dda55/1958240f75a276285e5ccd3a017dda55.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdr.com/"
+        },
+        {
+          "name": "ตอนที่ 7",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2020/01/Crash-Landing-On-You-2019-%E0%B8%9B%E0%B8%B1%E0%B8%81%E0%B8%AB%E0%B8%A1%E0%B8%B8%E0%B8%94%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%89%E0%B8%B8%E0%B8%81%E0%B9%80%E0%B8%89%E0%B8%B4%E0%B8%99-1-250x350.png",
+          "url": "https://main.24playerhd.com/m3u8/b7d0b14606a4cfadaf6b5238/b7d0b14606a4cfadaf6b5238168.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         }
