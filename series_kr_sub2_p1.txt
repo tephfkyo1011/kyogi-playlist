@@ -268,7 +268,7 @@
     },
     {
       "name": "Doctor Slump (2024) หัวใจหมอไม่มอดไหม้",
-      "info": "EP 11",
+      "info": "EP 12",
       "image": "https://www.123-hdr.com/wp-content/uploads/2024/01/Doctor-Slump-2024-300x450.jpg",
       "stations": [
         {
@@ -356,6 +356,14 @@
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2024/01/Doctor-Slump-2024-300x450.jpg",
           "url": "https://main.24playerhd.com/m3u8/b40e6b4f9076d09afb6e6676/b40e6b4f9076d09afb6e6676168.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 12",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2024/01/Doctor-Slump-2024-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/e7a0d649bdfb69fa889c2736/e7a0d649bdfb69fa889c2736168.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdc.com"
         }
