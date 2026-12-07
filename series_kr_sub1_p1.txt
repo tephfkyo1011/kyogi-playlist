@@ -862,7 +862,7 @@
     },
     {
       "name": "Oh My Guard (2026) นี่ฉันอยากมีบอดี้การ์ดหรือนี่",
-      "info": "EP 13",
+      "info": "EP 14",
       "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/Oh-My-Guard-2026-300x450.jpg",
       "stations": [
         {
@@ -966,6 +966,14 @@
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/10/Oh-My-Guard-2026-300x450.jpg",
           "url": "https://main.24playerhd.com/m3u8/9d2e6e2efe3a540a9dfe9771/9d2e6e2efe3a540a9dfe9771438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 14",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2026/10/Oh-My-Guard-2026-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/059e62888f5ff4007505fd64/059e62888f5ff4007505fd64438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdc.com"
         }
