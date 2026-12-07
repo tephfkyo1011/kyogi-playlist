@@ -1043,7 +1043,7 @@
     },
     {
       "name": "Gift (2026) ของขวัญ",
-      "info": "EP 1",
+      "info": "EP 2",
       "image": "https://www.123-hdr.com/wp-content/uploads/2026/12/Gift-2026-%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%82%E0%B8%A7%E0%B8%B1%E0%B8%8D-300x450.jpg",
       "stations": [
         {
@@ -1051,6 +1051,14 @@
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/12/Gift-2026-%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%82%E0%B8%A7%E0%B8%B1%E0%B8%8D-300x450.jpg",
           "url": "https://main.24playerhd.com/m3u8/5567cc8fa8ff744c34fb5c01/5567cc8fa8ff744c34fb5c01438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2026/12/Gift-2026-%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%82%E0%B8%A7%E0%B8%B1%E0%B8%8D-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/d49c1a816dc1ac6234780d4b/d49c1a816dc1ac6234780d4b438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdc.com"
         }
