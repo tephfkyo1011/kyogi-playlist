@@ -469,7 +469,7 @@
     },
     {
       "name": "What a Boss Wants (2026)",
-      "info": "EP 8",
+      "info": "EP 9",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT783Ls2q1KYcQvELDljx0byUGXaIhjxShazhabdjG7gA&s=10",
       "stations": [
         {
@@ -537,6 +537,15 @@
           "url": "https://main.24playerhd.com/m3u8/57a56ba6ffa9e7fdec4a790e/57a56ba6ffa9e7fdec4a790e438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
+        },
+        {
+          "name": "ตอนที่ 9",
+          "info": "ซับไทย",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT783Ls2q1KYcQvELDljx0byUGXaIhjxShazhabdjG7gA&s=10",
+          "url": "https://main.24playerhd.com/m3u8/30488e3608bcbfe36512d642/30488e3608bcbfe36512d642438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdr.com/",
+          "userAgent": "https://main.24playerhd.com/m3u8/98ee0d5b75b4d5de6f69eed2/98ee0d5b75b4d5de6f69eed2438.m3u8"
         }
       ]
     },
