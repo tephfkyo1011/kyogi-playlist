@@ -981,7 +981,7 @@
     },
     {
       "name": "Nine to Six (2026) เมื่อหัวใจเริ่มทำงาน",
-      "info": "EP 4",
+      "info": "EP 5",
       "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/Nine-to-Six-2026-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%97%E0%B8%B3%E0%B8%87%E0%B8%B2%E0%B8%99-300x450.jpg",
       "stations": [
         {
@@ -1013,6 +1013,14 @@
           "info": "ซับไทย",
           "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgxA2HY0ltZaeQ9WmqQ4tYunECsW3eNTBR3M0pfvAJ1g&s=10",
           "url": "https://main.24playerhd.com/m3u8/fef7425d5a45e75ff00c10a5/fef7425d5a45e75ff00c10a5438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdr.com/"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "ซับไทย",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgxA2HY0ltZaeQ9WmqQ4tYunECsW3eNTBR3M0pfvAJ1g&s=10",
+          "url": "https://main.24playerhd.com/m3u8/8801fc6920418c569846b490/8801fc6920418c569846b490438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         }
