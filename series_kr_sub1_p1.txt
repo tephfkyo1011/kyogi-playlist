@@ -92,7 +92,7 @@
     },
     {
       "name": "Crash 2 Fury Road (2026) หน่วยจราจรปราบทรชน 2",
-      "info": "EP 6",
+      "info": "EP 8",
       "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/Crash-2-Fury-Road-2026-%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%88%E0%B8%A3%E0%B8%B2%E0%B8%88%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%9A%E0%B8%97%E0%B8%A3%E0%B8%8A%E0%B8%99-2-300x450.jpg",
       "stations": [
         {
@@ -139,6 +139,22 @@
           "info": "ซับไทย",
           "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8-rygZA-LMuXfGw71GKyTT4TeRwxdHlKA8ZLFCKF_3g&s=10",
           "url": "https://main.24playerhd.com/m3u8/8dd24087fc80e74bacb9e50e/8dd24087fc80e74bacb9e50e438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 7",
+          "info": "ซับไทย",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8-rygZA-LMuXfGw71GKyTT4TeRwxdHlKA8ZLFCKF_3g&s=10",
+          "url": "https://main.24playerhd.com/m3u8/b901fb12ba39cd1142b44cca/b901fb12ba39cd1142b44cca438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 7",
+          "info": "ซับไทย",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8-rygZA-LMuXfGw71GKyTT4TeRwxdHlKA8ZLFCKF_3g&s=10",
+          "url": "https://main.24playerhd.com/m3u8/b901fb12ba39cd1142b44cca/b901fb12ba39cd1142b44cca438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdc.com"
         }
