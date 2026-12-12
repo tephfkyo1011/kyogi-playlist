@@ -1,7 +1,7 @@
 {
   "name": "🇰🇷 ซีรีส์เกาหลี - รวมทั้งหมด",
   "author": "KYO GI",
-  "image": "https://flagcdn.com/w320/kr.png",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV5ZLJ1IZhVjUfFrCIRbyTKMew4Om4unKCkqnLk5scIg&s=10",
   "groups": [
     {
       "name": "Vagabond (2019)",
