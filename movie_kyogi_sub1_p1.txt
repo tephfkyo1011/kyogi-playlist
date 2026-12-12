@@ -1,7 +1,7 @@
 {
   "name": "🎬 หนังคัดพิเศษ BY KYO GI - หนังปี 2026",
   "author": "KYO GI",
-  "image": "https://drive.google.com/thumbnail?id=1j41K48G6PMxzzFWaJOW7yRXtmAwofMNN&sz=w1000",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTslE3J-r03iach1nSRWQXwkX2MsnsK6UbrdnEHGzn_sA&s=10",
   "stations": [
     {
       "name": "Overacting (2026) แก๊งโอเวอร์",
