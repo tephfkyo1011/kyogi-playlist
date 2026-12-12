@@ -13,7 +13,7 @@
     {
       "name": "🍀SERIES By KYO GI🍀",
       "author": "KYO GI",
-      "image": "https://i.okcdn.ru/i?r=CFtAm_VFBkioSGBqh1Ia6QeyowpIB8Lwus50YlD2WPvS370ZJrxEl--7LT0zxff8yaxpVXyatLr3qPI8-gHs8Jpjg6sfRsh6RpruNISxl0mARYmG2mRZeBaMg7wAAAAp&dpr=2",
+      "image": "https://drive.google.com/file/d/1j41K48G6PMxzzFWaJOW7yRXtmAwofMNN/view?usp=sharing",
       "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/02.series.txt",
       "import": false
     },
