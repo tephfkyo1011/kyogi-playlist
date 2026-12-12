@@ -1,7 +1,7 @@
 {
   "name": "🇹🇭 ซีรีส์ไทย - เป็นต่อ",
   "author": "KYO GI",
-  "image": "https://flagcdn.com/w320/th.png",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHtXMWNNwng8XZ-aTVSnobVnMmzOFab1chyZIPetQnHw&s",
   "groups": [
     {
       "name": "เป็นต่อ 2022",
