@@ -238,9 +238,10 @@
         {
           "name": "The Fast And Furious Fast & Furious Hobbs & Shaw (2019) เร็ว…แรงทะลุนรก ฮ็อบส์ & ชอว์",
           "info": "พากย์ไทย",
-          "image": "https://img.inwiptv.net/postor/20191113070713fast--furious-presents-hobbs--shaw-5d08dc7011654.jpg",
-          "url": "https://m1free.inwstream.com:1936/movie3/Fast_And_Furious_Presents_Hobbs_And_Shaw_2019/Fast_and_Furious_Presents_Hobbs_and_Shaw_2019_TH_1080p.mp4/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9NS8zLzIwMjUgOTowNjo1NyBBTSZoYXNoX3ZhbHVlPWVDSlhEYXdPcHpwWlUyY2hCOURqaWc9PSZ2YWxpZG1pbnV0ZXM9NQ==",
-          "playInNatPlayer": "true"
+          "image": "https://www.24-hdr.com/wp-content/uploads/2022/08/Fast-And-Furious-Hobbs-And-Shaw-2019-%E0%B9%80%E0%B8%A3%E0%B9%87%E0%B8%A7%E0%B9%81%E0%B8%A3%E0%B8%87%E0%B8%97%E0%B8%B0%E0%B8%A5%E0%B8%B8%E0%B8%99%E0%B8%A3%E0%B8%81-%E0%B8%AE%E0%B9%87%E0%B8%AD%E0%B8%9A%E0%B8%AA%E0%B9%8C-%E0%B8%8A%E0%B8%AD%E0%B8%A7%E0%B9%8C-187x269.jpg",
+          "url": "https://main.24playerhd.com/m3u8/87e948cef5e2d518d217209f/87e948cef5e2d518d217209f438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.24-hdr.com/"
         }
       ]
     },
