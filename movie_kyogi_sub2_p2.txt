@@ -1,7 +1,7 @@
 {
   "name": "🎬 หนังคัดพิเศษ BY KYO GI - หนังภาคต่อ (หน้า 2)",
   "author": "KYO GI",
-  "image": "https://drive.google.com/thumbnail?id=1j41K48G6PMxzzFWaJOW7yRXtmAwofMNN&sz=w1000",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG9xOkvAX3Cbqz1LVqFtRHzZlSCumq6twMZ7taG-qIaw&s=10",
   "groups": [
     {
       "name": "Black Panther แบล็ค แพนเธอร์",
