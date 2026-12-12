@@ -213,7 +213,7 @@
         },
         {
           "name": "The Fast And Furious ภาค 8",
-          "info": "ปกติ",
+          "info": "พากย์ไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2019/11/Fast-And-Furious-8-2017-%E0%B9%80%E0%B8%A3%E0%B9%87%E0%B8%A7%E0%B9%81%E0%B8%A3%E0%B8%87%E0%B8%97%E0%B8%B0%E0%B8%A5%E0%B8%B8%E0%B8%99%E0%B8%A3%E0%B8%81-8-250x350.png",
           "url": "https://main.24playerhd.com/m3u8/c0a245a0d69a4472ba5cbea2/c0a245a0d69a4472ba5cbea2438.m3u8",
           "playInNatPlayer": "true",
