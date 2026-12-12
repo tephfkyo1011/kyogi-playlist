@@ -1,7 +1,7 @@
 {
   "name": "🇰🇷 ซีรีส์เกาหลี - ปี 2026",
   "author": "KYO GI",
-  "image": "https://flagcdn.com/w320/kr.png",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI24IEE0J2esWOus04A7uTXEYV-ZXta9vJWx15V-DKNw&s=10",
   "groups": [
     {
       "name": "The Remarried Empress (2026) การแต่งงานครั้งใหม่ของจักรพรรดินี",
@@ -171,89 +171,89 @@
     {
       "name": "Doctor X: Mafia in White (2026) ด็อกเตอร์เอ็กซ์",
       "info": "EP 12 END",
-      "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Doctor-X-Mafia-in-White-2026-ด็อกเตอร์เอ็กซ์-187x269.jpg",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOl_GjE66NxmYfqeSFQfV-T1JOYdcuEFOarYMoZAAAxA&s=10",
       "stations": [
         {
           "name": "ตอนที่ 1",
           "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Doctor-X-Mafia-in-White-2026-ด็อกเตอร์เอ็กซ์-187x269.jpg",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOl_GjE66NxmYfqeSFQfV-T1JOYdcuEFOarYMoZAAAxA&s=10",
           "url": "https://main.24playerhd.com/newplaylist/d749d88aeba30a81b491b725/d749d88aeba30a81b491b725.m3u8",
           "playInNatPlayer": "true"
         },
         {
           "name": "ตอนที่ 2",
           "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Doctor-X-Mafia-in-White-2026-ด็อกเตอร์เอ็กซ์-187x269.jpg",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOl_GjE66NxmYfqeSFQfV-T1JOYdcuEFOarYMoZAAAxA&s=10",
           "url": "https://main.24playerhd.com/newplaylist/d506e274ebb29d50d4411822/d506e274ebb29d50d4411822.m3u8",
           "playInNatPlayer": "true"
         },
         {
           "name": "ตอนที่ 3",
           "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Doctor-X-Mafia-in-White-2026-ด็อกเตอร์เอ็กซ์-187x269.jpg",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOl_GjE66NxmYfqeSFQfV-T1JOYdcuEFOarYMoZAAAxA&s=10",
           "url": "https://main.24playerhd.com/newplaylist/10b9bc9907f04f28b806b63a/10b9bc9907f04f28b806b63a.m3u8",
           "playInNatPlayer": "true"
         },
         {
           "name": "ตอนที่ 4",
           "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Doctor-X-Mafia-in-White-2026-ด็อกเตอร์เอ็กซ์-187x269.jpg",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOl_GjE66NxmYfqeSFQfV-T1JOYdcuEFOarYMoZAAAxA&s=10",
           "url": "https://main.24playerhd.com/newplaylist/de716dabaa5df03332bb9eda/de716dabaa5df03332bb9eda.m3u8",
           "playInNatPlayer": "true"
         },
         {
           "name": "ตอนที่ 5",
           "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Doctor-X-Mafia-in-White-2026-ด็อกเตอร์เอ็กซ์-187x269.jpg",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOl_GjE66NxmYfqeSFQfV-T1JOYdcuEFOarYMoZAAAxA&s=10",
           "url": "https://main.24playerhd.com/newplaylist/af41175d0ffad9e673842cf4/af41175d0ffad9e673842cf4.m3u8",
           "playInNatPlayer": "true"
         },
         {
           "name": "ตอนที่ 6",
           "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Doctor-X-Mafia-in-White-2026-ด็อกเตอร์เอ็กซ์-187x269.jpg",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOl_GjE66NxmYfqeSFQfV-T1JOYdcuEFOarYMoZAAAxA&s=10",
           "url": "https://main.24playerhd.com/newplaylist/8fad6913d19c068e6ccab662/8fad6913d19c068e6ccab662.m3u8",
           "playInNatPlayer": "true"
         },
         {
           "name": "ตอนที่ 7",
           "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Doctor-X-Mafia-in-White-2026-ด็อกเตอร์เอ็กซ์-187x269.jpg",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOl_GjE66NxmYfqeSFQfV-T1JOYdcuEFOarYMoZAAAxA&s=10",
           "url": "https://main.24playerhd.com/newplaylist/0546363fe1a737fff0254448/0546363fe1a737fff0254448.m3u8",
           "playInNatPlayer": "true"
         },
         {
           "name": "ตอนที่ 8",
           "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Doctor-X-Mafia-in-White-2026-ด็อกเตอร์เอ็กซ์-187x269.jpg",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOl_GjE66NxmYfqeSFQfV-T1JOYdcuEFOarYMoZAAAxA&s=10",
           "url": "https://main.24playerhd.com/newplaylist/1b5c86e2e9962af856019d7c/1b5c86e2e9962af856019d7c.m3u8",
           "playInNatPlayer": "true"
         },
         {
           "name": "ตอนที่ 9",
           "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Doctor-X-Mafia-in-White-2026-ด็อกเตอร์เอ็กซ์-187x269.jpg",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOl_GjE66NxmYfqeSFQfV-T1JOYdcuEFOarYMoZAAAxA&s=10",
           "url": "https://main.24playerhd.com/newplaylist/11a3d0304534f6c6aa955523/11a3d0304534f6c6aa955523.m3u8",
           "playInNatPlayer": "true"
         },
         {
           "name": "ตอนที่ 10",
           "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Doctor-X-Mafia-in-White-2026-ด็อกเตอร์เอ็กซ์-187x269.jpg",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOl_GjE66NxmYfqeSFQfV-T1JOYdcuEFOarYMoZAAAxA&s=10",
           "url": "https://main.24playerhd.com/newplaylist/50377e0c41f130526153714b/50377e0c41f130526153714b438.m3u8",
           "playInNatPlayer": "true"
         },
         {
           "name": "ตอนที่ 11",
           "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Doctor-X-Mafia-in-White-2026-ด็อกเตอร์เอ็กซ์-187x269.jpg",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOl_GjE66NxmYfqeSFQfV-T1JOYdcuEFOarYMoZAAAxA&s=10",
           "url": "https://main.24playerhd.com/newplaylist/6a9d1a5f50a93e2eb333d17e/6a9d1a5f50a93e2eb333d17e438.m3u8",
           "playInNatPlayer": "true"
         },
         {
           "name": "ตอนที่ 12 END",
           "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Doctor-X-Mafia-in-White-2026-ด็อกเตอร์เอ็กซ์-187x269.jpg",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOl_GjE66NxmYfqeSFQfV-T1JOYdcuEFOarYMoZAAAxA&s=10",
           "url": "https://main.24playerhd.com/newplaylist/7c96b75a6f147a6e7712cce5/7c96b75a6f147a6e7712cce5438.m3u8",
           "playInNatPlayer": "true"
         }
