@@ -8,7 +8,7 @@
     {
       "name": "🍀SERIES By KYO GI🍀",
       "author": "KYO GI",
-      "image": "https://drive.google.com/file/d/1j41K48G6PMxzzFWaJOW7yRXtmAwofMNN/view?usp=sharing",
+      "image": "https://drive.google.com/thumbnail?id=1tnU2kVjUXWJYc3KmpQVVQRodXsiYHzOd&sz=w1000",
       "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/menu_series_classic.txt",
       "import": false
     },
