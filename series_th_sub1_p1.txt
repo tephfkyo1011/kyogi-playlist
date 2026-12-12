@@ -1,7 +1,7 @@
 {
   "name": "🇹🇭 ซีรีส์ไทย - ปี 2026",
   "author": "KYO GI",
-  "image": "https://flagcdn.com/w320/th.png",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTL-G7pyUS5No8XQJdYI6CqbEZjIbtFIcqlWIic43_tjA&s=10",
   "groups": [
     {
       "name": "The Rules (2026) กฎหลังเที่ยงคืน",
