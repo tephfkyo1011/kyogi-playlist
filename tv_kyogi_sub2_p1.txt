@@ -1,7 +1,7 @@
 {
   "name": "📺 Digital TV - ธรรมมะ",
   "author": "KYO GI",
-  "image": "https://cdn.shopify.com/s/files/1/0608/6996/8004/files/What_is_Digital_TV.jpg?v=1763530210",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr1ZgAJIwCsfNxkhe5Qvdc4JmDJNDRQVKTGiWxjAKOZA&s=10",
   "stations": [
     {
       "name": "GBN",
