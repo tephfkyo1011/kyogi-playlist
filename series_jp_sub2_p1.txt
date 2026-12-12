@@ -1,7 +1,7 @@
 {
   "name": "🇯🇵 ซีรีส์ญี่ปุ่น - ปี 2025",
   "author": "KYO GI",
-  "image": "https://flagcdn.com/w320/jp.png",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHcwpTXOwrPxo8j-Jt_eSsG9axa6SUAfUtfCfRhAheUw&s=10",
   "groups": [
     {
       "name": "Dr.Ashura (2025) หัตถ์อาชูระ",
