@@ -206,9 +206,10 @@
         {
           "name": "The Fast And Furious ภาค 7",
           "info": "พากย์ไทย",
-          "image": "https://www.123-hd.com/wp-content/uploads/2019/11/Fast-And-Furious-7-2015-%E0%B9%80%E0%B8%A3%E0%B9%87%E0%B8%A7%E0%B9%81%E0%B8%A3%E0%B8%87%E0%B8%97%E0%B8%B0%E0%B8%A5%E0%B8%B8%E0%B8%99%E0%B8%A3%E0%B8%81-7-250x350.png",
-          "url": "https://main.24playerhd.com/newplaylist/3a78910939a204d9cae78d62/3a78910939a204d9cae78d62.m3u8",
-          "playInNatPlayer": "true"
+          "image": "https://www.123-hdr.com/wp-content/uploads/2019/11/Fast-And-Furious-7-2015-%E0%B9%80%E0%B8%A3%E0%B9%87%E0%B8%A7%E0%B9%81%E0%B8%A3%E0%B8%87%E0%B8%97%E0%B8%B0%E0%B8%A5%E0%B8%B8%E0%B8%99%E0%B8%A3%E0%B8%81-7-250x350.png",
+          "url": "https://main.24playerhd.com/m3u8/94b795426bc052ae450dd8c3/94b795426bc052ae450dd8c3438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdr.com/"
         },
         {
           "name": "The Fast And Furious ภาค 8",
