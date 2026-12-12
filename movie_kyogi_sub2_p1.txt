@@ -166,9 +166,10 @@
         {
           "name": "Fast 2 Furious เร็วแรงทะลุนรก เร็วคูณ 2 ดับเบิ้ลแรงท้านรก ภาค 2",
           "info": "พากย์ไทย",
-          "image": "https://www.123-hd.com/wp-content/uploads/2019/11/2-Fast-2-Furious-2003-%E0%B9%80%E0%B8%A3%E0%B9%87%E0%B8%A7%E0%B8%84%E0%B8%B9%E0%B8%93-2-%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%9A%E0%B8%B4%E0%B9%89%E0%B8%A5%E0%B9%81%E0%B8%A3%E0%B8%87%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%A3%E0%B8%81-250x350.png",
-          "url": "https://main.24playerhd.com/newplaylist/87f09250cd50def42ab2ac83/87f09250cd50def42ab2ac83.m3u8",
-          "playInNatPlayer": "true"
+          "image": "https://www.123-hdr.com/wp-content/uploads/2019/11/2-Fast-2-Furious-2003-%E0%B9%80%E0%B8%A3%E0%B9%87%E0%B8%A7%E0%B8%84%E0%B8%B9%E0%B8%93-2-%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%9A%E0%B8%B4%E0%B9%89%E0%B8%A5%E0%B9%81%E0%B8%A3%E0%B8%87%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%A3%E0%B8%81-250x350.png",
+          "url": "https://main.24playerhd.com/m3u8/ced10f69377538772f4c403d/ced10f69377538772f4c403d438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdr.com/"
         },
         {
           "name": "Fast 3 Tokyo Drift เร็วแรงทะลุนรก ซิ่งแหกพิกัดโตเกียว ภาค 3 (2006)",
