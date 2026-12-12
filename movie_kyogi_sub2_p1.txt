@@ -125,26 +125,26 @@
     {
       "name": "28 Days Later 28 วันให้หลัง เชื้อเขมือบคน",
       "info": "EP 3",
-      "image": "https://www.123hdtv.com/wp-content/uploads/2020/01/28-Days-Later-2002-28-วันให้หลัง-เชื้อเขมือบคน.png",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNvD8xGroRmXNGQY7kxs3VHaLJO722-DoCH4RqsSpy1w&s=10",
       "stations": [
         {
           "name": "28 Days Later 28 วันให้หลัง เชื้อเขมือบคน ภาค 1 (2002)",
           "info": "พากย์ไทย",
-          "image": "https://www.123hdtv.com/wp-content/uploads/2020/01/28-Days-Later-2002-28-วันให้หลัง-เชื้อเขมือบคน.png",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNvD8xGroRmXNGQY7kxs3VHaLJO722-DoCH4RqsSpy1w&s=10",
           "url": "https://main.24playerhd.com/newplaylist/70827cbc9b08be34c5917b47/70827cbc9b08be34c5917b47.m3u8",
           "playInNatPlayer": "true"
         },
         {
           "name": "28 Weeks Later มหันตภัยเชื้อนรกถล่มเมือง ภาค 2 (2007)",
           "info": "พากย์ไทย",
-          "image": "https://www.123hdtv.com/wp-content/uploads/2022/01/28-Weeks-Later-2007-มหันตภัยเชื้อนรกถล่มเมือง.png",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ9oYgFAkimXod70b_HUuvUtKoeXlCy0W9eD0Ts0B96A&s=10",
           "url": "https://main.24playerhd.com/newplaylist/7623d290b7d2d49e69f4667b/7623d290b7d2d49e69f4667b.m3u8",
           "playInNatPlayer": "true"
         },
         {
           "name": "28 Years Later 28 ปีให้หลังเชื้อเขมือบคน ภาค 3 (2025)",
           "info": "พากย์ไทย",
-          "image": "https://www.123hdtv.com/wp-content/uploads/2025/06/28-Years-Later-2025-28-ปีให้หลัง-เชื้อเขมือบคน.png",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBbRjwLYspw6f5B8lhqv4OFaKqjh5fluPReu_UHqpx6g&s=10",
           "url": "https://main.24playerhd.com/newplaylist/0a6daaa712ea887b975b0d96/0a6daaa712ea887b975b0d96.m3u8",
           "playInNatPlayer": "true"
         }
@@ -153,14 +153,15 @@
     {
       "name": "The Fast And Furious เร็วแรงทะลุนรก",
       "info": "EP 11",
-      "image": "https://22-hd.com/wp-content/uploads/2022/11/The-Fast-and-the-Furious-1.jpg",
+      "image": "https://www.123-hdr.com/wp-content/uploads/2019/11/The-Fast-And-Furious-1-2001-%E0%B9%80%E0%B8%A3%E0%B9%87%E0%B8%A7%E0%B9%81%E0%B8%A3%E0%B8%87%E0%B8%97%E0%B8%B0%E0%B8%A5%E0%B8%B8%E0%B8%99%E0%B8%A3%E0%B8%81-1-250x350.png",
       "stations": [
         {
           "name": "The Fast and the Furious 1 เร็วแรงทะลุนรก ภาค 1 (2001)",
           "info": "พากย์ไทย",
-          "image": "https://22-hd.com/wp-content/uploads/2022/11/The-Fast-and-the-Furious-1.jpg",
-          "url": "https://m5-txt-2.xdomovie247.com/playlist2/detail/8cf8abf2FUOCx/1080/hls/index.m3u8",
-          "playInNatPlayer": "true"
+          "image": "https://www.123-hdr.com/wp-content/uploads/2019/11/The-Fast-And-Furious-1-2001-%E0%B9%80%E0%B8%A3%E0%B9%87%E0%B8%A7%E0%B9%81%E0%B8%A3%E0%B8%87%E0%B8%97%E0%B8%B0%E0%B8%A5%E0%B8%B8%E0%B8%99%E0%B8%A3%E0%B8%81-1-250x350.png",
+          "url": "https://main.24playerhd.com/m3u8/2e3fdd3dd8f096b28e063bb1/2e3fdd3dd8f096b28e063bb1438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdr.com/"
         },
         {
           "name": "Fast 2 Furious เร็วแรงทะลุนรก เร็วคูณ 2 ดับเบิ้ลแรงท้านรก ภาค 2",
@@ -172,8 +173,8 @@
         {
           "name": "Fast 3 Tokyo Drift เร็วแรงทะลุนรก ซิ่งแหกพิกัดโตเกียว ภาค 3 (2006)",
           "info": "พากย์ไทย",
-          "image": "https://www.123-hd.com/wp-content/uploads/2019/11/The-Fast-and-the-Furious-Tokyo-Drift-2006-%E0%B9%80%E0%B8%A3%E0%B9%87%E0%B8%A7%E0%B9%81%E0%B8%A3%E0%B8%87%E0%B8%97%E0%B8%B0%E0%B8%A5%E0%B8%B8%E0%B8%99%E0%B8%A3%E0%B8%81-%E0%B8%8B%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B9%81%E0%B8%AB%E0%B8%81%E0%B8%9E%E0%B8%B4%E0%B8%81%E0%B8%B1%E0%B8%94%E0%B9%82%E0%B8%95%E0%B9%80%E0%B8%81%E0%B8%B5%E0%B8%A2%E0%B8%A7-250x350.png",
-          "url": "https://main.24playerhd.com/newplaylist/88319a12b3ab3c1b9da87267/88319a12b3ab3c1b9da87267.m3u8",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2019/11/The-Fast-and-the-Furious-Tokyo-Drift-2006-%E0%B9%80%E0%B8%A3%E0%B9%87%E0%B8%A7%E0%B9%81%E0%B8%A3%E0%B8%87%E0%B8%97%E0%B8%B0%E0%B8%A5%E0%B8%B8%E0%B8%99%E0%B8%A3%E0%B8%81-%E0%B8%8B%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B9%81%E0%B8%AB%E0%B8%81%E0%B8%9E%E0%B8%B4%E0%B8%81%E0%B8%B1%E0%B8%94%E0%B9%82%E0%B8%95%E0%B9%80%E0%B8%81%E0%B8%B5%E0%B8%A2%E0%B8%A7-250x350.png",
+          "url": "https://main.24playerhd.com/m3u8/59a3cd492d91ad9cf4df8c47/59a3cd492d91ad9cf4df8c47438.m3u8",
           "playInNatPlayer": "true"
         },
         {
@@ -1700,12 +1701,12 @@
     {
       "name": "Iron Man มหาประลัย คนเกราะเหล็ก",
       "info": "EP 6",
-      "image": "https://www.123-hd.com/wp-content/uploads/2019/11/Iron-Man-3-2013-มหาประลัยคนเกราะเหล็ก-3-250x350.png",
+      "image": "https://i.redd.it/ix3xrkpvp9o71.jpg",
       "stations": [
         {
           "name": "Iron Man ภาค 3",
           "info": "พากย์ไทย",
-          "image": "https://www.123-hd.com/wp-content/uploads/2019/11/Iron-Man-3-2013-มหาประลัยคนเกราะเหล็ก-3-250x350.png",
+          "image": "https://i.redd.it/ix3xrkpvp9o71.jpg",
           "url": "https://hot.24playerhd.com/autoplaylist/21a26fd15269c1071550837bbcc79bc2/21a26fd15269c1071550837bbcc79bc2.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hd.com/"
@@ -1713,7 +1714,7 @@
         {
           "name": "Iron Man ภาค 3",
           "info": "ซับไทย",
-          "image": "https://www.123-hd.com/wp-content/uploads/2019/11/Iron-Man-3-2013-มหาประลัยคนเกราะเหล็ก-3-250x350.png",
+          "image": "https://upload.wikimedia.org/wikipedia/en/1/19/Iron_Man_3_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
           "url": "https://hot.24playerhd.com/autoplaylist/86ca70933d5c2c74de0c74a044ab58b6/86ca70933d5c2c74de0c74a044ab58b6.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hd.com/"
@@ -1721,7 +1722,7 @@
         {
           "name": "Iron Man ภาค 2",
           "info": "พากย์ไทย",
-          "image": "https://www.123-hd.com/wp-content/uploads/2019/11/Iron-Man-2-2010-มหาประลัยคนเกราะเหล็ก-2-250x350.png",
+          "image": "https://upload.wikimedia.org/wikipedia/th/e/ed/Iron_Man_2_poster.jpg?utm_source=th.wikipedia.org&utm_campaign=index&utm_content=original",
           "url": "https://hot.24playerhd.com/autoplaylist/d69cd8882635b2ae983c0865818b39f8/d69cd8882635b2ae983c0865818b39f8.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hd.com/"
@@ -1729,7 +1730,7 @@
         {
           "name": "Iron Man ภาค 2",
           "info": "ซับไทย",
-          "image": "https://www.123-hd.com/wp-content/uploads/2019/11/Iron-Man-2-2010-มหาประลัยคนเกราะเหล็ก-2-250x350.png",
+          "image": "https://image.tmdb.org/t/p/original/6WBeq4fCfn7AN0o21W9qNcRF2l9.jpg",
           "url": "https://hot.24playerhd.com/autoplaylist/9fa3c8ad3e033feaef1679d29d910990/9fa3c8ad3e033feaef1679d29d910990.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hd.com/"
@@ -1737,7 +1738,7 @@
         {
           "name": "Iron Man ภาค 1",
           "info": "พากย์ไทย",
-          "image": "https://www.123-hd.com/wp-content/uploads/2019/11/Iron-Man-2008-มหาประลัยคนเกราะเหล็ก-250x350.png",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkGLqOTIQ5x9ZzoeqzFNkir47kFQzU-ki-lp8InZRkkw&s=10",
           "url": "https://hot.24playerhd.com/autoplaylist/34949ad37412b7a3a2332e33ef305471/34949ad37412b7a3a2332e33ef305471.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hd.com/"
@@ -1745,7 +1746,7 @@
         {
           "name": "Iron Man ภาค 1",
           "info": "ซับไทย",
-          "image": "https://www.123-hd.com/wp-content/uploads/2019/11/Iron-Man-2008-มหาประลัยคนเกราะเหล็ก-250x350.png",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp_7on2uM9MWoIEQ62Z81kSXC6IN1EFnuFdk_6cVjnSA&s=10",
           "url": "https://hot.24playerhd.com/autoplaylist/18881a1ee2013182cc867f7090e4a33d/18881a1ee2013182cc867f7090e4a33d.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hd.com/"
