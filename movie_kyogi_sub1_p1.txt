@@ -84,6 +84,13 @@
       "url": "https://main.24playerhd.com/m3u8/34b834fb914cb7cac5b68629/34b834fb914cb7cac5b68629438.m3u8",
       "playInNatPlayer": "true",
       "referer": "https://www.123-hdr.com/"
+    },
+    {
+      "name": "The Phantom’s Reckoning (2026) จอมเงาพิฆาตมังกร [พากย์ไทย]",
+      "image": "https://www.123-hdr.com/wp-content/uploads/2026/11/The-Phantoms-Reckoning-2026-%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B9%80%E0%B8%87%E0%B8%B2%E0%B8%9E%E0%B8%B4%E0%B8%86%E0%B8%B2%E0%B8%95%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%A3-300x450.png",
+      "url": "https://main.24playerhd.com/m3u8/7bf68070e212aafaef7a688c/7bf68070e212aafaef7a688c438.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://www.123-hdr.com/"
     }
   ]
 }
