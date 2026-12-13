@@ -98,6 +98,13 @@
       "url": "https://main.24playerhd.com/m3u8/b4a3b5db50b39d2298d49809/b4a3b5db50b39d2298d49809438.m3u8",
       "playInNatPlayer": "true",
       "referer": "https://www.123-hdr.com/"
+    },
+    {
+      "name": "The Last Mecha Tempest (2026) เทมเพสต์ หุ่นรบสุดท้าย [พากย์ไทย]",
+      "image": "https://www.123-hdr.com/wp-content/uploads/2026/10/The-Last-Mecha-Tempest-2026-%E0%B9%80%E0%B8%97%E0%B8%A1%E0%B9%80%E0%B8%9E%E0%B8%AA%E0%B8%95%E0%B9%8C-%E0%B8%AB%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B8%A3%E0%B8%9A%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%A2-300x450.png",
+      "url": "https://main.24playerhd.com/m3u8/0ac53004014d0d84f42522c4/0ac53004014d0d84f42522c4438.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://www.123-hdr.com/"
     }
   ]
 }
