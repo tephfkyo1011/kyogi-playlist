@@ -1643,7 +1643,7 @@
     },
     {
       "name": "Four Hands Two Sonatas (2026) สี่มือสองท่วงทำนอง",
-      "info": "EP 8",
+      "info": "EP 9",
       "image": "https://www.123-hdr.com/wp-content/uploads/2026/08/Four-Hands-Two-Sonatas-2026-%E0%B8%AA%E0%B8%B5%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B9%88%E0%B8%A7%E0%B8%87%E0%B8%97%E0%B8%B3%E0%B8%99%E0%B8%AD%E0%B8%87-300x450.jpg",
       "stations": [
         {
@@ -1707,6 +1707,14 @@
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/08/Four-Hands-Two-Sonatas-2026-%E0%B8%AA%E0%B8%B5%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B9%88%E0%B8%A7%E0%B8%87%E0%B8%97%E0%B8%B3%E0%B8%99%E0%B8%AD%E0%B8%87-300x450.jpg",
           "url": "https://main.24playerhd.com/m3u8/49a876e1615cfb4172a7ba52/49a876e1615cfb4172a7ba52438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdr.com/"
+        },
+        {
+          "name": "ตอนที่ 9",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2026/08/Four-Hands-Two-Sonatas-2026-%E0%B8%AA%E0%B8%B5%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B9%88%E0%B8%A7%E0%B8%87%E0%B8%97%E0%B8%B3%E0%B8%99%E0%B8%AD%E0%B8%87-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/71450010901848608ff25377/71450010901848608ff25377438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         }
