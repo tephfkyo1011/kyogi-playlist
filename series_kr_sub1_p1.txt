@@ -1398,7 +1398,7 @@
     },
     {
       "name": "Dead-End Job (2026) งานสนุก จะตาย",
-      "info": "EP 2",
+      "info": "EP 3",
       "image": "https://www.123-hdr.com/wp-content/uploads/2026/10/Dead-End-Job-2026-%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%AA%E0%B8%99%E0%B8%B8%E0%B8%81-%E0%B8%88%E0%B8%B0%E0%B8%95%E0%B8%B2%E0%B8%A2-300x450.jpg",
       "stations": [
         {
@@ -1414,6 +1414,14 @@
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/10/Dead-End-Job-2026-%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%AA%E0%B8%99%E0%B8%B8%E0%B8%81-%E0%B8%88%E0%B8%B0%E0%B8%95%E0%B8%B2%E0%B8%A2-300x450.jpg",
           "url": "https://main.24playerhd.com/m3u8/495bc14c21278fa40ab9a607/495bc14c21278fa40ab9a607438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2026/10/Dead-End-Job-2026-%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%AA%E0%B8%99%E0%B8%B8%E0%B8%81-%E0%B8%88%E0%B8%B0%E0%B8%95%E0%B8%B2%E0%B8%A2-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/cb9d5a1fe027e54a47409fba/cb9d5a1fe027e54a47409fba438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdc.com"
         }
