@@ -2312,6 +2312,9 @@ https://main.24playerhd.com/m3u8/7730ca3f6a1e2c0d22d4573e/7730ca3f6a1e2c0d22d457
 #EXTINF:-1 tvg-name="The Ordinary Jackpot (2026) - ตอนที่ 2 [ซับไทย]" tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/09/The-Ordinary-Jackpot-2026-300x450.jpg" group-title="🇰🇷 ซีรีส์เกาหลี - ปี 2026",The Ordinary Jackpot (2026) - ตอนที่ 2 [ซับไทย]
 #EXTVLCOPT:http-referrer=https://www.123-hdr.com/
 https://main.24playerhd.com/m3u8/22e8611ee23a2e4afe7fd760/22e8611ee23a2e4afe7fd760438.m3u8
+#EXTINF:-1 tvg-name="The Ordinary Jackpot (2026) - ตอนที่ 3 [ซับไทย]" tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/09/The-Ordinary-Jackpot-2026-300x450.jpg" group-title="🇰🇷 ซีรีส์เกาหลี - ปี 2026",The Ordinary Jackpot (2026) - ตอนที่ 3 [ซับไทย]
+#EXTVLCOPT:http-referrer=https://www.123-hdr.com/
+https://main.24playerhd.com/m3u8/1f896305d4f853f9e41eefc4/1f896305d4f853f9e41eefc4438.m3u8
 #EXTINF:-1 tvg-name="CH5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/TATV5_Logo_HD.png" group-title="📺 Digital TV - ฟรีทีวีดิจิทัล",CH5
 https://nodelive.thaitv5hd.com/hls/tv5hdlive-for-thaitv5hdcom/stream_1.m3u8
 #EXTINF:-1 tvg-name="McotHD" tvg-logo="https://i.postimg.cc/8cpTGLZf/IMG-2397.png" group-title="📺 Digital TV - ฟรีทีวีดิจิทัล",McotHD
