@@ -845,7 +845,7 @@
     },
     {
       "name": "Signal 2 (2026) สัญญาณลับ ล่าข้ามเวลา 2",
-      "info": "EP 3",
+      "info": "EP 4",
       "image": "https://www.123-hdr.com/wp-content/uploads/2026/12/Signal-2-2026-%E0%B8%AA%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%93%E0%B8%A5%E0%B8%B1%E0%B8%9A-%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2-2-300x450.jpg",
       "stations": [
         {
@@ -869,6 +869,14 @@
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/12/Signal-2-2026-%E0%B8%AA%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%93%E0%B8%A5%E0%B8%B1%E0%B8%9A-%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2-2-300x450.jpg",
           "url": "https://main.24playerhd.com/m3u8/64addd7c02061f29304f3146/64addd7c02061f29304f3146438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2026/12/Signal-2-2026-%E0%B8%AA%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%93%E0%B8%A5%E0%B8%B1%E0%B8%9A-%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2-2-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/696a77d247d2690197a0b9ae/696a77d247d2690197a0b9ae438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdc.com"
         }
