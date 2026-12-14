@@ -1556,7 +1556,7 @@
     },
     {
       "name": "The Ordinary Jackpot (2026)",
-      "info": "EP 9",
+      "info": "EP 10 END",
       "image": "https://www.123-hdr.com/wp-content/uploads/2026/09/The-Ordinary-Jackpot-2026-300x450.jpg",
       "stations": [
         {
@@ -1628,6 +1628,14 @@
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/09/The-Ordinary-Jackpot-2026-300x450.jpg",
           "url": "https://main.24playerhd.com/m3u8/1adb3f77b840e7249cafffc7/1adb3f77b840e7249cafffc7438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdr.com/"
+        },
+        {
+          "name": "ตอนที่ 10",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2026/09/The-Ordinary-Jackpot-2026-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/d01c09eb97099fe9b35e0d21/d01c09eb97099fe9b35e0d21438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         }
