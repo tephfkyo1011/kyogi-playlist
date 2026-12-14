@@ -1469,7 +1469,7 @@
     },
     {
       "name": "Take Charge of My Heart (2026) ชาร์จรักสปาร์กเลิฟ",
-      "info": "EP 9",
+      "info": "EP 10",
       "image": "https://www.123-hdr.com/wp-content/uploads/2026/10/Take-Charge-of-My-Heart-2026-%E0%B8%8A%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%88%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%9B%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%81%E0%B9%80%E0%B8%A5%E0%B8%B4%E0%B8%9F-300x450.jpg",
       "stations": [
         {
@@ -1541,6 +1541,14 @@
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/10/Take-Charge-of-My-Heart-2026-%E0%B8%8A%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%88%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%9B%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%81%E0%B9%80%E0%B8%A5%E0%B8%B4%E0%B8%9F-300x450.jpg",
           "url": "https://main.24playerhd.com/m3u8/0c31b7513da7c7143f486974/0c31b7513da7c7143f486974438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdr.com/"
+        },
+        {
+          "name": "ตอนที่ 10",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2026/10/Take-Charge-of-My-Heart-2026-%E0%B8%8A%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%88%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%9B%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%81%E0%B9%80%E0%B8%A5%E0%B8%B4%E0%B8%9F-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/a25b528e77683d18c9c83364/a25b528e77683d18c9c83364438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         }
