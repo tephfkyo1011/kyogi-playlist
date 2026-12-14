@@ -4,89 +4,214 @@
   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI24IEE0J2esWOus04A7uTXEYV-ZXta9vJWx15V-DKNw&s=10",
   "groups": [
     {
-      "name": "The Remarried Empress (2026) การแต่งงานครั้งใหม่ของจักรพรรดินี",
-      "info": "EP 10 END",
-      "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/The-Remarried-Empress-2026-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%87%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%B5-300x450.jpg",
+      "name": "100 Days of Deception (2026) 100 วันปฏิบัติการลวง",
+      "info": "EP 16 END",
+      "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
       "stations": [
         {
           "name": "ตอนที่ 1",
           "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/The-Remarried-Empress-2026-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%87%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%B5-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/c9a2b7b74baf917c685b03d6/c9a2b7b74baf917c685b03d6438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/82e02e1450323a7c02110d16/82e02e1450323a7c02110d16.m3u8",
+          "playInNatPlayer": "true"
         },
         {
           "name": "ตอนที่ 2",
           "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/The-Remarried-Empress-2026-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%87%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%B5-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/0234b18bb35aba69257ad095/0234b18bb35aba69257ad095438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/00337cff6fd7f2ff6bc15ad2/00337cff6fd7f2ff6bc15ad2.m3u8",
+          "playInNatPlayer": "true"
         },
         {
           "name": "ตอนที่ 3",
           "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/The-Remarried-Empress-2026-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%87%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%B5-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/8a0f651537299c10bf18d9fa/8a0f651537299c10bf18d9fa438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/db1d31875fc4e063a0fce71a/db1d31875fc4e063a0fce71a.m3u8",
+          "playInNatPlayer": "true"
         },
         {
           "name": "ตอนที่ 4",
           "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/The-Remarried-Empress-2026-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%87%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%B5-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/f77620590e655e669c142e0a/f77620590e655e669c142e0a438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/8eec5f503c7df2e7d15de642/8eec5f503c7df2e7d15de642.m3u8",
+          "playInNatPlayer": "true"
         },
         {
           "name": "ตอนที่ 5",
           "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/The-Remarried-Empress-2026-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%87%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%B5-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/829bcfa82101c3c7d10e3e03/829bcfa82101c3c7d10e3e03438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/6e746c40448ce1f7aeaf7fa4/6e746c40448ce1f7aeaf7fa4.m3u8",
+          "playInNatPlayer": "true"
         },
         {
           "name": "ตอนที่ 6",
           "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/The-Remarried-Empress-2026-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%87%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%B5-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/bf29d58d3f3601ef9cac2999/bf29d58d3f3601ef9cac2999438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/33f199a36751419798e5e9fd/33f199a36751419798e5e9fd.m3u8",
+          "playInNatPlayer": "true"
         },
         {
           "name": "ตอนที่ 7",
           "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/The-Remarried-Empress-2026-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%87%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%B5-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/9d2e5af45b599d798690ecb6/9d2e5af45b599d798690ecb6438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/dde80b14bd23f0255f286766/dde80b14bd23f0255f286766.m3u8",
+          "playInNatPlayer": "true"
         },
         {
           "name": "ตอนที่ 8",
           "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/The-Remarried-Empress-2026-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%87%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%B5-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/de0ad6b6d251581754899a4a/de0ad6b6d251581754899a4a438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/ae3289838d7fe972bab6328b/ae3289838d7fe972bab6328b.m3u8",
+          "playInNatPlayer": "true"
         },
         {
           "name": "ตอนที่ 9",
           "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/The-Remarried-Empress-2026-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%87%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%B5-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/0479c885b12ed67e5c43e339/0479c885b12ed67e5c43e339438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/e31573c5e716182ce4fd8ed0/e31573c5e716182ce4fd8ed0438.m3u8",
+          "playInNatPlayer": "true"
         },
         {
-          "name": "ตอนที่ 10 END",
+          "name": "ตอนที่ 10",
           "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/The-Remarried-Empress-2026-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%87%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%B5-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/a5f6ff22f2d734850edeb268/a5f6ff22f2d734850edeb268438.m3u8",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/6de60ea3e7f9505053ac18c4/6de60ea3e7f9505053ac18c4438.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 11",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/1c9219ba9c1a4636f7a134a9/1c9219ba9c1a4636f7a134a9438.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 12",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/34a7f6aee4e10b3223870d3f/34a7f6aee4e10b3223870d3f438.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 13",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/m3u8/ad9b587c98e1276b2656944c/ad9b587c98e1276b2656944c438.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 14",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/m3u8/3a903fbfc2fa0cbc1204deb6/3a903fbfc2fa0cbc1204deb6438.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 15",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/m3u8/ee0f283e1b6d0b8bc1b7cee3/ee0f283e1b6d0b8bc1b7cee3438.m3u8",
           "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
+          "referer": "https://www.123-hdc.com/"
+        },
+        {
+          "name": "ตอนที่ 16",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/m3u8/82adbd90ffccc26e3fd7889f/82adbd90ffccc26e3fd7889f438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com/"
+        }
+      ]
+    },
+    {
+      "name": "Between Steps (2026) ก้าวรักทีละนิด",
+      "info": "EP 12 END",
+      "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Between-Steps-2026-187x269.jpg",
+      "stations": [
+        {
+          "name": "ตอนที่ 1",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Between-Steps-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/6b126fbaed6042494df55195/6b126fbaed6042494df55195.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Between-Steps-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/26c357d1837362190fb2eb24/26c357d1837362190fb2eb24.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Between-Steps-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/039fd54339b133b8df6d0bd6/039fd54339b133b8df6d0bd6.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Between-Steps-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/7e8c02c4178f398fab6424a4/7e8c02c4178f398fab6424a4.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Between-Steps-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/b7ca0f916691351ad909267c/b7ca0f916691351ad909267c.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 6",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Between-Steps-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/52939884baae88a9860952af/52939884baae88a9860952af.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 7",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Between-Steps-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/ddc63e424fd7d5f51b9eaf7f/ddc63e424fd7d5f51b9eaf7f.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 8",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Between-Steps-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/bbc4b8bd490f6a2b9c92dff5/bbc4b8bd490f6a2b9c92dff5.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 9",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Between-Steps-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/31132c9c78258f068ab884d1/31132c9c78258f068ab884d1.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 10",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Between-Steps-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/941f50e1d5b65d13f5685dc5/941f50e1d5b65d13f5685dc5.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 11",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Between-Steps-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/948b6a28053f1ac3392d3683/948b6a28053f1ac3392d3683438.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 12 END",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Between-Steps-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/8038033b6b7b8be44323bf1f/8038033b6b7b8be44323bf1f438.m3u8",
+          "playInNatPlayer": "true"
         }
       ]
     },
@@ -116,7 +241,8 @@
           "info": "ซับไทย",
           "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/Crash-2-Fury-Road-2026-%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%88%E0%B8%A3%E0%B8%B2%E0%B8%88%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%9A%E0%B8%97%E0%B8%A3%E0%B8%8A%E0%B8%99-2-300x450.jpg",
           "url": "https://main.24playerhd.com/m3u8/d378b56dd718bf6e911b2da2/d378b56dd718bf6e911b2da2438.m3u8",
-          "playInNatPlayer": "true"
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
         },
         {
           "name": "ตอนที่ 4",
@@ -371,305 +497,41 @@
       ]
     },
     {
-      "name": "100 Days of Deception (2026) 100 วันปฏิบัติการลวง",
-      "info": "EP 16 END",
-      "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
+      "name": "Gift (2026) ของขวัญ",
+      "info": "EP 4",
+      "image": "https://www.123-hdr.com/wp-content/uploads/2026/12/Gift-2026-%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%82%E0%B8%A7%E0%B8%B1%E0%B8%8D-300x450.jpg",
       "stations": [
         {
           "name": "ตอนที่ 1",
           "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/82e02e1450323a7c02110d16/82e02e1450323a7c02110d16.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 2",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/00337cff6fd7f2ff6bc15ad2/00337cff6fd7f2ff6bc15ad2.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 3",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/db1d31875fc4e063a0fce71a/db1d31875fc4e063a0fce71a.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 4",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/8eec5f503c7df2e7d15de642/8eec5f503c7df2e7d15de642.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 5",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/6e746c40448ce1f7aeaf7fa4/6e746c40448ce1f7aeaf7fa4.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 6",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/33f199a36751419798e5e9fd/33f199a36751419798e5e9fd.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 7",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/dde80b14bd23f0255f286766/dde80b14bd23f0255f286766.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 8",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/ae3289838d7fe972bab6328b/ae3289838d7fe972bab6328b.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 9",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/e31573c5e716182ce4fd8ed0/e31573c5e716182ce4fd8ed0438.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 10",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/6de60ea3e7f9505053ac18c4/6de60ea3e7f9505053ac18c4438.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 11",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/1c9219ba9c1a4636f7a134a9/1c9219ba9c1a4636f7a134a9438.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 12",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/34a7f6aee4e10b3223870d3f/34a7f6aee4e10b3223870d3f438.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 13",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/m3u8/ad9b587c98e1276b2656944c/ad9b587c98e1276b2656944c438.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 14",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/m3u8/3a903fbfc2fa0cbc1204deb6/3a903fbfc2fa0cbc1204deb6438.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 15",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/m3u8/ee0f283e1b6d0b8bc1b7cee3/ee0f283e1b6d0b8bc1b7cee3438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com/"
-        },
-        {
-          "name": "ตอนที่ 16",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/100-Days-of-Deception-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/m3u8/82adbd90ffccc26e3fd7889f/82adbd90ffccc26e3fd7889f438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com/"
-        }
-      ]
-    },
-    {
-      "name": "What a Boss Wants (2026)",
-      "info": "EP 10",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT783Ls2q1KYcQvELDljx0byUGXaIhjxShazhabdjG7gA&s=10",
-      "stations": [
-        {
-          "name": "ตอนที่ 1",
-          "info": "ซับไทย",
-          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT783Ls2q1KYcQvELDljx0byUGXaIhjxShazhabdjG7gA&s=10",
-          "url": "https://main.24playerhd.com/newplaylist/8b7d4ddd8bbe63f8a0655dae/8b7d4ddd8bbe63f8a0655dae438.m3u8",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2026/12/Gift-2026-%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%82%E0%B8%A7%E0%B8%B1%E0%B8%8D-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/5567cc8fa8ff744c34fb5c01/5567cc8fa8ff744c34fb5c01438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdc.com"
         },
         {
           "name": "ตอนที่ 2",
           "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/What-a-Boss-Wants-2026-300x450.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/0d4dca0513d2a9507da9fc3b/0d4dca0513d2a9507da9fc3b438.m3u8",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2026/12/Gift-2026-%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%82%E0%B8%A7%E0%B8%B1%E0%B8%8D-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/d49c1a816dc1ac6234780d4b/d49c1a816dc1ac6234780d4b438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdc.com"
         },
         {
           "name": "ตอนที่ 3",
           "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/What-a-Boss-Wants-2026-300x450.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/44c8cb83e243cdba1a32d7cc/44c8cb83e243cdba1a32d7cc438.m3u8",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2026/12/Gift-2026-%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%82%E0%B8%A7%E0%B8%B1%E0%B8%8D-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/497d9a61d1750842039fcc00/497d9a61d1750842039fcc00438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdc.com"
         },
         {
           "name": "ตอนที่ 4",
           "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/What-a-Boss-Wants-2026-300x450.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/09f0c61deceb28ea622e37fc/09f0c61deceb28ea622e37fc438.m3u8",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2026/12/Gift-2026-%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%82%E0%B8%A7%E0%B8%B1%E0%B8%8D-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/8042973b7780011678be974a/8042973b7780011678be974a438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdc.com"
-        },
-        {
-          "name": "ตอนที่ 5",
-          "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/What-a-Boss-Wants-2026-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/39a3f33c5980b4fafdcfc015/39a3f33c5980b4fafdcfc015438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
-        },
-        {
-          "name": "ตอนที่ 6",
-          "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/What-a-Boss-Wants-2026-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/98ee0d5b75b4d5de6f69eed2/98ee0d5b75b4d5de6f69eed2438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com",
-          "userAgent": "https://main.24playerhd.com/m3u8/98ee0d5b75b4d5de6f69eed2/98ee0d5b75b4d5de6f69eed2438.m3u8"
-        },
-        {
-          "name": "ตอนที่ 7",
-          "info": "ซับไทย",
-          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT783Ls2q1KYcQvELDljx0byUGXaIhjxShazhabdjG7gA&s=10",
-          "url": "https://main.24playerhd.com/m3u8/d1701e29e3d05b6d04af6a72/d1701e29e3d05b6d04af6a72438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdr.com/",
-          "userAgent": "https://main.24playerhd.com/m3u8/98ee0d5b75b4d5de6f69eed2/98ee0d5b75b4d5de6f69eed2438.m3u8"
-        },
-        {
-          "name": "ตอนที่ 8",
-          "info": "ซับไทย",
-          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT783Ls2q1KYcQvELDljx0byUGXaIhjxShazhabdjG7gA&s=10",
-          "url": "https://main.24playerhd.com/m3u8/57a56ba6ffa9e7fdec4a790e/57a56ba6ffa9e7fdec4a790e438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdr.com/"
-        },
-        {
-          "name": "ตอนที่ 9",
-          "info": "ซับไทย",
-          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT783Ls2q1KYcQvELDljx0byUGXaIhjxShazhabdjG7gA&s=10",
-          "url": "https://main.24playerhd.com/m3u8/30488e3608bcbfe36512d642/30488e3608bcbfe36512d642438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdr.com/",
-          "userAgent": "https://main.24playerhd.com/m3u8/98ee0d5b75b4d5de6f69eed2/98ee0d5b75b4d5de6f69eed2438.m3u8"
-        },
-        {
-          "name": "ตอนที่ 10",
-          "info": "ซับไทย",
-          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT783Ls2q1KYcQvELDljx0byUGXaIhjxShazhabdjG7gA&s=10",
-          "url": "https://main.24playerhd.com/m3u8/0ba8ff648eb93566eea09b80/0ba8ff648eb93566eea09b80438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdr.com/",
-          "userAgent": "https://main.24playerhd.com/m3u8/98ee0d5b75b4d5de6f69eed2/98ee0d5b75b4d5de6f69eed2438.m3u8"
-        }
-      ]
-    },
-    {
-      "name": "Between Steps (2026) ก้าวรักทีละนิด",
-      "info": "EP 12 END",
-      "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Between-Steps-2026-187x269.jpg",
-      "stations": [
-        {
-          "name": "ตอนที่ 1",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Between-Steps-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/6b126fbaed6042494df55195/6b126fbaed6042494df55195.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 2",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Between-Steps-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/26c357d1837362190fb2eb24/26c357d1837362190fb2eb24.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 3",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Between-Steps-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/039fd54339b133b8df6d0bd6/039fd54339b133b8df6d0bd6.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 4",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Between-Steps-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/7e8c02c4178f398fab6424a4/7e8c02c4178f398fab6424a4.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 5",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Between-Steps-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/b7ca0f916691351ad909267c/b7ca0f916691351ad909267c.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 6",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Between-Steps-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/52939884baae88a9860952af/52939884baae88a9860952af.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 7",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Between-Steps-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/ddc63e424fd7d5f51b9eaf7f/ddc63e424fd7d5f51b9eaf7f.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 8",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Between-Steps-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/bbc4b8bd490f6a2b9c92dff5/bbc4b8bd490f6a2b9c92dff5.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 9",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Between-Steps-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/31132c9c78258f068ab884d1/31132c9c78258f068ab884d1.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 10",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Between-Steps-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/941f50e1d5b65d13f5685dc5/941f50e1d5b65d13f5685dc5.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 11",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Between-Steps-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/948b6a28053f1ac3392d3683/948b6a28053f1ac3392d3683438.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 12 END",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Between-Steps-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/8038033b6b7b8be44323bf1f/8038033b6b7b8be44323bf1f438.m3u8",
-          "playInNatPlayer": "true"
         }
       ]
     },
@@ -745,190 +607,55 @@
       ]
     },
     {
-      "name": "The Perfect Lie (2026) รักซ่อนลวง",
-      "info": "EP 12 END",
-      "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Perfect-Lie-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-300x450.jpg",
+      "name": "Nine to Six (2026) เมื่อหัวใจเริ่มทำงาน",
+      "info": "EP 6",
+      "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/Nine-to-Six-2026-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%97%E0%B8%B3%E0%B8%87%E0%B8%B2%E0%B8%99-300x450.jpg",
       "stations": [
         {
           "name": "ตอนที่ 1",
           "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Perfect-Lie-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/274d0723155d36cca14895cb/274d0723155d36cca14895cb438.m3u8",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/Nine-to-Six-2026-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%97%E0%B8%B3%E0%B8%87%E0%B8%B2%E0%B8%99-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/d1140cb86e4be450e04c5692/d1140cb86e4be450e04c5692438.m3u8",
           "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
+          "referer": "https://www.123-hdc.com/"
         },
         {
           "name": "ตอนที่ 2",
           "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Perfect-Lie-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/9077d5c3d2a64669fb5dccbd/9077d5c3d2a64669fb5dccbd438.m3u8",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/Nine-to-Six-2026-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%97%E0%B8%B3%E0%B8%87%E0%B8%B2%E0%B8%99-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/8d0d14cd12f666675bef88c9/8d0d14cd12f666675bef88c9438.m3u8",
           "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
+          "referer": "https://www.123-hdc.com/"
         },
         {
           "name": "ตอนที่ 3",
           "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Perfect-Lie-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/8f549894188d10f56451ac61/8f549894188d10f56451ac61438.m3u8",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgxA2HY0ltZaeQ9WmqQ4tYunECsW3eNTBR3M0pfvAJ1g&s=10",
+          "url": "https://main.24playerhd.com/m3u8/7dd84f3a06d9894fcdb98c27/7dd84f3a06d9894fcdb98c27438.m3u8",
           "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
+          "referer": "https://www.123-hdr.com/"
         },
         {
           "name": "ตอนที่ 4",
           "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Perfect-Lie-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/0ac7995d88e799b137b07295/0ac7995d88e799b137b07295168.m3u8",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgxA2HY0ltZaeQ9WmqQ4tYunECsW3eNTBR3M0pfvAJ1g&s=10",
+          "url": "https://main.24playerhd.com/m3u8/fef7425d5a45e75ff00c10a5/fef7425d5a45e75ff00c10a5438.m3u8",
           "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
+          "referer": "https://www.123-hdr.com/"
         },
         {
           "name": "ตอนที่ 5",
           "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Perfect-Lie-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/14c884bdaf0ba92ae11de8a0/14c884bdaf0ba92ae11de8a0438.m3u8",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgxA2HY0ltZaeQ9WmqQ4tYunECsW3eNTBR3M0pfvAJ1g&s=10",
+          "url": "https://main.24playerhd.com/m3u8/8801fc6920418c569846b490/8801fc6920418c569846b490438.m3u8",
           "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
+          "referer": "https://www.123-hdr.com/"
         },
         {
           "name": "ตอนที่ 6",
           "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Perfect-Lie-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/1afd46a8453e262da1fe4926/1afd46a8453e262da1fe4926438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
-        },
-        {
-          "name": "ตอนที่ 7",
-          "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Perfect-Lie-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/e652b2834014af06ca6c3396/e652b2834014af06ca6c3396438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
-        },
-        {
-          "name": "ตอนที่ 8",
-          "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Perfect-Lie-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/bf58dd219a29fdf19ee7d7f7/bf58dd219a29fdf19ee7d7f7438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
-        },
-        {
-          "name": "ตอนที่ 9",
-          "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Perfect-Lie-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/b2bd7d2270eba4deed658ad1/b2bd7d2270eba4deed658ad1438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
-        },
-        {
-          "name": "ตอนที่ 10",
-          "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Perfect-Lie-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/3c57e8b42e4f9b793eaf22e3/3c57e8b42e4f9b793eaf22e3438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
-        },
-        {
-          "name": "ตอนที่ 11",
-          "info": "ซับไทย",
-          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCBxZ-VyQLA0AAAUfAjILCqdBhKU-jwZXrH53UKuUedQ&s=10",
-          "url": "https://main.24playerhd.com/m3u8/5eb71ebf509171b66955d328/5eb71ebf509171b66955d328438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdr.com/"
-        },
-        {
-          "name": "ตอนที่ 12 END",
-          "info": "ซับไทย",
-          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCBxZ-VyQLA0AAAUfAjILCqdBhKU-jwZXrH53UKuUedQ&s=10",
-          "url": "https://main.24playerhd.com/m3u8/be11a2fb37f944e9ce31180f/be11a2fb37f944e9ce31180f438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdr.com/"
-        }
-      ]
-    },
-    {
-      "name": "Sword & Silence (2026) คมดาบพลิกแผ่นดิน",
-      "info": "EP 10",
-      "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/Sword-Silence-2026-%E0%B8%84%E0%B8%A1%E0%B8%94%E0%B8%B2%E0%B8%9A%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B9%81%E0%B8%9C%E0%B9%88%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%99-300x450.jpg",
-      "stations": [
-        {
-          "name": "ตอนที่ 1",
-          "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/Sword-Silence-2026-%E0%B8%84%E0%B8%A1%E0%B8%94%E0%B8%B2%E0%B8%9A%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B9%81%E0%B8%9C%E0%B9%88%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%99-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/7dbce1654cb5f461f61135f5/7dbce1654cb5f461f61135f5438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
-        },
-        {
-          "name": "ตอนที่ 2",
-          "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/Sword-Silence-2026-%E0%B8%84%E0%B8%A1%E0%B8%94%E0%B8%B2%E0%B8%9A%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B9%81%E0%B8%9C%E0%B9%88%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%99-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/eea647d9db61d7b7c5465e13/eea647d9db61d7b7c5465e13438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
-        },
-        {
-          "name": "ตอนที่ 3",
-          "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/Sword-Silence-2026-%E0%B8%84%E0%B8%A1%E0%B8%94%E0%B8%B2%E0%B8%9A%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B9%81%E0%B8%9C%E0%B9%88%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%99-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/49bc47817c349db2401b0dc9/49bc47817c349db2401b0dc9438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
-        },
-        {
-          "name": "ตอนที่ 4",
-          "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/Sword-Silence-2026-%E0%B8%84%E0%B8%A1%E0%B8%94%E0%B8%B2%E0%B8%9A%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B9%81%E0%B8%9C%E0%B9%88%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%99-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/32444a44f7b9d75335dbf94a/32444a44f7b9d75335dbf94a438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
-        },
-        {
-          "name": "ตอนที่ 5",
-          "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/Sword-Silence-2026-%E0%B8%84%E0%B8%A1%E0%B8%94%E0%B8%B2%E0%B8%9A%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B9%81%E0%B8%9C%E0%B9%88%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%99-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/e3f4a9a2a200e01f35c891fd/e3f4a9a2a200e01f35c891fd438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
-        },
-        {
-          "name": "ตอนที่ 6",
-          "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/Sword-Silence-2026-%E0%B8%84%E0%B8%A1%E0%B8%94%E0%B8%B2%E0%B8%9A%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B9%81%E0%B8%9C%E0%B9%88%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%99-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/70bf595d3e50e0cc6cfd2ce0/70bf595d3e50e0cc6cfd2ce0438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
-        },
-        {
-          "name": "ตอนที่ 7",
-          "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/Sword-Silence-2026-%E0%B8%84%E0%B8%A1%E0%B8%94%E0%B8%B2%E0%B8%9A%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B9%81%E0%B8%9C%E0%B9%88%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%99-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/f89ed3d97a510567c9e7d423/f89ed3d97a510567c9e7d423438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdr.com/"
-        },
-        {
-          "name": "ตอนที่ 8",
-          "info": "ซับไทย",
-          "image": "https://www.123-hdr.com/wp-content/uploads/2026/11/Sword-Silence-2026-%E0%B8%84%E0%B8%A1%E0%B8%94%E0%B8%B2%E0%B8%9A%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B9%81%E0%B8%9C%E0%B9%88%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%99-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/47b38622112d8fda9656f118/47b38622112d8fda9656f118438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdr.com/"
-        },
-        {
-          "name": "ตอนที่ 9",
-          "info": "ซับไทย",
-          "image": "https://www.123-hdr.com/wp-content/uploads/2026/11/Sword-Silence-2026-%E0%B8%84%E0%B8%A1%E0%B8%94%E0%B8%B2%E0%B8%9A%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B9%81%E0%B8%9C%E0%B9%88%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%99-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/e13c18325c9a38c9db75760f/e13c18325c9a38c9db75760f438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdr.com/"
-        },
-        {
-          "name": "ตอนที่ 10",
-          "info": "ซับไทย",
-          "image": "https://www.123-hdr.com/wp-content/uploads/2026/11/Sword-Silence-2026-%E0%B8%84%E0%B8%A1%E0%B8%94%E0%B8%B2%E0%B8%9A%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B9%81%E0%B8%9C%E0%B9%88%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%99-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/912e52b0fb47e28d3188630b/912e52b0fb47e28d3188630b438.m3u8",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgxA2HY0ltZaeQ9WmqQ4tYunECsW3eNTBR3M0pfvAJ1g&s=10",
+          "url": "https://main.24playerhd.com/m3u8/16f7457bec97d6565e9293ad/16f7457bec97d6565e9293ad438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         }
@@ -1070,61 +797,6 @@
       ]
     },
     {
-      "name": "Nine to Six (2026) เมื่อหัวใจเริ่มทำงาน",
-      "info": "EP 6",
-      "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/Nine-to-Six-2026-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%97%E0%B8%B3%E0%B8%87%E0%B8%B2%E0%B8%99-300x450.jpg",
-      "stations": [
-        {
-          "name": "ตอนที่ 1",
-          "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/Nine-to-Six-2026-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%97%E0%B8%B3%E0%B8%87%E0%B8%B2%E0%B8%99-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/d1140cb86e4be450e04c5692/d1140cb86e4be450e04c5692438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com/"
-        },
-        {
-          "name": "ตอนที่ 2",
-          "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/Nine-to-Six-2026-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%97%E0%B8%B3%E0%B8%87%E0%B8%B2%E0%B8%99-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/8d0d14cd12f666675bef88c9/8d0d14cd12f666675bef88c9438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com/"
-        },
-        {
-          "name": "ตอนที่ 3",
-          "info": "ซับไทย",
-          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgxA2HY0ltZaeQ9WmqQ4tYunECsW3eNTBR3M0pfvAJ1g&s=10",
-          "url": "https://main.24playerhd.com/m3u8/7dd84f3a06d9894fcdb98c27/7dd84f3a06d9894fcdb98c27438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdr.com/"
-        },
-        {
-          "name": "ตอนที่ 4",
-          "info": "ซับไทย",
-          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgxA2HY0ltZaeQ9WmqQ4tYunECsW3eNTBR3M0pfvAJ1g&s=10",
-          "url": "https://main.24playerhd.com/m3u8/fef7425d5a45e75ff00c10a5/fef7425d5a45e75ff00c10a5438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdr.com/"
-        },
-        {
-          "name": "ตอนที่ 5",
-          "info": "ซับไทย",
-          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgxA2HY0ltZaeQ9WmqQ4tYunECsW3eNTBR3M0pfvAJ1g&s=10",
-          "url": "https://main.24playerhd.com/m3u8/8801fc6920418c569846b490/8801fc6920418c569846b490438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdr.com/"
-        },
-        {
-          "name": "ตอนที่ 6",
-          "info": "ซับไทย",
-          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgxA2HY0ltZaeQ9WmqQ4tYunECsW3eNTBR3M0pfvAJ1g&s=10",
-          "url": "https://main.24playerhd.com/m3u8/16f7457bec97d6565e9293ad/16f7457bec97d6565e9293ad438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdr.com/"
-        }
-      ]
-    },
-    {
       "name": "Sacred Jewel (2026) ศึกชิงมณีศักดิ์สิทธิ์",
       "info": "EP 4",
       "image": "https://www.123-hdr.com/wp-content/uploads/2026/12/Sacred-Jewel-2026-%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%8A%E0%B8%B4%E0%B8%87%E0%B8%A1%E0%B8%93%E0%B8%B5%E0%B8%A8%E0%B8%B1%E0%B8%81%E0%B8%94%E0%B8%B4%E0%B9%8C%E0%B8%AA%E0%B8%B4%E0%B8%97%E0%B8%98%E0%B8%B4%E0%B9%8C-300x450.jpg",
@@ -1164,45 +836,6 @@
       ]
     },
     {
-      "name": "Gift (2026) ของขวัญ",
-      "info": "EP 4",
-      "image": "https://www.123-hdr.com/wp-content/uploads/2026/12/Gift-2026-%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%82%E0%B8%A7%E0%B8%B1%E0%B8%8D-300x450.jpg",
-      "stations": [
-        {
-          "name": "ตอนที่ 1",
-          "info": "ซับไทย",
-          "image": "https://www.123-hdr.com/wp-content/uploads/2026/12/Gift-2026-%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%82%E0%B8%A7%E0%B8%B1%E0%B8%8D-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/5567cc8fa8ff744c34fb5c01/5567cc8fa8ff744c34fb5c01438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
-        },
-        {
-          "name": "ตอนที่ 2",
-          "info": "ซับไทย",
-          "image": "https://www.123-hdr.com/wp-content/uploads/2026/12/Gift-2026-%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%82%E0%B8%A7%E0%B8%B1%E0%B8%8D-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/d49c1a816dc1ac6234780d4b/d49c1a816dc1ac6234780d4b438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
-        },
-        {
-          "name": "ตอนที่ 3",
-          "info": "ซับไทย",
-          "image": "https://www.123-hdr.com/wp-content/uploads/2026/12/Gift-2026-%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%82%E0%B8%A7%E0%B8%B1%E0%B8%8D-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/497d9a61d1750842039fcc00/497d9a61d1750842039fcc00438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
-        },
-        {
-          "name": "ตอนที่ 4",
-          "info": "ซับไทย",
-          "image": "https://www.123-hdr.com/wp-content/uploads/2026/12/Gift-2026-%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%82%E0%B8%A7%E0%B8%B1%E0%B8%8D-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/8042973b7780011678be974a/8042973b7780011678be974a438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
-        }
-      ]
-    },
-    {
       "name": "Signal 2 (2026) สัญญาณลับ ล่าข้ามเวลา 2",
       "info": "EP 3",
       "image": "https://www.123-hdr.com/wp-content/uploads/2026/12/Signal-2-2026-%E0%B8%AA%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%93%E0%B8%A5%E0%B8%B1%E0%B8%9A-%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2-2-300x450.jpg",
@@ -1230,6 +863,93 @@
           "url": "https://main.24playerhd.com/m3u8/64addd7c02061f29304f3146/64addd7c02061f29304f3146438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdc.com"
+        }
+      ]
+    },
+    {
+      "name": "Sword & Silence (2026) คมดาบพลิกแผ่นดิน",
+      "info": "EP 10",
+      "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/Sword-Silence-2026-%E0%B8%84%E0%B8%A1%E0%B8%94%E0%B8%B2%E0%B8%9A%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B9%81%E0%B8%9C%E0%B9%88%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%99-300x450.jpg",
+      "stations": [
+        {
+          "name": "ตอนที่ 1",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/Sword-Silence-2026-%E0%B8%84%E0%B8%A1%E0%B8%94%E0%B8%B2%E0%B8%9A%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B9%81%E0%B8%9C%E0%B9%88%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%99-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/7dbce1654cb5f461f61135f5/7dbce1654cb5f461f61135f5438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/Sword-Silence-2026-%E0%B8%84%E0%B8%A1%E0%B8%94%E0%B8%B2%E0%B8%9A%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B9%81%E0%B8%9C%E0%B9%88%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%99-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/eea647d9db61d7b7c5465e13/eea647d9db61d7b7c5465e13438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/Sword-Silence-2026-%E0%B8%84%E0%B8%A1%E0%B8%94%E0%B8%B2%E0%B8%9A%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B9%81%E0%B8%9C%E0%B9%88%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%99-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/49bc47817c349db2401b0dc9/49bc47817c349db2401b0dc9438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/Sword-Silence-2026-%E0%B8%84%E0%B8%A1%E0%B8%94%E0%B8%B2%E0%B8%9A%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B9%81%E0%B8%9C%E0%B9%88%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%99-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/32444a44f7b9d75335dbf94a/32444a44f7b9d75335dbf94a438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/Sword-Silence-2026-%E0%B8%84%E0%B8%A1%E0%B8%94%E0%B8%B2%E0%B8%9A%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B9%81%E0%B8%9C%E0%B9%88%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%99-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/e3f4a9a2a200e01f35c891fd/e3f4a9a2a200e01f35c891fd438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 6",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/Sword-Silence-2026-%E0%B8%84%E0%B8%A1%E0%B8%94%E0%B8%B2%E0%B8%9A%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B9%81%E0%B8%9C%E0%B9%88%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%99-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/70bf595d3e50e0cc6cfd2ce0/70bf595d3e50e0cc6cfd2ce0438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 7",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/Sword-Silence-2026-%E0%B8%84%E0%B8%A1%E0%B8%94%E0%B8%B2%E0%B8%9A%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B9%81%E0%B8%9C%E0%B9%88%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%99-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/f89ed3d97a510567c9e7d423/f89ed3d97a510567c9e7d423438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdr.com/"
+        },
+        {
+          "name": "ตอนที่ 8",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2026/11/Sword-Silence-2026-%E0%B8%84%E0%B8%A1%E0%B8%94%E0%B8%B2%E0%B8%9A%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B9%81%E0%B8%9C%E0%B9%88%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%99-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/47b38622112d8fda9656f118/47b38622112d8fda9656f118438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdr.com/"
+        },
+        {
+          "name": "ตอนที่ 9",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2026/11/Sword-Silence-2026-%E0%B8%84%E0%B8%A1%E0%B8%94%E0%B8%B2%E0%B8%9A%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B9%81%E0%B8%9C%E0%B9%88%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%99-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/e13c18325c9a38c9db75760f/e13c18325c9a38c9db75760f438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdr.com/"
+        },
+        {
+          "name": "ตอนที่ 10",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2026/11/Sword-Silence-2026-%E0%B8%84%E0%B8%A1%E0%B8%94%E0%B8%B2%E0%B8%9A%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B9%81%E0%B8%9C%E0%B9%88%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%99-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/912e52b0fb47e28d3188630b/912e52b0fb47e28d3188630b438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdr.com/"
         }
       ]
     },
@@ -1301,6 +1021,298 @@
           "url": "https://main.24playerhd.com/m3u8/cdca538781f99eb6ad508fea/cdca538781f99eb6ad508fea438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
+        }
+      ]
+    },
+    {
+      "name": "The Perfect Lie (2026) รักซ่อนลวง",
+      "info": "EP 12 END",
+      "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Perfect-Lie-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-300x450.jpg",
+      "stations": [
+        {
+          "name": "ตอนที่ 1",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Perfect-Lie-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/274d0723155d36cca14895cb/274d0723155d36cca14895cb438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Perfect-Lie-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/9077d5c3d2a64669fb5dccbd/9077d5c3d2a64669fb5dccbd438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Perfect-Lie-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/8f549894188d10f56451ac61/8f549894188d10f56451ac61438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Perfect-Lie-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/0ac7995d88e799b137b07295/0ac7995d88e799b137b07295168.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Perfect-Lie-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/14c884bdaf0ba92ae11de8a0/14c884bdaf0ba92ae11de8a0438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 6",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Perfect-Lie-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/1afd46a8453e262da1fe4926/1afd46a8453e262da1fe4926438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 7",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Perfect-Lie-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/e652b2834014af06ca6c3396/e652b2834014af06ca6c3396438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 8",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Perfect-Lie-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/bf58dd219a29fdf19ee7d7f7/bf58dd219a29fdf19ee7d7f7438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 9",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Perfect-Lie-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/b2bd7d2270eba4deed658ad1/b2bd7d2270eba4deed658ad1438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 10",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Perfect-Lie-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/3c57e8b42e4f9b793eaf22e3/3c57e8b42e4f9b793eaf22e3438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 11",
+          "info": "ซับไทย",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCBxZ-VyQLA0AAAUfAjILCqdBhKU-jwZXrH53UKuUedQ&s=10",
+          "url": "https://main.24playerhd.com/m3u8/5eb71ebf509171b66955d328/5eb71ebf509171b66955d328438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdr.com/"
+        },
+        {
+          "name": "ตอนที่ 12 END",
+          "info": "ซับไทย",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCBxZ-VyQLA0AAAUfAjILCqdBhKU-jwZXrH53UKuUedQ&s=10",
+          "url": "https://main.24playerhd.com/m3u8/be11a2fb37f944e9ce31180f/be11a2fb37f944e9ce31180f438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdr.com/"
+        }
+      ]
+    },
+    {
+      "name": "The Remarried Empress (2026) การแต่งงานครั้งใหม่ของจักรพรรดินี",
+      "info": "EP 10 END",
+      "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/The-Remarried-Empress-2026-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%87%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%B5-300x450.jpg",
+      "stations": [
+        {
+          "name": "ตอนที่ 1",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/The-Remarried-Empress-2026-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%87%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%B5-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/c9a2b7b74baf917c685b03d6/c9a2b7b74baf917c685b03d6438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/The-Remarried-Empress-2026-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%87%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%B5-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/0234b18bb35aba69257ad095/0234b18bb35aba69257ad095438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/The-Remarried-Empress-2026-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%87%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%B5-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/8a0f651537299c10bf18d9fa/8a0f651537299c10bf18d9fa438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/The-Remarried-Empress-2026-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%87%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%B5-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/f77620590e655e669c142e0a/f77620590e655e669c142e0a438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/The-Remarried-Empress-2026-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%87%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%B5-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/829bcfa82101c3c7d10e3e03/829bcfa82101c3c7d10e3e03438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 6",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/The-Remarried-Empress-2026-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%87%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%B5-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/bf29d58d3f3601ef9cac2999/bf29d58d3f3601ef9cac2999438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 7",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/The-Remarried-Empress-2026-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%87%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%B5-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/9d2e5af45b599d798690ecb6/9d2e5af45b599d798690ecb6438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 8",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/The-Remarried-Empress-2026-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%87%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%B5-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/de0ad6b6d251581754899a4a/de0ad6b6d251581754899a4a438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 9",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/The-Remarried-Empress-2026-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%87%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%B5-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/0479c885b12ed67e5c43e339/0479c885b12ed67e5c43e339438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 10 END",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/The-Remarried-Empress-2026-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%87%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%B5-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/a5f6ff22f2d734850edeb268/a5f6ff22f2d734850edeb268438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        }
+      ]
+    },
+    {
+      "name": "What a Boss Wants (2026)",
+      "info": "EP 10",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT783Ls2q1KYcQvELDljx0byUGXaIhjxShazhabdjG7gA&s=10",
+      "stations": [
+        {
+          "name": "ตอนที่ 1",
+          "info": "ซับไทย",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT783Ls2q1KYcQvELDljx0byUGXaIhjxShazhabdjG7gA&s=10",
+          "url": "https://main.24playerhd.com/newplaylist/8b7d4ddd8bbe63f8a0655dae/8b7d4ddd8bbe63f8a0655dae438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/What-a-Boss-Wants-2026-300x450.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/0d4dca0513d2a9507da9fc3b/0d4dca0513d2a9507da9fc3b438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/What-a-Boss-Wants-2026-300x450.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/44c8cb83e243cdba1a32d7cc/44c8cb83e243cdba1a32d7cc438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/What-a-Boss-Wants-2026-300x450.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/09f0c61deceb28ea622e37fc/09f0c61deceb28ea622e37fc438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/What-a-Boss-Wants-2026-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/39a3f33c5980b4fafdcfc015/39a3f33c5980b4fafdcfc015438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 6",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/What-a-Boss-Wants-2026-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/98ee0d5b75b4d5de6f69eed2/98ee0d5b75b4d5de6f69eed2438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 7",
+          "info": "ซับไทย",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT783Ls2q1KYcQvELDljx0byUGXaIhjxShazhabdjG7gA&s=10",
+          "url": "https://main.24playerhd.com/m3u8/d1701e29e3d05b6d04af6a72/d1701e29e3d05b6d04af6a72438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdr.com/"
+        },
+        {
+          "name": "ตอนที่ 8",
+          "info": "ซับไทย",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT783Ls2q1KYcQvELDljx0byUGXaIhjxShazhabdjG7gA&s=10",
+          "url": "https://main.24playerhd.com/m3u8/57a56ba6ffa9e7fdec4a790e/57a56ba6ffa9e7fdec4a790e438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdr.com/"
+        },
+        {
+          "name": "ตอนที่ 9",
+          "info": "ซับไทย",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT783Ls2q1KYcQvELDljx0byUGXaIhjxShazhabdjG7gA&s=10",
+          "url": "https://main.24playerhd.com/m3u8/30488e3608bcbfe36512d642/30488e3608bcbfe36512d642438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdr.com/"
+        },
+        {
+          "name": "ตอนที่ 10",
+          "info": "ซับไทย",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT783Ls2q1KYcQvELDljx0byUGXaIhjxShazhabdjG7gA&s=10",
+          "url": "https://main.24playerhd.com/m3u8/0ba8ff648eb93566eea09b80/0ba8ff648eb93566eea09b80438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdr.com/"
+        }
+      ]
+    },
+    {
+      "name": "Merry Berry Love (2026) ป่วนหัวใจยัยสตรอว์เบอร์รี",
+      "info": "EP 1",
+      "image": "https://seriesdays.com/wp-content/uploads/2026/11/%E0%B8%9B%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B8%A2%E0%B8%B1%E0%B8%A2%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%A7%E0%B9%8C%E0%B9%80%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B5-400x600.webp",
+      "stations": [
+        {
+          "name": "ตอนที่ 1",
+          "info": "ซับไทย",
+          "image": "https://seriesdays.com/wp-content/uploads/2026/11/%E0%B8%9B%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B8%A2%E0%B8%B1%E0%B8%A2%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%A7%E0%B9%8C%E0%B9%80%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B5-400x600.webp",
+          "url": "https://main.24playerhd.com/m3u8/b692912b06a715d32f969b50/b692912b06a715d32f969b50438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
         }
       ]
     }
