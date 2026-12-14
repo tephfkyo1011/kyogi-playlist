@@ -1,68 +1,92 @@
 {
-  "name": "🇯🇵 ซีรีส์ญี่ปุ่น - ปี 2026",
+  "name": "🇯🇵 ซีรีส์ญี่ปุ่น - ปี 2025",
   "author": "KYO GI",
-  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsUT-dHOShijSuao83hQkvwyZNlyIJU8JufKMcI71yhw&s=10",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHcwpTXOwrPxo8j-Jt_eSsG9axa6SUAfUtfCfRhAheUw&s=10",
   "groups": [
     {
-      "name": "Extraordinary Attorney Minami (2026) มินามิ ทนายอัจฉริยะ",
-      "info": "EP 7",
-      "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/Extraordinary-Attorney-Minami-2026-%E0%B8%A1%E0%B8%B4%E0%B8%99%E0%B8%B2%E0%B8%A1%E0%B8%B4-%E0%B8%97%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%AD%E0%B8%B1%E0%B8%88%E0%B8%89%E0%B8%A3%E0%B8%B4%E0%B8%A2%E0%B8%B0-300x450.jpg",
+      "name": "Dr.Ashura (2025) หัตถ์อาชูระ",
+      "info": "EP 10",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRppN-qfXk2lVnEdH-lIj9xXZ_GV6CY4Cc1EDtZSIJgSQ&s=10",
       "stations": [
         {
           "name": "ตอนที่ 1",
-          "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/Extraordinary-Attorney-Minami-2026-%E0%B8%A1%E0%B8%B4%E0%B8%99%E0%B8%B2%E0%B8%A1%E0%B8%B4-%E0%B8%97%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%AD%E0%B8%B1%E0%B8%88%E0%B8%89%E0%B8%A3%E0%B8%B4%E0%B8%A2%E0%B8%B0-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/0019350d485f93278e4a076f/0019350d485f93278e4a076f438.m3u8",
+          "info": "พากย์ไทย",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRppN-qfXk2lVnEdH-lIj9xXZ_GV6CY4Cc1EDtZSIJgSQ&s=10",
+          "url": "https://test1.ok-720.com/api/stream/81bc03780d7b2e5db72bc09cd543a59b6ef95042df30661e04365b0cab50fe89/playerlist.m3u8?token=2fb0d6c6eddf847cd7de50d8cf436b21f6f9fa535d4d96e07a536d2d31f41457&expires=1795926598&parent=myserieshd.com&sid=735b2495",
           "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
+          "referer": "https://myserieshd.com/"
         },
         {
           "name": "ตอนที่ 2",
-          "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/Extraordinary-Attorney-Minami-2026-%E0%B8%A1%E0%B8%B4%E0%B8%99%E0%B8%B2%E0%B8%A1%E0%B8%B4-%E0%B8%97%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%AD%E0%B8%B1%E0%B8%88%E0%B8%89%E0%B8%A3%E0%B8%B4%E0%B8%A2%E0%B8%B0-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/ec181e15ede9c370aaa45686/ec181e15ede9c370aaa45686438.m3u8",
+          "info": "พากย์ไทย",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRppN-qfXk2lVnEdH-lIj9xXZ_GV6CY4Cc1EDtZSIJgSQ&s=10",
+          "url": "https://test1.ok-720.com/api/stream/d7bd59780d2c7659b128ccc0d647a6c93efc0345da31351a5f6f0e5af953ab88/playerlist.m3u8?token=9636ede59670341b06a7d42ce9f0be4ac8a5ed8f342213a12fac62dd49bebf41&expires=1795926672&parent=myserieshd.com&sid=735b2495",
           "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
+          "referer": "https://myserieshd.com/"
         },
         {
           "name": "ตอนที่ 3",
           "info": "พากย์ไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/Extraordinary-Attorney-Minami-2026-%E0%B8%A1%E0%B8%B4%E0%B8%99%E0%B8%B2%E0%B8%A1%E0%B8%B4-%E0%B8%97%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%AD%E0%B8%B1%E0%B8%88%E0%B8%89%E0%B8%A3%E0%B8%B4%E0%B8%A2%E0%B8%B0-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/b3e1604f7adebd0a49aa3c5c/b3e1604f7adebd0a49aa3c5c438.m3u8",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRppN-qfXk2lVnEdH-lIj9xXZ_GV6CY4Cc1EDtZSIJgSQ&s=10",
+          "url": "https://test1.ok-720.com/api/stream/d0bb0a7f0a7c2908e07b98c68640a0cb3cfb03468f67601d013c0a0fac53f98b/playerlist.m3u8?token=e4b8646150a6a4fb09238d8e4103c1f8245894adc13960886909b23dd3ab4783&expires=1795926750&parent=myserieshd.com&sid=735b2495",
           "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
+          "referer": "https://myserieshd.com/"
         },
         {
           "name": "ตอนที่ 4",
-          "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/Extraordinary-Attorney-Minami-2026-%E0%B8%A1%E0%B8%B4%E0%B8%99%E0%B8%B2%E0%B8%A1%E0%B8%B4-%E0%B8%97%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%AD%E0%B8%B1%E0%B8%88%E0%B8%89%E0%B8%A3%E0%B8%B4%E0%B8%A2%E0%B8%B0-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/7ff060b82ad5db0881fde703/7ff060b82ad5db0881fde703438.m3u8",
+          "info": "พากย์ไทย",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRppN-qfXk2lVnEdH-lIj9xXZ_GV6CY4Cc1EDtZSIJgSQ&s=10",
+          "url": "https://test1.ok-720.com/api/stream/d0bd0c740e7b7b5ee22ace9dd347a6c83eaf5f11d9676049506a0f5dad50a78f/playerlist.m3u8?token=09098cd2cee00afd77af97fa7270a09a5a12aeb740e321f8bd0e2a147bb72a31&expires=1795926780&parent=myserieshd.com&sid=735b2495",
           "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
+          "referer": "https://myserieshd.com/"
         },
         {
           "name": "ตอนที่ 5",
-          "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/Extraordinary-Attorney-Minami-2026-%E0%B8%A1%E0%B8%B4%E0%B8%99%E0%B8%B2%E0%B8%A1%E0%B8%B4-%E0%B8%97%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%AD%E0%B8%B1%E0%B8%88%E0%B8%89%E0%B8%A3%E0%B8%B4%E0%B8%A2%E0%B8%B0-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/a8fcade84c45d41678c31734/a8fcade84c45d41678c31734438.m3u8",
+          "info": "พากย์ไทย",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRppN-qfXk2lVnEdH-lIj9xXZ_GV6CY4Cc1EDtZSIJgSQ&s=10",
+          "url": "https://test1.ok-720.com/api/stream/d4ec587a0a7b775cb42cccc5831da49a6bab56458d67644f543c5b07f855f9d8/playerlist.m3u8?token=994c7322241da622c8ab7409e804e44fce9f784e04d5a55c91b8cd31ecfb0528&expires=1795926804&parent=myserieshd.com&sid=735b2495",
           "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
+          "referer": "https://myserieshd.com/"
         },
         {
           "name": "ตอนที่ 6",
-          "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/Extraordinary-Attorney-Minami-2026-%E0%B8%A1%E0%B8%B4%E0%B8%99%E0%B8%B2%E0%B8%A1%E0%B8%B4-%E0%B8%97%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%AD%E0%B8%B1%E0%B8%88%E0%B8%89%E0%B8%A3%E0%B8%B4%E0%B8%A2%E0%B8%B0-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/f77a5e0419dc521a00a4d014/f77a5e0419dc521a00a4d014438.m3u8",
+          "info": "พากย์ไทย",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRppN-qfXk2lVnEdH-lIj9xXZ_GV6CY4Cc1EDtZSIJgSQ&s=10",
+          "url": "https://test1.ok-720.com/api/stream/d2b103755e2c2c5ee627c093831da6cb6baa561788373018033e545daa5da888/playerlist.m3u8?token=f25fcc6ee9b8d3b2f115d746d50ed23cd193ff6b5650e5171e8f72252e49af69&expires=1795926853&parent=myserieshd.com&sid=735b2495",
           "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
+          "referer": "https://myserieshd.com/"
         },
         {
           "name": "ตอนที่ 7",
-          "info": "ซับไทย",
-          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/Extraordinary-Attorney-Minami-2026-%E0%B8%A1%E0%B8%B4%E0%B8%99%E0%B8%B2%E0%B8%A1%E0%B8%B4-%E0%B8%97%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%AD%E0%B8%B1%E0%B8%88%E0%B8%89%E0%B8%A3%E0%B8%B4%E0%B8%A2%E0%B8%B0-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/e5e9a32cbe9ff0efc752ba65/e5e9a32cbe9ff0efc752ba65438.m3u8",
+          "info": "พากย์ไทย",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRppN-qfXk2lVnEdH-lIj9xXZ_GV6CY4Cc1EDtZSIJgSQ&s=10",
+          "url": "https://test1.ok-720.com/api/stream/d5bc0375587b780cb7289dc1d243f6983cab07118b67651b066d5b0ef904af89/playerlist.m3u8?token=c66de6ad69232a367b861bb3331c25e7dcd7c9c68490af2e41a4cb02410e1557&expires=1795926884&parent=myserieshd.com&sid=735b2495",
           "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
+          "referer": "https://myserieshd.com/"
+        },
+        {
+          "name": "ตอนที่ 8",
+          "info": "พากย์ไทย",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRppN-qfXk2lVnEdH-lIj9xXZ_GV6CY4Cc1EDtZSIJgSQ&s=10",
+          "url": "https://test1.ok-720.com/api/stream/d3bc0b290d2d775ce526c09cde43acc16fae0215d163301a03385f5dad50a7d8/playerlist.m3u8?token=7dce6a0302caeb8fe3752dc677f2a58e0c4317c6cb106416e8c8899912a137dd&expires=1795926910&parent=myserieshd.com&sid=735b2495",
+          "playInNatPlayer": "true",
+          "referer": "https://myserieshd.com/"
+        },
+        {
+          "name": "ตอนที่ 9",
+          "info": "พากย์ไทย",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRppN-qfXk2lVnEdH-lIj9xXZ_GV6CY4Cc1EDtZSIJgSQ&s=10",
+          "url": "https://test1.ok-720.com/api/stream/d0b80878587a2a0cb42bcd94df1dacca39ac5e40d0316618033f5a0aab5dafdf/playerlist.m3u8?token=e80f8d907551f90c34f696903d73928bebb341b32b72148d21bc851852931e79&expires=1795926929&parent=myserieshd.com&sid=735b2495",
+          "playInNatPlayer": "true",
+          "referer": "https://myserieshd.com/"
+        },
+        {
+          "name": "ตอนที่ 10",
+          "info": "พากย์ไทย",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRppN-qfXk2lVnEdH-lIj9xXZ_GV6CY4Cc1EDtZSIJgSQ&s=10",
+          "url": "https://test1.ok-720.com/api/stream/82b8082b097b2a09e3299fc2df43f79a3ffb5110da61634f016d5f07fe56af80/playerlist.m3u8?token=cecb3f383295787b88f8f42e8f8961898e734d2af48dad21908e59ba2a7dd38f&expires=1795926954&parent=myserieshd.com&sid=735b2495",
+          "playInNatPlayer": "true",
+          "referer": "https://myserieshd.com/"
         }
       ]
     }
