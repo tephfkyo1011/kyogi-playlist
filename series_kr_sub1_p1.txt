@@ -1398,7 +1398,7 @@
     },
     {
       "name": "Dead-End Job (2026) งานสนุก จะตาย",
-      "info": "EP 8",
+      "info": "EP 8 END",
       "image": "https://www.123-hdr.com/wp-content/uploads/2026/10/Dead-End-Job-2026-%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%AA%E0%B8%99%E0%B8%B8%E0%B8%81-%E0%B8%88%E0%B8%B0%E0%B8%95%E0%B8%B2%E0%B8%A2-300x450.jpg",
       "stations": [
         {
