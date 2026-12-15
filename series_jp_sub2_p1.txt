@@ -84,7 +84,7 @@
     },
     {
       "name": "Vivant (2023) ตายไม่ได้",
-      "info": "EP 1",
+      "info": "EP 2",
       "image": "https://www.123-hdr.com/wp-content/uploads/2023/12/Vivant-2023-%E0%B8%95%E0%B8%B2%E0%B8%A2%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89-300x450.jpg",
       "stations": [
         {
@@ -93,6 +93,14 @@
           "image": "https://www.123-hdr.com/wp-content/uploads/2023/12/Vivant-2023-%E0%B8%95%E0%B8%B2%E0%B8%A2%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89-300x450.jpg",
           "url": "https://main.24playerhd.com/m3u8/88096ab0bf97620aae421744/88096ab0bf97620aae421744168.m3u8",
           "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2023/12/Vivant-2023-%E0%B8%95%E0%B8%B2%E0%B8%A2%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/55717de45e000f1c0fff1467/55717de45e000f1c0fff1467168.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdr.com/"
         }
       ]
     }
