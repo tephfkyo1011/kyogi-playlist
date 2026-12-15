@@ -4,9 +4,9 @@
   "image": "https://flagcdn.com/w320/cn.png",
   "groups": [
     {
-      "name": "📂 รวมทั้งหมด",
-      "info": "ว่าง",
-      "image": "https://flagcdn.com/w320/cn.png",
+      "name": "📂 ปี 2026",
+      "info": "25 เรื่อง",
+      "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/As-Promised-2026-เมื่อรักเป็นดั่งสัญญา-187x269.jpg",
       "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/series_cn_sub1_p1.txt",
       "import": false
     }
