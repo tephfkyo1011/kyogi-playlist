@@ -12,109 +12,85 @@
           "name": "ตอนที่ 1",
           "info": "พากย์ไทย",
           "image": "https://i.mycdn.me/image?id=910196331481&t=50&plc=WEB&tkn=*vA8udTSmmrTznuR8my3FJHamrA4&fn=external_47",
-          "url": "https://ok.ru/videoembed/2366276045529?autoplay=1",
-          "embed": "true",
-          "referer": "https://ok.ru/",
-          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
+          "url": "https://ok.ru/video/2366276045529",
+          "referer": "https://ok.ru/"
         },
         {
           "name": "ตอนที่ 2",
           "info": "พากย์ไทย",
           "image": "https://i.mycdn.me/image?id=910196331481&t=50&plc=WEB&tkn=*vA8udTSmmrTznuR8my3FJHamrA4&fn=external_47",
-          "url": "https://ok.ru/videoembed/2366275717849?autoplay=1",
-          "embed": "true",
-          "referer": "https://ok.ru/",
-          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
+          "url": "https://ok.ru/video/2366275717849",
+          "referer": "https://ok.ru/"
         },
         {
           "name": "ตอนที่ 3",
           "info": "พากย์ไทย",
           "image": "https://i.mycdn.me/image?id=910196331481&t=50&plc=WEB&tkn=*vA8udTSmmrTznuR8my3FJHamrA4&fn=external_47",
-          "url": "https://ok.ru/videoembed/2366275652313?autoplay=1",
-          "embed": "true",
-          "referer": "https://ok.ru/",
-          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
+          "url": "https://ok.ru/video/2366275652313",
+          "referer": "https://ok.ru/"
         },
         {
           "name": "ตอนที่ 4",
           "info": "พากย์ไทย",
           "image": "https://i.mycdn.me/image?id=910196331481&t=50&plc=WEB&tkn=*vA8udTSmmrTznuR8my3FJHamrA4&fn=external_47",
-          "url": "https://ok.ru/videoembed/2366275324633?autoplay=1",
-          "embed": "true",
-          "referer": "https://ok.ru/",
-          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
+          "url": "https://ok.ru/video/2366275324633",
+          "referer": "https://ok.ru/"
         },
         {
           "name": "ตอนที่ 5",
           "info": "พากย์ไทย",
           "image": "https://i.mycdn.me/image?id=910196331481&t=50&plc=WEB&tkn=*vA8udTSmmrTznuR8my3FJHamrA4&fn=external_47",
-          "url": "https://ok.ru/videoembed/2366275128025?autoplay=1",
-          "embed": "true",
-          "referer": "https://ok.ru/",
-          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
+          "url": "https://ok.ru/video/2366275128025",
+          "referer": "https://ok.ru/"
         },
         {
           "name": "ตอนที่ 6",
           "info": "พากย์ไทย",
           "image": "https://i.mycdn.me/image?id=910196331481&t=50&plc=WEB&tkn=*vA8udTSmmrTznuR8my3FJHamrA4&fn=external_47",
-          "url": "https://ok.ru/videoembed/2366274865881?autoplay=1",
-          "embed": "true",
-          "referer": "https://ok.ru/",
-          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
+          "url": "https://ok.ru/video/2366274865881",
+          "referer": "https://ok.ru/"
         },
         {
           "name": "ตอนที่ 7",
           "info": "พากย์ไทย",
           "image": "https://i.mycdn.me/image?id=910196331481&t=50&plc=WEB&tkn=*vA8udTSmmrTznuR8my3FJHamrA4&fn=external_47",
-          "url": "https://ok.ru/videoembed/2366274800345?autoplay=1",
-          "embed": "true",
-          "referer": "https://ok.ru/",
-          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
+          "url": "https://ok.ru/video/2366274800345",
+          "referer": "https://ok.ru/"
         },
         {
           "name": "ตอนที่ 8",
           "info": "พากย์ไทย",
           "image": "https://i.mycdn.me/image?id=910196331481&t=50&plc=WEB&tkn=*vA8udTSmmrTznuR8my3FJHamrA4&fn=external_47",
-          "url": "https://ok.ru/videoembed/2366274734809?autoplay=1",
-          "embed": "true",
-          "referer": "https://ok.ru/",
-          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
+          "url": "https://ok.ru/video/2366274734809",
+          "referer": "https://ok.ru/"
         },
         {
           "name": "ตอนที่ 9",
           "info": "พากย์ไทย",
           "image": "https://i.mycdn.me/image?id=910196331481&t=50&plc=WEB&tkn=*vA8udTSmmrTznuR8my3FJHamrA4&fn=external_47",
-          "url": "https://ok.ru/videoembed/2366274669273?autoplay=1",
-          "embed": "true",
-          "referer": "https://ok.ru/",
-          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
+          "url": "https://ok.ru/video/2366274669273",
+          "referer": "https://ok.ru/"
         },
         {
           "name": "ตอนที่ 10",
           "info": "พากย์ไทย",
           "image": "https://i.mycdn.me/image?id=910196331481&t=50&plc=WEB&tkn=*vA8udTSmmrTznuR8my3FJHamrA4&fn=external_47",
-          "url": "https://ok.ru/videoembed/2366274210521?autoplay=1",
-          "embed": "true",
-          "referer": "https://ok.ru/",
-          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
+          "url": "https://ok.ru/video/2366274210521",
+          "referer": "https://ok.ru/"
         },
         {
           "name": "ตอนที่ 11",
           "info": "พากย์ไทย",
           "image": "https://i.mycdn.me/image?id=910196331481&t=50&plc=WEB&tkn=*vA8udTSmmrTznuR8my3FJHamrA4&fn=external_47",
-          "url": "https://ok.ru/videoembed/2366274079449?autoplay=1",
-          "embed": "true",
-          "referer": "https://ok.ru/",
-          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
+          "url": "https://ok.ru/video/2366274079449",
+          "referer": "https://ok.ru/"
         },
         {
           "name": "ตอนที่ 12 END",
           "info": "พากย์ไทย",
           "image": "https://i.mycdn.me/image?id=910196331481&t=50&plc=WEB&tkn=*vA8udTSmmrTznuR8my3FJHamrA4&fn=external_47",
-          "url": "https://ok.ru/videoembed/2366274013913?autoplay=1",
-          "embed": "true",
-          "referer": "https://ok.ru/",
-          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
+          "url": "https://ok.ru/video/2366274013913",
+          "referer": "https://ok.ru/"
         }
       ]
     }
