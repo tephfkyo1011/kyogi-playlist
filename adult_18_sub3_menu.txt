@@ -1,41 +1,20 @@
 {
-  "name": "🔞 หนัง ผู้ใหญ่ - ฝรั่ง",
+  "name": "🔞 หนัง ผู้ใหญ่ - จีน",
   "author": "KYO GI",
-  "image": "https://ww.avsubthai.men/wp-content/uploads/2025/10/August-Skye-House-Of-Silk.webp",
+  "image": "https://ww.avsubthai.men/wp-content/uploads/2021/10/91CM-182.webp",
   "groups": [
     {
-      "name": "📄 ฝรั่ง (หน้า 1)",
+      "name": "📄 จีน (หน้า 1)",
       "info": "50 เรื่อง",
-      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/10/August-Skye-House-Of-Silk.webp",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/10/91CM-182.webp",
       "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub3_p1.txt",
       "import": false
     },
     {
-      "name": "📄 ฝรั่ง (หน้า 2)",
-      "info": "50 เรื่อง",
-      "image": "https://ww.avsubthai.men/wp-content/uploads/2024/02/Stiff-Competition.webp",
+      "name": "📄 จีน (หน้า 2)",
+      "info": "19 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2024/06/MDX-0236-02.webp",
       "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub3_p2.txt",
-      "import": false
-    },
-    {
-      "name": "📄 ฝรั่ง (หน้า 3)",
-      "info": "50 เรื่อง",
-      "image": "https://ww.avsubthai.men/wp-content/uploads/2020/10/102untitled.webp",
-      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub3_p3.txt",
-      "import": false
-    },
-    {
-      "name": "📄 ฝรั่ง (หน้า 4)",
-      "info": "50 เรื่อง",
-      "image": "https://ww.avsubthai.men/wp-content/uploads/2020/03/Untitled-1-1.webp",
-      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub3_p4.txt",
-      "import": false
-    },
-    {
-      "name": "📄 ฝรั่ง (หน้า 5)",
-      "info": "20 เรื่อง",
-      "image": "https://ww.avsubthai.men/wp-content/uploads/2019/07/Untitled-1-18.webp",
-      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub3_p5.txt",
       "import": false
     }
   ]
