@@ -4,17 +4,17 @@
   "image": "https://www.dropbox.com/scl/fi/belvnekq5pfbw795tjujz/.gif?rlkey=oh7a0eze34bl6f4m0vairk46w&dl=1",
   "groups": [
     {
-      "name": "📂 หนังปี 2026",
-      "info": "15 เรื่อง",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTslE3J-r03iach1nSRWQXwkX2MsnsK6UbrdnEHGzn_sA&s=10",
-      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/movie_kyogi_sub1_p1.txt",
-      "import": false
-    },
-    {
       "name": "📂 หนังภาคต่อ",
       "info": "68 เรื่อง (2 หน้า)",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG9xOkvAX3Cbqz1LVqFtRHzZlSCumq6twMZ7taG-qIaw&s=10",
-      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/movie_kyogi_sub2_menu.txt",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/movie_kyogi_sub1_menu.txt",
+      "import": false
+    },
+    {
+      "name": "📂 หนังปี 2026",
+      "info": "15 เรื่อง",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTslE3J-r03iach1nSRWQXwkX2MsnsK6UbrdnEHGzn_sA&s=10",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/movie_kyogi_sub2_p1.txt",
       "import": false
     }
   ]
