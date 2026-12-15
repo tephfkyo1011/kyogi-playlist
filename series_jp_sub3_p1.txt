@@ -5,7 +5,7 @@
   "groups": [
     {
       "name": "GTO ครูซ่าปราบขาโจ๋ (1998)",
-      "info": "EP 2",
+      "info": "EP 3",
       "image": "https://i.mycdn.me/image?id=910196331481&t=50&plc=WEB&tkn=*vA8udTSmmrTznuR8my3FJHamrA4&fn=external_47",
       "stations": [
         {
@@ -22,6 +22,15 @@
           "info": "พากย์ไทย",
           "image": "https://i.mycdn.me/image?id=910196331481&t=50&plc=WEB&tkn=*vA8udTSmmrTznuR8my3FJHamrA4&fn=external_47",
           "url": "https://ok.ru/videoembed/2366275717849?autoplay=1",
+          "embed": "true",
+          "referer": "https://ok.ru/",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "พากย์ไทย",
+          "image": "https://i.mycdn.me/image?id=910196331481&t=50&plc=WEB&tkn=*vA8udTSmmrTznuR8my3FJHamrA4&fn=external_47",
+          "url": "https://ok.ru/videoembed/2366275652313?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
