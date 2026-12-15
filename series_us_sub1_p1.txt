@@ -1,0 +1,126 @@
+{
+  "name": "🇺🇸 ซีรีส์ฝรั่ง - ปี 2026",
+  "author": "KYO GI",
+  "image": "https://flagcdn.com/w320/us.png",
+  "groups": [
+    {
+      "name": "Carrie (2026) แครี่ สาวสยอง",
+      "info": "EP 16",
+      "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Carrie-2026-187x269.jpg",
+      "stations": [
+        {
+          "name": "ตอนที่ 1",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Carrie-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/0f03aaf8a44063dbc7742df0/0f03aaf8a44063dbc7742df0.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 1",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Carrie-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/20fc48ce9e7ed911247fe030/20fc48ce9e7ed911247fe030.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Carrie-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/e430bad94058e2be0be65a62/e430bad94058e2be0be65a62.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Carrie-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/ea8eb0151f240af428e90815/ea8eb0151f240af428e90815.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Carrie-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/9f7887c08f0e466d506bbba8/9f7887c08f0e466d506bbba8.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Carrie-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/feda629ecfb4026c008d38e2/feda629ecfb4026c008d38e2.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Carrie-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/2de91cad467ea0e82a35c178/2de91cad467ea0e82a35c178.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Carrie-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/f8c36f1cc85b93c7b1da505a/f8c36f1cc85b93c7b1da505a.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Carrie-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/22daa203a994c5a51aad679f/22daa203a994c5a51aad679f.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Carrie-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/46d7c521911ce2d163ced043/46d7c521911ce2d163ced043.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 6",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Carrie-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/0f46b4788e3fae63e301c3d2/0f46b4788e3fae63e301c3d2.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 6",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Carrie-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/59c18f91244e4a53a84d281f/59c18f91244e4a53a84d281f.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 7",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Carrie-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/779f5e311275b368746885da/779f5e311275b368746885da.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 7",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Carrie-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/4fceade0ddbd3061048098be/4fceade0ddbd3061048098be.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 8",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Carrie-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/fd74e0fede35e6759f72df04/fd74e0fede35e6759f72df04.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 8",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/Carrie-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/c031b19f1def7d6d606b8e6b/c031b19f1def7d6d606b8e6b.m3u8",
+          "playInNatPlayer": "true"
+        }
+      ]
+    }
+  ]
+}
