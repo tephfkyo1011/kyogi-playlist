@@ -1,20 +1,601 @@
 {
-  "name": "🔞 หนัง ผู้ใหญ่ - จีน",
+  "name": "🔞 หนัง ผู้ใหญ่ - ญี่ปุ่น",
   "author": "KYO GI",
-  "image": "https://ww.avsubthai.men/wp-content/uploads/2026/01/XSJ-155.webp",
+  "image": "https://ww.avsubthai.men/wp-content/uploads/2025/07/10musume-050724_01-Misa-Tsuzuki1.webp",
   "groups": [
     {
-      "name": "📄 จีน (หน้า 1)",
+      "name": "📄 ญี่ปุ่น (หน้า 1)",
       "info": "50 เรื่อง",
-      "image": "https://ww.avsubthai.men/wp-content/uploads/2026/01/XSJ-155.webp",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/07/10musume-050724_01-Misa-Tsuzuki1.webp",
       "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p1.txt",
       "import": false
     },
     {
-      "name": "📄 จีน (หน้า 2)",
-      "info": "19 เรื่อง",
-      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/01/Peach-Video-Media-PMU002-Multiplayer-Melee-Bad-Girls-Conquer-the-Principal-with-Their-Body.webp",
+      "name": "📄 ญี่ปุ่น (หน้า 2)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/07/118abf241pl.webp",
       "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p2.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 3)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2019/08/118abp870pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p3.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 4)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2023/02/adn040pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p4.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 5)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2019/09/adn179pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p5.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 6)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2024/06/adn333pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p6.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 7)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/01/adn641pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p7.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 8)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2022/07/atid328pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p8.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 9)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/01/atid623pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p9.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 10)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/11/blk426pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p10.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 11)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2022/05/cawd003pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p11.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 12)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/11/cawd887pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p12.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 13)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2022/06/55csct011pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p13.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 14)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/09/dasd719pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p14.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 15)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/04/dass626pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p15.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 16)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/07/dpgd001sopl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p16.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 17)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/06/dxts001sopl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p17.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 18)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2019/07/eyan011pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p18.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 19)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/08/FC2-PPV-1780072-cover.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p19.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 20)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/07/FLNS114.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p20.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 21)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2022/09/1fsdss457pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p21.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 22)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2024/08/FSDSS-861_1200.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p22.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 23)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2019/08/13gvg012pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p23.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 24)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2019/10/Untitled.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p24.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 25)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/04/hmn690pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p25.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 26)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/06/h_859hrm001pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p26.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 27)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/07/huntc344pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p27.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 28)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2020/09/ipx134pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p28.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 29)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2022/01/ipx494pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p29.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 30)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/11/ipx687pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p30.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 31)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/01/ipx927pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p31.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 32)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2019/07/ipz637pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p32.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 33)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/09/ipzz508pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p33.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 34)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2023/11/h_173jmsz96pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p34.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 35)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2020/12/jul203pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p35.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 36)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/07/jul784pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p36.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 37)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/01/juq246pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p37.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 38)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/04/juq779pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p38.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 39)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2022/01/JUX-546.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p39.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 40)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2022/11/juy812pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p40.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 41)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/05/knip006pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p41.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 42)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2019/07/mdyd960pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p42.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 43)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/01/meyd605pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p43.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 44)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2022/06/miaa122pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p44.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 45)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/09/miab534pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p45.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 46)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/09/mida304pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p46.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 47)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/06/mide467pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p47.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 48)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/08/mide885pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p48.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 49)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/02/midv459pl.jpg",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p49.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 50)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/04/mimk121pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p50.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 51)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/08/mrpa013pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p51.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 52)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/01/h_068mxgs773pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p52.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 53)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2022/07/1nhdtb177pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p53.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 54)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/07/nsfs159pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p54.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 55)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/10/18ntrd037pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p55.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 56)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/03/h_1133pako031pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p56.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 57)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2019/07/pppd571pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p57.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 58)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2020/12/pred222pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p58.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 59)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2023/01/RAS-251.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p59.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 60)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2022/07/rbd830pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p60.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 61)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/04/roe152pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p61.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 62)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2022/06/jav1390.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p62.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 63)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/09/1sdmm041pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p63.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 64)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2023/06/shkd676pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p64.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 65)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/03/SIRO-1690.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p65.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 66)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/06/snis651pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p66.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 67)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2024/08/sone054pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p67.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 68)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/08/sone391pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p68.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 69)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/09/sone853pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p69.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 70)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2022/05/ssis062pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p70.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 71)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2022/02/ssis317pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p71.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 72)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/01/ssis651pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p72.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 73)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2019/07/ssni068pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p73.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 74)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2020/02/ssni474pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p74.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 75)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2022/08/ssni718pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p75.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 76)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/11/ssni953pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p76.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 77)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2023/12/1star755pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p77.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 78)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/04/1stars248pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p78.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 79)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2023/04/1stars771pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p79.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 80)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2024/07/1start100pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p80.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 81)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/08/START-396.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p81.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 82)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2019/07/tek077pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p82.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 83)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2024/09/ure090pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p83.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 84)",
+      "info": "50 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/07/waaa537pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p84.txt",
+      "import": false
+    },
+    {
+      "name": "📄 ญี่ปุ่น (หน้า 85)",
+      "info": "35 เรื่อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/11/84xrw880pl.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p85.txt",
       "import": false
     }
   ]
