@@ -1,0 +1,307 @@
+{
+  "name": "🔞 หนัง ผู้ใหญ่ - ญี่ปุ่น (หน้า 5)",
+  "author": "KYO GI",
+  "image": "https://www.dropbox.com/scl/fi/sfvnom5tjbt5a63vjwwgt/18.gif?rlkey=9zd6s7i6vzi8k6x604mqeklex&dl=1",
+  "stations": [
+    {
+      "name": "ADN-179 ความเหงาที่กัดกินใจ",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2019/09/adn179pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3781&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-184 พักร้อนไปกับน้องเขย",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2020/01/adn184pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3660&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-188 Loneliness  ออเจ้า..ข้าเหงาเหลือเกิน",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2020/08/adn188pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3380&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-190 ชีวิตต้องสู้ ให้ชู้ช่วยผ่อน",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2019/08/adn190pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3852&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-196 ลุงตังเกขอเยไม่ยั้ง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2022/07/adn196pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=2672&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-198 เรื่องมันเศร้าขอเด้าทดแทนคุณ",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2022/05/adn198pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=2814&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-199 สับรางเบาๆ ศีลเราเสมอกัน",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2019/07/adn199pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3910&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-201 Unforgivable สะใภ้บะลักกั๊ก",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2020/01/adn201pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3628&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-202 My Wife Asleep เลี้ยงรุ่นหรือดุ้นเพื่อน",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2020/01/adn202pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3659&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-203 Wife OL มานิ่มๆ แอบจิ้มผู้จัดการสาว",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2020/01/adn203pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3656&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-204 เหงาเกินแก้ขอแหย่สองที",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2022/07/adn204pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=2728&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-210 อดีตฝังใจ ปล่อยในก่อนแต่ง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2019/08/adn210pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3857&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-211 มะเร็งหายสายหื่น",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2019/09/adn211pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3786&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-212 ศีลข้อสามกับข้าวหลามโตเกียว",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2022/07/adn212pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=2714&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-214 วิญญาณสะดุ้งแอบยุ่งเมียพ่อ",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2022/07/adn214pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=2749&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-215 แอลฯไม่ศูนย์ฮันนีมูนน้ำนอง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2019/08/adn215pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3848&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-216 รุกเงียบ เสียบจริงไม่อิงนิยาย",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2019/08/adn216pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3847&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-218 รักเสมอ แค่เผลอนอกใจ",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2019/08/adn218pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3843&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-219 Immorality ชู้จับถ่างห่างแค่กำแพงกั้น",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/06/adn219pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3127&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-225 สมภารกินไก่ลุกเป็นไฟใต้ร่มผ้า",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2019/10/adn225pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3752&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-228 ผู้เฒ่าเด้าตะบัน เฮ้ยนั่นเมียลูก",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2019/10/adn228pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3732&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-230 Be Held Tojo อสุจิเคลื่อน ขอเลื่อนตำแหน่ง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/04/adn230pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=1624&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-231 เพื่อนหมดทุน ค้ำจุนด้วยหม้อ",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/02/adn231pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3211&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-232 Eyes Shame โขยกหูดับผู้กำกับขายฝัน",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/06/adn232pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3126&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-234 เซ็กส์แสนห่วย พ่อช่วยสานฝัน",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2020/03/adn234pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3562&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-239 ศิษย์เก่าเขย่าเพลิน",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/01/adn239pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3254&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-241 Bathroom Fix ซ่อมฝักบัว แทงรัวช่างประปา",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/04/adn241pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3186&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-242 Forgive You เปล่าซึมเศร้า แค่เอาแก้เซ็ง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2020/04/adn242pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=1631&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-244 คู่ซี้ขี้เมื่อย หมีเปื่อยน้ำพุร้อน",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2020/04/adn244pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3514&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-252 แวะชิมต้มฟัก แค่พักหลบฝน",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2020/10/adn252pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3329&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-263 กุมความลับ กระชับช่องแคบ",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2020/10/adn263pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3325&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-266 ครั้งเดียวไม่พอ ขย่มตอแฟนลูก",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/03/adn266pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3206&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-271 โตขึ้นเป็นกอง หมายปองหลั่งใน",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/02/adn271pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3222&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-273 ผัวติดเกมโดนเคลมติดใจ (เมียติดชู้ ผัวติดเกมส์)",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/01/adn273pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3236&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-275 Remote Work เวิร์คฟรอมโฮม เล้าโลมถึงถิ่น",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/04/adn275pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3184&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-281 รักต้องห้ามกับแม่เลี้ยง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/09/adn281pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3028&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-282 ผัวไม่เอาถ่าน อ่อยเพื่อนร่วมงานสนองเงี่ยน",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/06/adn282pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3134&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-282 Part-time Job ชู้เสี่ยงสุ่มไอ้หนุ่มพาร์ทไทม์",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/09/adn282pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3045&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-283 อาสานอกกาย ระบายช่องกาม",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/05/adn283pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3138&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-287 Close Contact วนลูปมาปี้รุ่นพี่ที่คณะ",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/10/adn287pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=2995&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-298 The Bride บ่าวสาวอดล่อพ่อปาดหน้าเค้ก",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/06/adn298pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3118&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-301 มิชชั่นกินรวบควบลูกขี่แม่",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/10/adn301pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3013&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-303 สามีเย็นชา พ่อสามีดีกว่าขี้เงี่ยนเย็ดได้ทั้งวัน",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/04/adn303pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3161&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-303 Confession สะใภ้เหงาเหลาด้วยมือพ่อ",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/05/adn303pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3151&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-304 น้องผัวมีดี…เมียพี่ถึงยอม",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/09/adn304pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3029&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-309 Every Night ผัวแก่สิของแน่ รักแท้ไม่อิ่มท้อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/08/adn309pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3080&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-318 Overtime ล่วงเวลาเสียวเยียวยาผู้จัดการ",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/10/adn318pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3015&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-323 Cheat Partner ใส่โม่งได้เสียแค้นเมียคบชู้",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/10/adn323pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3021&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-324 Secret Mistress ภรรเมียปิดอู่สมสู่ข้างห้อง",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2023/01/adn324pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=2469&type=video",
+      "playInNatPlayer": "true"
+    },
+    {
+      "name": "ADN-329 An Affair ภรรยาใจแตกขอแบกต้นงิ้ว",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/08/adn329pl.webp",
+      "url": "https://3ird.samorn-team.workers.dev/?id=3062&type=video",
+      "playInNatPlayer": "true"
+    }
+  ]
+}
