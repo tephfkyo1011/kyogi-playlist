@@ -11,23 +11,23 @@
       "import": false
     },
     {
+      "name": "📂 ฝรั่ง",
+      "info": "220 เรื่อง (5 หน้า)",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2024/03/22fd0c8419b71fc5645844241272bd8581840869.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub1_menu.txt",
+      "import": false
+    },
+    {
       "name": "📂 ญี่ปุ่น",
       "info": "4235 เรื่อง (85 หน้า)",
-      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/11/hmn760pl.webp",
-      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub1_menu.txt",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/07/10musume-050724_01-Misa-Tsuzuki1.webp",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_menu.txt",
       "import": false
     },
     {
       "name": "📂 จีน",
       "info": "69 เรื่อง (2 หน้า)",
-      "image": "https://ww.avsubthai.men/wp-content/uploads/2026/01/XSJ-155.webp",
-      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_menu.txt",
-      "import": false
-    },
-    {
-      "name": "📂 ฝรั่ง",
-      "info": "220 เรื่อง (5 หน้า)",
-      "image": "https://ww.avsubthai.men/wp-content/uploads/2025/10/August-Skye-House-Of-Silk.webp",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/10/91CM-182.webp",
       "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub3_menu.txt",
       "import": false
     }
