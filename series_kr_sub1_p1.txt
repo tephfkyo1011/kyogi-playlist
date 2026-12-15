@@ -1579,7 +1579,7 @@
           "name": "ตอนที่ 1",
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/09/The-Ordinary-Jackpot-2026-300x450.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/7730ca3f6a1e2c0d22d4573e/7730ca3f6a1e2c0d22d4573e.m3u8",
+          "url": "https://main.24playerhd.com/m3u8/7730ca3f6a1e2c0d22d4573e/7730ca3f6a1e2c0d22d4573e438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         },
@@ -1587,7 +1587,7 @@
           "name": "ตอนที่ 2",
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/09/The-Ordinary-Jackpot-2026-300x450.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/22e8611ee23a2e4afe7fd760/22e8611ee23a2e4afe7fd760.m3u8",
+          "url": "https://main.24playerhd.com/m3u8/22e8611ee23a2e4afe7fd760/22e8611ee23a2e4afe7fd760438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         },
@@ -1595,7 +1595,7 @@
           "name": "ตอนที่ 3",
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/09/The-Ordinary-Jackpot-2026-300x450.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/1f896305d4f853f9e41eefc4/1f896305d4f853f9e41eefc4.m3u8",
+          "url": "https://main.24playerhd.com/m3u8/1f896305d4f853f9e41eefc4/1f896305d4f853f9e41eefc4438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         },
@@ -1603,7 +1603,7 @@
           "name": "ตอนที่ 4",
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/09/The-Ordinary-Jackpot-2026-300x450.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/197020eacccd213817510337/197020eacccd213817510337.m3u8",
+          "url": "https://main.24playerhd.com/m3u8/197020eacccd213817510337/197020eacccd213817510337438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         },
@@ -1611,7 +1611,7 @@
           "name": "ตอนที่ 5",
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/09/The-Ordinary-Jackpot-2026-300x450.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/901440221b33183738af25c8/901440221b33183738af25c8.m3u8",
+          "url": "https://main.24playerhd.com/m3u8/901440221b33183738af25c8/901440221b33183738af25c8438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         },
@@ -1619,7 +1619,7 @@
           "name": "ตอนที่ 6",
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/09/The-Ordinary-Jackpot-2026-300x450.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/371b701309a086e131c01a61/371b701309a086e131c01a61.m3u8",
+          "url": "https://main.24playerhd.com/m3u8/371b701309a086e131c01a61/371b701309a086e131c01a61438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         },
@@ -1627,7 +1627,7 @@
           "name": "ตอนที่ 7",
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/09/The-Ordinary-Jackpot-2026-300x450.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/58084611632cdf2c461b6972/58084611632cdf2c461b6972.m3u8",
+          "url": "https://main.24playerhd.com/m3u8/58084611632cdf2c461b6972/58084611632cdf2c461b6972438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         },
@@ -1635,7 +1635,7 @@
           "name": "ตอนที่ 8",
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/09/The-Ordinary-Jackpot-2026-300x450.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/b12ffe8f90479a12c255973d/b12ffe8f90479a12c255973d.m3u8",
+          "url": "https://main.24playerhd.com/m3u8/b12ffe8f90479a12c255973d/b12ffe8f90479a12c255973d438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         },
@@ -1643,7 +1643,7 @@
           "name": "ตอนที่ 9",
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/09/The-Ordinary-Jackpot-2026-300x450.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/1adb3f77b840e7249cafffc7/1adb3f77b840e7249cafffc7.m3u8",
+          "url": "https://main.24playerhd.com/m3u8/1adb3f77b840e7249cafffc7/1adb3f77b840e7249cafffc7438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         },
@@ -1651,7 +1651,7 @@
           "name": "ตอนที่ 10",
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/09/The-Ordinary-Jackpot-2026-300x450.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/d01c09eb97099fe9b35e0d21/d01c09eb97099fe9b35e0d21.m3u8",
+          "url": "https://main.24playerhd.com/m3u8/d01c09eb97099fe9b35e0d21/d01c09eb97099fe9b35e0d21438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         }
@@ -1666,7 +1666,7 @@
           "name": "ตอนที่ 1",
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/08/Four-Hands-Two-Sonatas-2026-%E0%B8%AA%E0%B8%B5%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B9%88%E0%B8%A7%E0%B8%87%E0%B8%97%E0%B8%B3%E0%B8%99%E0%B8%AD%E0%B8%87-300x450.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/541165fcde14180b74b1949e/541165fcde14180b74b1949e.m3u8",
+          "url": "https://main.24playerhd.com/m3u8/541165fcde14180b74b1949e/541165fcde14180b74b1949e438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         },
@@ -1674,7 +1674,7 @@
           "name": "ตอนที่ 2",
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/08/Four-Hands-Two-Sonatas-2026-%E0%B8%AA%E0%B8%B5%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B9%88%E0%B8%A7%E0%B8%87%E0%B8%97%E0%B8%B3%E0%B8%99%E0%B8%AD%E0%B8%87-300x450.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/5d4033ae377c866c35fc01e5/5d4033ae377c866c35fc01e5.m3u8",
+          "url": "https://main.24playerhd.com/m3u8/5d4033ae377c866c35fc01e5/5d4033ae377c866c35fc01e5438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         },
@@ -1682,7 +1682,7 @@
           "name": "ตอนที่ 3",
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/08/Four-Hands-Two-Sonatas-2026-%E0%B8%AA%E0%B8%B5%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B9%88%E0%B8%A7%E0%B8%87%E0%B8%97%E0%B8%B3%E0%B8%99%E0%B8%AD%E0%B8%87-300x450.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/c0edf4b9cf6ca3e0b75f63e3/c0edf4b9cf6ca3e0b75f63e3.m3u8",
+          "url": "https://main.24playerhd.com/m3u8/c0edf4b9cf6ca3e0b75f63e3/c0edf4b9cf6ca3e0b75f63e3438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         },
@@ -1690,7 +1690,7 @@
           "name": "ตอนที่ 4",
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/08/Four-Hands-Two-Sonatas-2026-%E0%B8%AA%E0%B8%B5%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B9%88%E0%B8%A7%E0%B8%87%E0%B8%97%E0%B8%B3%E0%B8%99%E0%B8%AD%E0%B8%87-300x450.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/026d8e615548bc2b6ab420bf/026d8e615548bc2b6ab420bf.m3u8",
+          "url": "https://main.24playerhd.com/m3u8/026d8e615548bc2b6ab420bf/026d8e615548bc2b6ab420bf438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         },
@@ -1698,7 +1698,7 @@
           "name": "ตอนที่ 5",
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/08/Four-Hands-Two-Sonatas-2026-%E0%B8%AA%E0%B8%B5%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B9%88%E0%B8%A7%E0%B8%87%E0%B8%97%E0%B8%B3%E0%B8%99%E0%B8%AD%E0%B8%87-300x450.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/402eb8396645af8eb364ab6e/402eb8396645af8eb364ab6e.m3u8",
+          "url": "https://main.24playerhd.com/m3u8/402eb8396645af8eb364ab6e/402eb8396645af8eb364ab6e438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         },
@@ -1706,7 +1706,7 @@
           "name": "ตอนที่ 6",
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/08/Four-Hands-Two-Sonatas-2026-%E0%B8%AA%E0%B8%B5%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B9%88%E0%B8%A7%E0%B8%87%E0%B8%97%E0%B8%B3%E0%B8%99%E0%B8%AD%E0%B8%87-300x450.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/6bbd0e60bd05eb5bc70cebf6/6bbd0e60bd05eb5bc70cebf6.m3u8",
+          "url": "https://main.24playerhd.com/m3u8/6bbd0e60bd05eb5bc70cebf6/6bbd0e60bd05eb5bc70cebf6438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         },
@@ -1714,7 +1714,7 @@
           "name": "ตอนที่ 7",
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/08/Four-Hands-Two-Sonatas-2026-%E0%B8%AA%E0%B8%B5%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B9%88%E0%B8%A7%E0%B8%87%E0%B8%97%E0%B8%B3%E0%B8%99%E0%B8%AD%E0%B8%87-300x450.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/3e8884c293d813f9dec221a5/3e8884c293d813f9dec221a5.m3u8",
+          "url": "https://main.24playerhd.com/m3u8/3e8884c293d813f9dec221a5/3e8884c293d813f9dec221a5438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         },
@@ -1722,7 +1722,7 @@
           "name": "ตอนที่ 8",
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/08/Four-Hands-Two-Sonatas-2026-%E0%B8%AA%E0%B8%B5%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B9%88%E0%B8%A7%E0%B8%87%E0%B8%97%E0%B8%B3%E0%B8%99%E0%B8%AD%E0%B8%87-300x450.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/49a876e1615cfb4172a7ba52/49a876e1615cfb4172a7ba52.m3u8",
+          "url": "https://main.24playerhd.com/m3u8/49a876e1615cfb4172a7ba52/49a876e1615cfb4172a7ba52438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         },
@@ -1730,7 +1730,7 @@
           "name": "ตอนที่ 9",
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/08/Four-Hands-Two-Sonatas-2026-%E0%B8%AA%E0%B8%B5%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B9%88%E0%B8%A7%E0%B8%87%E0%B8%97%E0%B8%B3%E0%B8%99%E0%B8%AD%E0%B8%87-300x450.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/71450010901848608ff25377/71450010901848608ff25377.m3u8",
+          "url": "https://main.24playerhd.com/m3u8/71450010901848608ff25377/71450010901848608ff25377438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         },
@@ -1738,7 +1738,7 @@
           "name": "ตอนที่ 10",
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/08/Four-Hands-Two-Sonatas-2026-%E0%B8%AA%E0%B8%B5%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B9%88%E0%B8%A7%E0%B8%87%E0%B8%97%E0%B8%B3%E0%B8%99%E0%B8%AD%E0%B8%87-300x450.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/203dfcfbadc98fde81bfc8ba/203dfcfbadc98fde81bfc8ba.m3u8",
+          "url": "https://main.24playerhd.com/m3u8/203dfcfbadc98fde81bfc8ba/203dfcfbadc98fde81bfc8ba438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         },
@@ -1746,7 +1746,7 @@
           "name": "ตอนที่ 11",
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/08/Four-Hands-Two-Sonatas-2026-%E0%B8%AA%E0%B8%B5%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B9%88%E0%B8%A7%E0%B8%87%E0%B8%97%E0%B8%B3%E0%B8%99%E0%B8%AD%E0%B8%87-300x450.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/343fac26a4c44ac7c98b462f/343fac26a4c44ac7c98b462f.m3u8",
+          "url": "https://main.24playerhd.com/m3u8/343fac26a4c44ac7c98b462f/343fac26a4c44ac7c98b462f168.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         },
@@ -1754,7 +1754,7 @@
           "name": "ตอนที่ 12",
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/08/Four-Hands-Two-Sonatas-2026-%E0%B8%AA%E0%B8%B5%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B9%88%E0%B8%A7%E0%B8%87%E0%B8%97%E0%B8%B3%E0%B8%99%E0%B8%AD%E0%B8%87-300x450.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/00b70ba06c868c0d64cbf493/00b70ba06c868c0d64cbf493.m3u8",
+          "url": "https://main.24playerhd.com/m3u8/9873e4bea5c3632de9c9e09c/9873e4bea5c3632de9c9e09c438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         }
