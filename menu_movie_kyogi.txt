@@ -1,7 +1,7 @@
 {
   "name": "🎬 หนังคัดพิเศษ BY KYO GI",
   "author": "KYO GI",
-  "image": "https://www.dropbox.com/scl/fi/belvnekq5pfbw795tjujz/.gif?rlkey=oh7a0eze34bl6f4m0vairk46w&dl=1",
+  "image": "https://drive.google.com/thumbnail?id=1j41K48G6PMxzzFWaJOW7yRXtmAwofMNN&sz=w1000",
   "groups": [
     {
       "name": "📂 หนังภาคต่อ",
