@@ -33,7 +33,7 @@
     },
     {
       "name": "📂 XXX",
-      "info": "16 เรื่อง",
+      "info": "17 เรื่อง",
       "image": "https://www.dropbox.com/scl/fi/sfvnom5tjbt5a63vjwwgt/18.gif?rlkey=9zd6s7i6vzi8k6x604mqeklex&dl=1",
       "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub4_p1.txt",
       "import": false
