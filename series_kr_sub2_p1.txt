@@ -70,8 +70,7 @@
           "image": "https://www.123-hdr.com/wp-content/uploads/2020/01/Crash-Landing-On-You-2019-%E0%B8%9B%E0%B8%B1%E0%B8%81%E0%B8%AB%E0%B8%A1%E0%B8%B8%E0%B8%94%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%89%E0%B8%B8%E0%B8%81%E0%B9%80%E0%B8%89%E0%B8%B4%E0%B8%99-1-250x350.png",
           "url": "https://ok.ru/videoembed/2090517465817",
           "embed": "true",
-          "referer": "https://ok.ru/",
-          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
+          "referer": "https://ok.ru/"
         },
         {
           "name": "ตอนที่ 9",
@@ -79,8 +78,7 @@
           "image": "https://www.123-hdr.com/wp-content/uploads/2020/01/Crash-Landing-On-You-2019-%E0%B8%9B%E0%B8%B1%E0%B8%81%E0%B8%AB%E0%B8%A1%E0%B8%B8%E0%B8%94%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%89%E0%B8%B8%E0%B8%81%E0%B9%80%E0%B8%89%E0%B8%B4%E0%B8%99-1-250x350.png",
           "url": "https://ok.ru/videoembed/2090517596889",
           "embed": "true",
-          "referer": "https://ok.ru/",
-          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
+          "referer": "https://ok.ru/"
         },
         {
           "name": "ตอนที่ 10",
@@ -88,8 +86,7 @@
           "image": "https://www.123-hdr.com/wp-content/uploads/2020/01/Crash-Landing-On-You-2019-%E0%B8%9B%E0%B8%B1%E0%B8%81%E0%B8%AB%E0%B8%A1%E0%B8%B8%E0%B8%94%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%89%E0%B8%B8%E0%B8%81%E0%B9%80%E0%B8%89%E0%B8%B4%E0%B8%99-1-250x350.png",
           "url": "https://ok.ru/videoembed/2090517727961",
           "embed": "true",
-          "referer": "https://ok.ru/",
-          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
+          "referer": "https://ok.ru/"
         },
         {
           "name": "ตอนที่ 11",
@@ -97,8 +94,7 @@
           "image": "https://www.123-hdr.com/wp-content/uploads/2020/01/Crash-Landing-On-You-2019-%E0%B8%9B%E0%B8%B1%E0%B8%81%E0%B8%AB%E0%B8%A1%E0%B8%B8%E0%B8%94%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%89%E0%B8%B8%E0%B8%81%E0%B9%80%E0%B8%89%E0%B8%B4%E0%B8%99-1-250x350.png",
           "url": "https://ok.ru/videoembed/2090517924569",
           "embed": "true",
-          "referer": "https://ok.ru/",
-          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
+          "referer": "https://ok.ru/"
         },
         {
           "name": "ตอนที่ 12",
@@ -106,8 +102,7 @@
           "image": "https://www.123-hdr.com/wp-content/uploads/2020/01/Crash-Landing-On-You-2019-%E0%B8%9B%E0%B8%B1%E0%B8%81%E0%B8%AB%E0%B8%A1%E0%B8%B8%E0%B8%94%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%89%E0%B8%B8%E0%B8%81%E0%B9%80%E0%B8%89%E0%B8%B4%E0%B8%99-1-250x350.png",
           "url": "https://ok.ru/videoembed/2090517990105",
           "embed": "true",
-          "referer": "https://ok.ru/",
-          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
+          "referer": "https://ok.ru/"
         },
         {
           "name": "ตอนที่ 13",
@@ -115,8 +110,7 @@
           "image": "https://www.123-hdr.com/wp-content/uploads/2020/01/Crash-Landing-On-You-2019-%E0%B8%9B%E0%B8%B1%E0%B8%81%E0%B8%AB%E0%B8%A1%E0%B8%B8%E0%B8%94%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%89%E0%B8%B8%E0%B8%81%E0%B9%80%E0%B8%89%E0%B8%B4%E0%B8%99-1-250x350.png",
           "url": "https://ok.ru/videoembed/2090518383321",
           "embed": "true",
-          "referer": "https://ok.ru/",
-          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
+          "referer": "https://ok.ru/"
         },
         {
           "name": "ตอนที่ 14",
@@ -124,8 +118,7 @@
           "image": "https://www.123-hdr.com/wp-content/uploads/2020/01/Crash-Landing-On-You-2019-%E0%B8%9B%E0%B8%B1%E0%B8%81%E0%B8%AB%E0%B8%A1%E0%B8%B8%E0%B8%94%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%89%E0%B8%B8%E0%B8%81%E0%B9%80%E0%B8%89%E0%B8%B4%E0%B8%99-1-250x350.png",
           "url": "https://ok.ru/videoembed/2090518514393",
           "embed": "true",
-          "referer": "https://ok.ru/",
-          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
+          "referer": "https://ok.ru/"
         },
         {
           "name": "ตอนที่ 15",
@@ -133,8 +126,7 @@
           "image": "https://www.123-hdr.com/wp-content/uploads/2020/01/Crash-Landing-On-You-2019-%E0%B8%9B%E0%B8%B1%E0%B8%81%E0%B8%AB%E0%B8%A1%E0%B8%B8%E0%B8%94%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%89%E0%B8%B8%E0%B8%81%E0%B9%80%E0%B8%89%E0%B8%B4%E0%B8%99-1-250x350.png",
           "url": "https://ok.ru/videoembed/2090518645465",
           "embed": "true",
-          "referer": "https://ok.ru/",
-          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
+          "referer": "https://ok.ru/"
         },
         {
           "name": "ตอนที่ 16",
@@ -142,8 +134,7 @@
           "image": "https://www.123-hdr.com/wp-content/uploads/2020/01/Crash-Landing-On-You-2019-%E0%B8%9B%E0%B8%B1%E0%B8%81%E0%B8%AB%E0%B8%A1%E0%B8%B8%E0%B8%94%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%89%E0%B8%B8%E0%B8%81%E0%B9%80%E0%B8%89%E0%B8%B4%E0%B8%99-1-250x350.png",
           "url": "https://ok.ru/videoembed/2090518776537",
           "embed": "true",
-          "referer": "https://ok.ru/",
-          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
+          "referer": "https://ok.ru/"
         }
       ]
     },
