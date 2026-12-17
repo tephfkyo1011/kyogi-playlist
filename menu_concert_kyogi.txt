@@ -1,15 +1,8 @@
 {
-  "name": "คอนเสิร์ต",
+  "name": "🎤 คอนเสิร์ต รวม",
   "author": "KYO GI",
-  "image": "https://cdn-icons-png.flaticon.com/512/3083/3083417.png",
+  "image": "https://www.dropbox.com/scl/fi/lwsgs0wu8pgql8kwsaw1g/.gif?rlkey=wbc10qd0l3t5ebeefxq8h6d2z&dl=1",
   "groups": [
-    {
-      "name": "📂 รวมทั้งหมด",
-      "info": "ว่าง",
-      "image": "https://www.dropbox.com/scl/fi/xcgcnb9cdl3c8enzysuo2/.gif?rlkey=kruir11lxsfngxlxkq69s3bvx&st=q76evr7l&dl=1",
-      "url": "https://docs.google.com/uc?export=download&id=1hZjgsLveq1lkBH-hu5gZYdSqR5bdlZkD",
-      "import": false
-    },
     {
       "name": "📂 ลำไย ไหทองคำ",
       "info": "411 ช่อง",
