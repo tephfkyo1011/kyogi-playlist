@@ -12,7 +12,7 @@
           "name": "เป็นต่อ 2022 Ep.01 4 กุมภาพันธ์ 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3379207670331",
+          "url": "https://ok.ru/videoembed/3379207670331?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -21,7 +21,7 @@
           "name": "เป็นต่อ 2022 Ep.02 11 กุมภาพันธ์ 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3379217369659",
+          "url": "https://ok.ru/videoembed/3379217369659?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -30,7 +30,7 @@
           "name": "เป็นต่อ 2022 Ep.03 18 กุมภาพันธ์ 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3379318295099",
+          "url": "https://ok.ru/videoembed/3379318295099?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -39,7 +39,7 @@
           "name": "เป็นต่อ 2022 Ep.04 11 กุมภาพันธ์ 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3379343264315",
+          "url": "https://ok.ru/videoembed/3379343264315?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -48,7 +48,7 @@
           "name": "เป็นต่อ 2022 Ep.05 04 มีนาคม 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3379380881979",
+          "url": "https://ok.ru/videoembed/3379380881979?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -57,7 +57,7 @@
           "name": "เป็นต่อ 2022 Ep.06 11 มีนาคม 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3382422997563",
+          "url": "https://ok.ru/videoembed/3382422997563?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -66,7 +66,7 @@
           "name": "เป็นต่อ 2022 Ep.07 18 มีนาคม 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3403711318587",
+          "url": "https://ok.ru/videoembed/3403711318587?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -75,7 +75,7 @@
           "name": "เป็นต่อ 2022 Ep.08 25 มีนาคม 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3423845878331",
+          "url": "https://ok.ru/videoembed/3423845878331?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -84,7 +84,7 @@
           "name": "เป็นต่อ 2022 Ep.09 01 เมษายน 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3433966340667",
+          "url": "https://ok.ru/videoembed/3433966340667?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -93,7 +93,7 @@
           "name": "เป็นต่อ 2022 Ep.10 08 เมษายน 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3452353907259",
+          "url": "https://ok.ru/videoembed/3452353907259?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -102,7 +102,7 @@
           "name": "เป็นต่อ 2022 Ep.11 15 เมษายน 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3467650009659",
+          "url": "https://ok.ru/videoembed/3467650009659?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -111,7 +111,7 @@
           "name": "เป็นต่อ 2022 Ep.12 22 เมษายน 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3481767447099",
+          "url": "https://ok.ru/videoembed/3481767447099?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -120,7 +120,7 @@
           "name": "เป็นต่อ 2022 Ep.13 29 เมษายน 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3498286058043",
+          "url": "https://ok.ru/videoembed/3498286058043?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -129,7 +129,7 @@
           "name": "เป็นต่อ 2022 Ep.14 06 พฤษภาคม 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3514733890107",
+          "url": "https://ok.ru/videoembed/3514733890107?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -138,7 +138,7 @@
           "name": "เป็นต่อ 2022 Ep.15 13 พฤษภาคม 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3535319403067",
+          "url": "https://ok.ru/videoembed/3535319403067?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -147,7 +147,7 @@
           "name": "เป็นต่อ 2022 Ep.16 20 พฤษภาคม 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3545681955387",
+          "url": "https://ok.ru/videoembed/3545681955387?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -156,7 +156,7 @@
           "name": "เป็นต่อ 2022 Ep.17 27 พฤษภาคม 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3571143608891",
+          "url": "https://ok.ru/videoembed/3571143608891?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -165,7 +165,7 @@
           "name": "เป็นต่อ 2022 Ep.18 03 มิถุนายน 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3583028431419",
+          "url": "https://ok.ru/videoembed/3583028431419?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -174,7 +174,7 @@
           "name": "เป็นต่อ 2022 Ep.19 10 มิถุนายน 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3606829861435",
+          "url": "https://ok.ru/videoembed/3606829861435?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -183,7 +183,7 @@
           "name": "เป็นต่อ 2022 Ep.20 17 มิถุนายน 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3631489092155",
+          "url": "https://ok.ru/videoembed/3631489092155?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -192,7 +192,7 @@
           "name": "เป็นต่อ 2022 Ep.21 24 มิถุนายน 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3657670789691",
+          "url": "https://ok.ru/videoembed/3657670789691?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -201,7 +201,7 @@
           "name": "เป็นต่อ 2022 Ep.22 01 กรกฎาคม 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3678557309499",
+          "url": "https://ok.ru/videoembed/3678557309499?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -210,7 +210,7 @@
           "name": "เป็นต่อ 2022 Ep.23 08 กรกฎาคม 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3699159337531",
+          "url": "https://ok.ru/videoembed/3699159337531?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -219,7 +219,7 @@
           "name": "เป็นต่อ 2022 Ep.24 15 กรกฎาคม 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3714916682299",
+          "url": "https://ok.ru/videoembed/3714916682299?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -228,7 +228,7 @@
           "name": "เป็นต่อ 2022 Ep.25 22 กรกฎาคม 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3728755329595",
+          "url": "https://ok.ru/videoembed/3728755329595?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -237,7 +237,7 @@
           "name": "เป็นต่อ 2022 Ep.26 29 กรกฎาคม 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3757048662587",
+          "url": "https://ok.ru/videoembed/3757048662587?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -246,7 +246,7 @@
           "name": "เป็นต่อ 2022 Ep.27 05 สิงหาคม 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3769346558523",
+          "url": "https://ok.ru/videoembed/3769346558523?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -255,7 +255,7 @@
           "name": "เป็นต่อ 2022 Ep.28 12 สิงหาคม 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3789817973307",
+          "url": "https://ok.ru/videoembed/3789817973307?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -264,7 +264,7 @@
           "name": "เป็นต่อ 2022 Ep.29 19 สิงหาคม 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3809842825787",
+          "url": "https://ok.ru/videoembed/3809842825787?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -273,7 +273,7 @@
           "name": "เป็นต่อ 2022 Ep.30 26 สิงหาคม 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3825334422075",
+          "url": "https://ok.ru/videoembed/3825334422075?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -282,7 +282,7 @@
           "name": "เป็นต่อ 2022 Ep.31 02 กันยายน 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3847404718651",
+          "url": "https://ok.ru/videoembed/3847404718651?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -291,7 +291,7 @@
           "name": "เป็นต่อ 2022 Ep.32 09 กันยายน 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3868523629115",
+          "url": "https://ok.ru/videoembed/3868523629115?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -300,7 +300,7 @@
           "name": "เป็นต่อ 2022 Ep.33 16 กันยายน 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3891085249083",
+          "url": "https://ok.ru/videoembed/3891085249083?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -309,7 +309,7 @@
           "name": "เป็นต่อ 2022 Ep.34 23 กันยายน 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3913692154427",
+          "url": "https://ok.ru/videoembed/3913692154427?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -318,7 +318,7 @@
           "name": "เป็นต่อ 2022 Ep.35 30 กันยายน 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3935267260987",
+          "url": "https://ok.ru/videoembed/3935267260987?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -327,7 +327,7 @@
           "name": "เป็นต่อ 2022 Ep.36 07 ตุลาคม 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3965906192955",
+          "url": "https://ok.ru/videoembed/3965906192955?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -336,7 +336,7 @@
           "name": "เป็นต่อ 2022 Ep.37 14 ตุลาคม 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/3988021971515",
+          "url": "https://ok.ru/videoembed/3988021971515?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -345,7 +345,7 @@
           "name": "เป็นต่อ 2022 Ep.38 21 ตุลาคม 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/4022539455035",
+          "url": "https://ok.ru/videoembed/4022539455035?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -354,7 +354,7 @@
           "name": "เป็นต่อ 2022 Ep.39 28 ตุลาคม 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/4052909230651",
+          "url": "https://ok.ru/videoembed/4052909230651?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -363,7 +363,7 @@
           "name": "เป็นต่อ 2022 Ep.40 04 พฤศจิกายน 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/4087930554939",
+          "url": "https://ok.ru/videoembed/4087930554939?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -372,7 +372,7 @@
           "name": "เป็นต่อ 2022 Ep.41 11 พฤศจิกายน 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/4118297774651",
+          "url": "https://ok.ru/videoembed/4118297774651?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -381,7 +381,7 @@
           "name": "เป็นต่อ 2022 Ep.42 18 พฤศจิกายน 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/4173334710843",
+          "url": "https://ok.ru/videoembed/4173334710843?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -390,7 +390,7 @@
           "name": "เป็นต่อ 2022 Ep.43 25 พฤศจิกายน 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/4200057932347",
+          "url": "https://ok.ru/videoembed/4200057932347?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -399,7 +399,7 @@
           "name": "เป็นต่อ 2022 Ep.44 02 ธันวาคม 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/4229206772283",
+          "url": "https://ok.ru/videoembed/4229206772283?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -408,7 +408,7 @@
           "name": "เป็นต่อ 2022 Ep.45 09 ธันวาคม 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/4250830506555",
+          "url": "https://ok.ru/videoembed/4250830506555?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -417,7 +417,7 @@
           "name": "เป็นต่อ 2022 Ep.46 16 ธันวาคม 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/4280550951483",
+          "url": "https://ok.ru/videoembed/4280550951483?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -426,7 +426,7 @@
           "name": "เป็นต่อ 2022 Ep.47 23 ธันวาคม 2565",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/4311306340923",
+          "url": "https://ok.ru/videoembed/4311306340923?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -435,7 +435,7 @@
           "name": "เป็นต่อ 2022 Ep.48 06 มกราคม 2566",
           "info": "พากย์ไทย",
           "image": "https://image.onehd.net/Media/Show/221602101637611.jpg",
-          "url": "https://ok.ru/videoembed/4349048588859",
+          "url": "https://ok.ru/videoembed/4349048588859?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -468,7 +468,7 @@
           "name": "เป็นต่อ 2023 Ep.02 ตอน มองต่างมุม",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/4386189216315",
+          "url": "https://ok.ru/videoembed/4386189216315?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -477,7 +477,7 @@
           "name": "เป็นต่อ 2023 Ep.03 ตอน เพื่อนโสดโปรดจีบ",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/4407415343675",
+          "url": "https://ok.ru/videoembed/4407415343675?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -486,7 +486,7 @@
           "name": "เป็นต่อ 2023 Ep.04 ตอน มาเฟียเคลียร์ยม",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/4428902697531",
+          "url": "https://ok.ru/videoembed/4428902697531?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -495,7 +495,7 @@
           "name": "เป็นต่อ 2023 Ep.05 ตอน อั๊บ อั๊บ",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/4450449558075",
+          "url": "https://ok.ru/videoembed/4450449558075?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -504,7 +504,7 @@
           "name": "เป็นต่อ 2023 Ep.06 ตอน ศึกวัดใจยัยหัวเหม่ง",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/4470971501115",
+          "url": "https://ok.ru/videoembed/4470971501115?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -513,7 +513,7 @@
           "name": "เป็นต่อ 2023 Ep.07 ตอน ขุนยมถล่มรอบโลก",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/4493859424827",
+          "url": "https://ok.ru/videoembed/4493859424827?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -522,7 +522,7 @@
           "name": "เป็นต่อ 2023 Ep.08 ตอน ดีดหัวตัวหงอย",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/4524111563323",
+          "url": "https://ok.ru/videoembed/4524111563323?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -531,7 +531,7 @@
           "name": "เป็นต่อ 2023 Ep.09 ตอน ยืนงงในดงไซด์ไลน์",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/4551392365115",
+          "url": "https://ok.ru/videoembed/4551392365115?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -540,7 +540,7 @@
           "name": "เป็นต่อ 2023 Ep.10 ตอน ประกันภัย ไม่ประกันใจ",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/4615680625211",
+          "url": "https://ok.ru/videoembed/4615680625211?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -549,7 +549,7 @@
           "name": "เป็นต่อ 2023 Ep.11 ตอน ฝนตกขี้หมูไหล",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/4676539255355",
+          "url": "https://ok.ru/videoembed/4676539255355?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -558,7 +558,7 @@
           "name": "เป็นต่อ 2023 Ep.12 ตอน เรารักเมย์",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/4726883027515",
+          "url": "https://ok.ru/videoembed/4726883027515?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -567,7 +567,7 @@
           "name": "เป็นต่อ 2023 Ep.13 ตอน ต่อยเลยหลอ",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/4803499985467",
+          "url": "https://ok.ru/videoembed/4803499985467?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -576,7 +576,7 @@
           "name": "เป็นต่อ 2023 Ep.14 ตอน เพื่อนเป็นมิจ",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/4842176514619",
+          "url": "https://ok.ru/videoembed/4842176514619?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -585,7 +585,7 @@
           "name": "เป็นต่อ 2023 Ep.15 ตอน เพื่อโลก",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/5012941244987",
+          "url": "https://ok.ru/videoembed/5012941244987?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -594,7 +594,7 @@
           "name": "เป็นต่อ 2023 Ep.16 ตอน ของชิม",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/5012941507131",
+          "url": "https://ok.ru/videoembed/5012941507131?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -603,7 +603,7 @@
           "name": "เป็นต่อ 2023 Ep.17 ตอน ใครฉ่งมา",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/5069699746363",
+          "url": "https://ok.ru/videoembed/5069699746363?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -612,7 +612,7 @@
           "name": "เป็นต่อ 2023 Ep.18 ตอน น้ำแข็ง",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/5157032823355",
+          "url": "https://ok.ru/videoembed/5157032823355?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -621,7 +621,7 @@
           "name": "เป็นต่อ 2023 Ep.19 ตอน หมอออย",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/5247259642427",
+          "url": "https://ok.ru/videoembed/5247259642427?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -630,7 +630,7 @@
           "name": "เป็นต่อ 2023 Ep.20 ตอน ศักรินทร์ลี่ ขยี่ศักรินทร์หลอ",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/5316753754683",
+          "url": "https://ok.ru/videoembed/5316753754683?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -639,7 +639,7 @@
           "name": "เป็นต่อ 2023 Ep.21 ตอน คุณหมอขอรีเทิร์น",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/5346847427131",
+          "url": "https://ok.ru/videoembed/5346847427131?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -648,7 +648,7 @@
           "name": "เป็นต่อ 2023 Ep.22 ตอนคาสฉะโนว่า หน้าควาย",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/5403537181243",
+          "url": "https://ok.ru/videoembed/5403537181243?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -657,7 +657,7 @@
           "name": "เป็นต่อ 2023 Ep.23 ตอน มีมันนี่ มันดีจริงๆ",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/5469380610619",
+          "url": "https://ok.ru/videoembed/5469380610619?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -666,7 +666,7 @@
           "name": "เป็นต่อ 2023 Ep.24 ตอน มีผีไม่มีพี่ มีพี่ไม่มีผี",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/5507970763323",
+          "url": "https://ok.ru/videoembed/5507970763323?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -675,7 +675,7 @@
           "name": "เป็นต่อ 2023 Ep.25 ตอน มอนนี่",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/5731362409019",
+          "url": "https://ok.ru/videoembed/5731362409019?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -684,7 +684,7 @@
           "name": "เป็นต่อ 2023 Ep.26 ตอนโปรหนักพักเที่ยง",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/5959288556091",
+          "url": "https://ok.ru/videoembed/5959288556091?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -693,7 +693,7 @@
           "name": "เป็นต่อ 2023 Ep.27 ตอน รักยมต้องรั้งยม",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/6060495079995",
+          "url": "https://ok.ru/videoembed/6060495079995?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -702,7 +702,7 @@
           "name": "เป็นต่อ 2023 Ep.28 ตอน แบ่งไปเกิด",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/6156156209723",
+          "url": "https://ok.ru/videoembed/6156156209723?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -711,7 +711,7 @@
           "name": "เป็นต่อ 2023 Ep.29 ตอน HBD พี่ติดหมี",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/6206307961403",
+          "url": "https://ok.ru/videoembed/6206307961403?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -720,7 +720,7 @@
           "name": "เป็นต่อ 2023 Ep.30 ตอน ลูกเพื่อนก็เหมือนเมียเรา",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/6227585927739",
+          "url": "https://ok.ru/videoembed/6227585927739?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -729,7 +729,7 @@
           "name": "เป็นต่อ 2023 Ep.31 ตอน ยมรับจบ",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/6259426593339",
+          "url": "https://ok.ru/videoembed/6259426593339?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -738,7 +738,7 @@
           "name": "เป็นต่อ 2023 Ep.32 ตอน กินรอบวง",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/6282961750587",
+          "url": "https://ok.ru/videoembed/6282961750587?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -747,7 +747,7 @@
           "name": "เป็นต่อ 2023 Ep.33 ตอน พี่หลอขอร้อง",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/6304395233851",
+          "url": "https://ok.ru/videoembed/6304395233851?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -756,7 +756,7 @@
           "name": "เป็นต่อ 2023 Ep.34 ตอน ยมโอม",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/6341414816315",
+          "url": "https://ok.ru/videoembed/6341414816315?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -765,7 +765,7 @@
           "name": "เป็นต่อ 2023 Ep.35 ตอน ภูมิน้องรินทร์",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/6349934365243",
+          "url": "https://ok.ru/videoembed/6349934365243?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
@@ -774,7 +774,7 @@
           "name": "เป็นต่อ 2023 Ep.36 ตอน ทองแย้ม อีจัน&พี่ผากทอง น้องยี่",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2023/02/Pentor-2023-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%AD-187x269.jpg",
-          "url": "https://ok.ru/videoembed/6372448012859",
+          "url": "https://ok.ru/videoembed/6372448012859?autoplay=1",
           "embed": "true",
           "referer": "https://ok.ru/",
           "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
