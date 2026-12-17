@@ -14,7 +14,8 @@
           "image": "https://i.mycdn.me/image?id=910196331481&t=50&plc=WEB&tkn=*vA8udTSmmrTznuR8my3FJHamrA4&fn=external_47",
           "url": "https://ok.ru/videoembed/2366276045529",
           "embed": "true",
-          "referer": "https://ok.ru/"
+          "referer": "https://ok.ru/",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
         },
         {
           "name": "ตอนที่ 2",
@@ -22,7 +23,8 @@
           "image": "https://i.mycdn.me/image?id=910196331481&t=50&plc=WEB&tkn=*vA8udTSmmrTznuR8my3FJHamrA4&fn=external_47",
           "url": "https://ok.ru/videoembed/2366275717849",
           "embed": "true",
-          "referer": "https://ok.ru/"
+          "referer": "https://ok.ru/",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
         },
         {
           "name": "ตอนที่ 3",
@@ -30,7 +32,8 @@
           "image": "https://i.mycdn.me/image?id=910196331481&t=50&plc=WEB&tkn=*vA8udTSmmrTznuR8my3FJHamrA4&fn=external_47",
           "url": "https://ok.ru/videoembed/2366275652313",
           "embed": "true",
-          "referer": "https://ok.ru/"
+          "referer": "https://ok.ru/",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
         },
         {
           "name": "ตอนที่ 4",
@@ -38,7 +41,8 @@
           "image": "https://i.mycdn.me/image?id=910196331481&t=50&plc=WEB&tkn=*vA8udTSmmrTznuR8my3FJHamrA4&fn=external_47",
           "url": "https://ok.ru/videoembed/2366275324633",
           "embed": "true",
-          "referer": "https://ok.ru/"
+          "referer": "https://ok.ru/",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
         },
         {
           "name": "ตอนที่ 5",
@@ -46,7 +50,8 @@
           "image": "https://i.mycdn.me/image?id=910196331481&t=50&plc=WEB&tkn=*vA8udTSmmrTznuR8my3FJHamrA4&fn=external_47",
           "url": "https://ok.ru/videoembed/2366275128025",
           "embed": "true",
-          "referer": "https://ok.ru/"
+          "referer": "https://ok.ru/",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
         },
         {
           "name": "ตอนที่ 6",
@@ -54,7 +59,8 @@
           "image": "https://i.mycdn.me/image?id=910196331481&t=50&plc=WEB&tkn=*vA8udTSmmrTznuR8my3FJHamrA4&fn=external_47",
           "url": "https://ok.ru/videoembed/2366274865881",
           "embed": "true",
-          "referer": "https://ok.ru/"
+          "referer": "https://ok.ru/",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
         },
         {
           "name": "ตอนที่ 7",
@@ -62,7 +68,8 @@
           "image": "https://i.mycdn.me/image?id=910196331481&t=50&plc=WEB&tkn=*vA8udTSmmrTznuR8my3FJHamrA4&fn=external_47",
           "url": "https://ok.ru/videoembed/2366274800345",
           "embed": "true",
-          "referer": "https://ok.ru/"
+          "referer": "https://ok.ru/",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
         },
         {
           "name": "ตอนที่ 8",
@@ -70,7 +77,8 @@
           "image": "https://i.mycdn.me/image?id=910196331481&t=50&plc=WEB&tkn=*vA8udTSmmrTznuR8my3FJHamrA4&fn=external_47",
           "url": "https://ok.ru/videoembed/2366274734809",
           "embed": "true",
-          "referer": "https://ok.ru/"
+          "referer": "https://ok.ru/",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
         },
         {
           "name": "ตอนที่ 9",
@@ -78,7 +86,8 @@
           "image": "https://i.mycdn.me/image?id=910196331481&t=50&plc=WEB&tkn=*vA8udTSmmrTznuR8my3FJHamrA4&fn=external_47",
           "url": "https://ok.ru/videoembed/2366274669273",
           "embed": "true",
-          "referer": "https://ok.ru/"
+          "referer": "https://ok.ru/",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
         },
         {
           "name": "ตอนที่ 10",
@@ -86,7 +95,8 @@
           "image": "https://i.mycdn.me/image?id=910196331481&t=50&plc=WEB&tkn=*vA8udTSmmrTznuR8my3FJHamrA4&fn=external_47",
           "url": "https://ok.ru/videoembed/2366274210521",
           "embed": "true",
-          "referer": "https://ok.ru/"
+          "referer": "https://ok.ru/",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
         },
         {
           "name": "ตอนที่ 11",
@@ -94,7 +104,8 @@
           "image": "https://i.mycdn.me/image?id=910196331481&t=50&plc=WEB&tkn=*vA8udTSmmrTznuR8my3FJHamrA4&fn=external_47",
           "url": "https://ok.ru/videoembed/2366274079449",
           "embed": "true",
-          "referer": "https://ok.ru/"
+          "referer": "https://ok.ru/",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
         },
         {
           "name": "ตอนที่ 12 END",
@@ -102,7 +113,8 @@
           "image": "https://i.mycdn.me/image?id=910196331481&t=50&plc=WEB&tkn=*vA8udTSmmrTznuR8my3FJHamrA4&fn=external_47",
           "url": "https://ok.ru/videoembed/2366274013913",
           "embed": "true",
-          "referer": "https://ok.ru/"
+          "referer": "https://ok.ru/",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
         }
       ]
     }
