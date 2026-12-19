@@ -1,0 +1,357 @@
+{
+  "name": "🔞 หนัง ผู้ใหญ่ - Fighting XXX (หน้า 156)",
+  "author": "KYO GI",
+  "image": "https://www.dropbox.com/scl/fi/sfvnom5tjbt5a63vjwwgt/18.gif?rlkey=9zd6s7i6vzi8k6x604mqeklex&dl=1",
+  "stations": [
+    {
+      "name": "SSPD-138 รักษาผัว เอาตัวเข้าแลก [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-k5de3fmt-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ABP-376 มิซุโฮะกับซีรีส์จัดหนัก โดนของใหญ่ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-grttbfpu-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ABP-376 มิซุโฮะกับซีรีส์จัดหนัก โดนของใหญ่ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-grttbfpu-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ABP-376 มิซุโฮะกับซีรีส์จัดหนัก โดนของใหญ่ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-grttbfpu-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "DVDES-825 เมื่อกระปู๋มันแข็ง ต้องให้คุณน้าสุดอึ๋มช่วยรักษา [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-r9vh4p76-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "DVDES-825 เมื่อกระปู๋มันแข็ง ต้องให้คุณน้าสุดอึ๋มช่วยรักษา [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-r9vh4p76-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "DVDES-825 เมื่อกระปู๋มันแข็ง ต้องให้คุณน้าสุดอึ๋มช่วยรักษา [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-r9vh4p76-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "WANZ-320 เพื่อเพื่อน, เพื่อฝัน, เพื่อวันที่ฉันนู้ด [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-rit6osvt-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "WANZ-320 เพื่อเพื่อน, เพื่อฝัน, เพื่อวันที่ฉันนู้ด [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-rit6osvt-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "WANZ-320 เพื่อเพื่อน, เพื่อฝัน, เพื่อวันที่ฉันนู้ด [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-rit6osvt-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUFD-418 เพื่อนบ้านสาว ไฟแรงสูง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-m0aljpkg-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUFD-418 เพื่อนบ้านสาว ไฟแรงสูง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-m0aljpkg-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUFD-418 เพื่อนบ้านสาว ไฟแรงสูง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-m0aljpkg-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MIRD-144 ผู้พิทักษ์เอวี [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-i390gbmj-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MIRD-144 ผู้พิทักษ์เอวี [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-i390gbmj-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MIRD-144 ผู้พิทักษ์เอวี [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-i390gbmj-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "IPTD-813 ซอยนางฟ้าหน้าสามี ตอน ช่างแอร์ในตำนาน [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-gd2du18d-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "IPTD-813 ซอยนางฟ้าหน้าสามี ตอน ช่างแอร์ในตำนาน [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-gd2du18d-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "IPTD-813 ซอยนางฟ้าหน้าสามี ตอน ช่างแอร์ในตำนาน [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-gd2du18d-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ABS-086 งามหยดย้อย [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-sf46e9c6-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ABS-086 งามหยดย้อย [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-sf46e9c6-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ABS-086 งามหยดย้อย [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-sf46e9c6-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ABP-060 พี่สาวแอบซั่มกันแฟนน้องสาวอย่างเสียว [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-3jjme9e9-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ABP-060 พี่สาวแอบซั่มกันแฟนน้องสาวอย่างเสียว [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-3jjme9e9-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ABP-060 พี่สาวแอบซั่มกันแฟนน้องสาวอย่างเสียว [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-3jjme9e9-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SNIS-939 ช่างแอร์ในตำนาน (เวอร์ชั่นเอวี) [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-j4f2gphe-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SNIS-939 ช่างแอร์ในตำนาน (เวอร์ชั่นเอวี) [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-j4f2gphe-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SNIS-939 ช่างแอร์ในตำนาน (เวอร์ชั่นเอวี) [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-j4f2gphe-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUY-209 ตัวตนที่ฉันมิอาจลืม [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-54rhcvnj-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUY-209 ตัวตนที่ฉันมิอาจลืม [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-54rhcvnj-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUY-209 ตัวตนที่ฉันมิอาจลืม [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-54rhcvnj-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "BBI-148 ยุทธการจู่โจมชายโสดซิง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-mfak2hke-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "BBI-148 ยุทธการจู่โจมชายโสดซิง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-mfak2hke-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "BBI-148 ยุทธการจู่โจมชายโสดซิง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-mfak2hke-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MDYD-631 พี่สะใภ้ยอดกตัญญู [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-93kpj5c6-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MDYD-631 พี่สะใภ้ยอดกตัญญู [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-93kpj5c6-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MDYD-631 พี่สะใภ้ยอดกตัญญู [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-93kpj5c6-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ADN-017 น้องรัก หักเหลี่ยมหื่น [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-d7v9rpbi-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ADN-017 น้องรัก หักเหลี่ยมหื่น [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-d7v9rpbi-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ADN-017 น้องรัก หักเหลี่ยมหื่น [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-d7v9rpbi-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SSNI-154 พ่อผัวตัวตีท้าย..ครัว [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-1nldkl9h-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SSNI-154 พ่อผัวตัวตีท้าย..ครัว [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-1nldkl9h-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SSNI-154 พ่อผัวตัวตีท้าย..ครัว [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-1nldkl9h-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "WANZ-563 เคลมลูกแถมแม่ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-8tro2pbp-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "WANZ-563 เคลมลูกแถมแม่ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-8tro2pbp-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "WANZ-563 เคลมลูกแถมแม่ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-8tro2pbp-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "KAWD-710 ออนเซ็นแมวน้อย [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-l812ali0-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "KAWD-710 ออนเซ็นแมวน้อย [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-l812ali0-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "KAWD-710 ออนเซ็นแมวน้อย [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-l812ali0-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SSNI-064 Debut เปิดม่านคุณหนูวัยใส [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-onvqrfr2-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    }
+  ]
+}
