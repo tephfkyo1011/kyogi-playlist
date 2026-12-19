@@ -679,7 +679,7 @@
           "name": "ตอนที่ 7",
           "info": "ซับไทย",
           "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgxA2HY0ltZaeQ9WmqQ4tYunECsW3eNTBR3M0pfvAJ1g&s=10",
-          "url": "https://main.24playerhd.com/m3u8/32e6880b143e09abe2f807fd/32e6880b143e09abe2f807fd438.m3u8",
+          "url": "https://main.24playerhd.com/m3u8/7d6f8a2977856f02e09734cc/7d6f8a2977856f02e09734cc438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         },
