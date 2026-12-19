@@ -5,7 +5,7 @@
   "groups": [
     {
       "name": "📂 ปี 2025",
-      "info": "1 เรื่อง",
+      "info": "6 เรื่อง",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHcwpTXOwrPxo8j-Jt_eSsG9axa6SUAfUtfCfRhAheUw&s=10",
       "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/series_jp_sub1_p1.txt",
       "import": false
