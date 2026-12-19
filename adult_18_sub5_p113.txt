@@ -1,0 +1,357 @@
+{
+  "name": "🔞 หนัง ผู้ใหญ่ - Fighting XXX (หน้า 113)",
+  "author": "KYO GI",
+  "image": "https://www.dropbox.com/scl/fi/sfvnom5tjbt5a63vjwwgt/18.gif?rlkey=9zd6s7i6vzi8k6x604mqeklex&dl=1",
+  "stations": [
+    {
+      "name": "STARS-198 เต๊าะเด็กบ้านนอก กี่ดอกดีคะพี่ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-mder7p1s-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "STARS-198 เต๊าะเด็กบ้านนอก กี่ดอกดีคะพี่ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-mder7p1s-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "STARS-198 เต๊าะเด็กบ้านนอก กี่ดอกดีคะพี่ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-mder7p1s-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SSNI-703 หลับไม่รู้ เป็นชู้เผาขน [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-14267341-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SSNI-703 หลับไม่รู้ เป็นชู้เผาขน [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-14267341-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SSNI-703 หลับไม่รู้ เป็นชู้เผาขน [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-14267341-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MIUM-572 โดดงานเที่ยว ตะลุยเสียวนิงาตะ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-f0olcjd7-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MIUM-572 โดดงานเที่ยว ตะลุยเสียวนิงาตะ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-f0olcjd7-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MIUM-572 โดดงานเที่ยว ตะลุยเสียวนิงาตะ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-f0olcjd7-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ABP-138 คลายกำหนัด บำบัดท่านชาย [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-7u92orc-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ABP-138 คลายกำหนัด บำบัดท่านชาย [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-7u92orc-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ABP-138 คลายกำหนัด บำบัดท่านชาย [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-7u92orc-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "DVAJ-434 น้องชายชักว่าวไม่ได้ เดี๋ยวพี่สาวช่วยเอง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-u9plf0rc-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "DVAJ-434 น้องชายชักว่าวไม่ได้ เดี๋ยวพี่สาวช่วยเอง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-u9plf0rc-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "DVAJ-434 น้องชายชักว่าวไม่ได้ เดี๋ยวพี่สาวช่วยเอง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-u9plf0rc-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "RBD-787 Masochism เจ็บชิบหาย คุณนายมาโซคิสม์ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-f377nkrc-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "RBD-787 Masochism เจ็บชิบหาย คุณนายมาโซคิสม์ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-f377nkrc-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "RBD-787 Masochism เจ็บชิบหาย คุณนายมาโซคิสม์ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-f377nkrc-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "URE-044 ทริปลวงโลก ลุงโยกลืมแก่ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-mk5rm4rd-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "URE-044 ทริปลวงโลก ลุงโยกลืมแก่ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-mk5rm4rd-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "URE-044 ทริปลวงโลก ลุงโยกลืมแก่ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-mk5rm4rd-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SSNI-789 ชอบแบบลุง หนุนพุงแล้วฟิน [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-ei4srord-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SSNI-789 ชอบแบบลุง หนุนพุงแล้วฟิน [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-ei4srord-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SSNI-789 ชอบแบบลุง หนุนพุงแล้วฟิน [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-ei4srord-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MXGS-910 สปาพร้อมหวด มือนวดหมกเม็ด [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-c72qhkrc-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MXGS-910 สปาพร้อมหวด มือนวดหมกเม็ด [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-c72qhkrc-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MXGS-910 สปาพร้อมหวด มือนวดหมกเม็ด [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-c72qhkrc-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "RBD-725 Beauty Caster หมายปองผู้ประกาศข่าวสาว [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-8tkjiorc-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "RBD-725 Beauty Caster หมายปองผู้ประกาศข่าวสาว [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-8tkjiorc-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "RBD-725 Beauty Caster หมายปองผู้ประกาศข่าวสาว [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-8tkjiorc-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JBD-226 ทรมานบานตะไท [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-e963ngrc-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JBD-226 ทรมานบานตะไท [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-e963ngrc-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JBD-226 ทรมานบานตะไท [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-e963ngrc-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUL-185 ปิดมู่ลี่ ขยี้เลขา [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-r0ui2krc-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUL-185 ปิดมู่ลี่ ขยี้เลขา [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-r0ui2krc-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUL-185 ปิดมู่ลี่ ขยี้เลขา [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-r0ui2krc-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "EBOD-501 Pies Soap ได้น้ำเดียว เสียวยันขอบอ่าง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-3gbm4src-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "EBOD-501 Pies Soap ได้น้ำเดียว เสียวยันขอบอ่าง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-3gbm4src-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "EBOD-501 Pies Soap ได้น้ำเดียว เสียวยันขอบอ่าง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-3gbm4src-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JBD-227 สุขขีทีมนวด สายหวดประตูหลัง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-ouqbucrc-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JBD-227 สุขขีทีมนวด สายหวดประตูหลัง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-ouqbucrc-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JBD-227 สุขขีทีมนวด สายหวดประตูหลัง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-ouqbucrc-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SHKD-767 ข้างห้องคึกคัก สื่อรักแมลงสาบ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-dmrvt4rd-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SHKD-767 ข้างห้องคึกคัก สื่อรักแมลงสาบ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-dmrvt4rd-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SHKD-767 ข้างห้องคึกคัก สื่อรักแมลงสาบ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-dmrvt4rd-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "STARS-230 Our Inn ถูต่ำลงนิด ด่อชีวิตเรียวกัง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-dj8fucrd-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "STARS-230 Our Inn ถูต่ำลงนิด ด่อชีวิตเรียวกัง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-dj8fucrd-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "STARS-230 Our Inn ถูต่ำลงนิด ด่อชีวิตเรียวกัง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-dj8fucrd-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SSNI-644 คุ้นลิ้นกินตับ ผู้กำกับรู้มือ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-lq46cgrd-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SSNI-644 คุ้นลิ้นกินตับ ผู้กำกับรู้มือ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-lq46cgrd-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    }
+  ]
+}
