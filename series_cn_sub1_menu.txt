@@ -12,7 +12,7 @@
     },
     {
       "name": "📄 ปี 2026 (หน้า 2)",
-      "info": "28 เรื่อง",
+      "info": "29 เรื่อง",
       "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/Key-to-the-Phoenix-Heart-2026-ชะตารักกระดูกปักษา-187x269.jpg",
       "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/series_cn_sub1_p2.txt",
       "import": false
