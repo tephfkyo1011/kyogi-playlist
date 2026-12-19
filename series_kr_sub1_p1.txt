@@ -1916,7 +1916,7 @@
           "name": "ตอนที่ 3",
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/12/Tantara-2026-%E0%B8%84%E0%B8%99%E0%B8%9A%E0%B8%B1%E0%B8%99%E0%B9%80%E0%B8%97%E0%B8%B4%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B8%87%E0%B8%9D%E0%B8%B1%E0%B8%99-300x450.jpg",
-          "url": "https://main.24playerhd.com/m3u8/fcfc389bc00af9ce6db0f576/fcfc389bc00af9ce6db0f576438.m3u8",
+          "url": "https://main.24playerhd.com/m3u8/b8c0cf460baab4fe0b85ca5e/b8c0cf460baab4fe0b85ca5e438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         },
