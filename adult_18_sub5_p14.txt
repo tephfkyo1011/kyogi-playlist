@@ -1,0 +1,357 @@
+{
+  "name": "🔞 หนัง ผู้ใหญ่ - Fighting XXX (หน้า 14)",
+  "author": "KYO GI",
+  "image": "https://www.dropbox.com/scl/fi/sfvnom5tjbt5a63vjwwgt/18.gif?rlkey=9zd6s7i6vzi8k6x604mqeklex&dl=1",
+  "stations": [
+    {
+      "name": "MDX-0236-01 Doraemon ตอน ลูกอมแห่งความซื่อสัตย์ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-ipc20vbf-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MDX-0236-01 Doraemon ตอน ลูกอมแห่งความซื่อสัตย์ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-ipc20vbf-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MDX-0236-01 Doraemon ตอน ลูกอมแห่งความซื่อสัตย์ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-ipc20vbf-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SONE-196 Bitch Diary น้ำล้นเขื่อนชอบเถื่อนก็ไม่บอก [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-lg0ta320-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SONE-196 Bitch Diary น้ำล้นเขื่อนชอบเถื่อนก็ไม่บอก [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-lg0ta320-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SONE-196 Bitch Diary น้ำล้นเขื่อนชอบเถื่อนก็ไม่บอก [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-lg0ta320-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "START-083 Apartment is nearby กรึ่มงานรับน้อง นาบท้องเพื่อนรัก [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-i7niegig-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "START-083 Apartment is nearby กรึ่มงานรับน้อง นาบท้องเพื่อนรัก [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-i7niegig-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "START-083 Apartment is nearby กรึ่มงานรับน้อง นาบท้องเพื่อนรัก [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-i7niegig-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MIDV-700 Boring Town รัวแต้มชนบท เก็บกดแต่ปางก่อน [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-epenaroq-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MIDV-700 Boring Town รัวแต้มชนบท เก็บกดแต่ปางก่อน [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-epenaroq-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MIDV-700 Boring Town รัวแต้มชนบท เก็บกดแต่ปางก่อน [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-epenaroq-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUQ-394 Unfaithful Son เตรียมสอบจิตหลุด สะดุดเนินกี [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-mq60sou0-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUQ-394 Unfaithful Son เตรียมสอบจิตหลุด สะดุดเนินกี [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-mq60sou0-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUQ-394 Unfaithful Son เตรียมสอบจิตหลุด สะดุดเนินกี [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-mq60sou0-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "PRED-678 Father-in-law ใส่ซะหน่วงหมดห่วงคุณพ่อ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-6dct57mt-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "PRED-678 Father-in-law ใส่ซะหน่วงหมดห่วงคุณพ่อ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-6dct57mt-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "PRED-678 Father-in-law ใส่ซะหน่วงหมดห่วงคุณพ่อ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-6dct57mt-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "Public Agent เงินฟาดหัวได้หลัวชั่วคราว [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-b1hub6sj-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "Public Agent เงินฟาดหัวได้หลัวชั่วคราว [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-b1hub6sj-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "Public Agent เงินฟาดหัวได้หลัวชั่วคราว [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-b1hub6sj-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MDX-0067 Sniper Unit เป้าหมายหลุดลอย โดนซอยลืมงาน [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-1ovreg5g-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MDX-0067 Sniper Unit เป้าหมายหลุดลอย โดนซอยลืมงาน [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-1ovreg5g-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MDX-0067 Sniper Unit เป้าหมายหลุดลอย โดนซอยลืมงาน [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-1ovreg5g-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ADN-549 Four Seasons สถานะสับสน พ่อทนไม่ไหวแล้ว [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-2chtgkv6-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ADN-549 Four Seasons สถานะสับสน พ่อทนไม่ไหวแล้ว [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-2chtgkv6-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ADN-549 Four Seasons สถานะสับสน พ่อทนไม่ไหวแล้ว [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-2chtgkv6-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SONE-178 Miruchio&#8217;s Mistress จัดให้ฉ่ำกระหน่ำจนหายอยาก [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-jsd26e21-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SONE-178 Miruchio&#8217;s Mistress จัดให้ฉ่ำกระหน่ำจนหายอยาก [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-jsd26e21-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SONE-178 Miruchio&#8217;s Mistress จัดให้ฉ่ำกระหน่ำจนหายอยาก [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-jsd26e21-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "DASS-333 My private parts ลงต่ำไม่ถือ ติดมือหมอนวด [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-tnagn69t-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "DASS-333 My private parts ลงต่ำไม่ถือ ติดมือหมอนวด [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-tnagn69t-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "DASS-333 My private parts ลงต่ำไม่ถือ ติดมือหมอนวด [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-tnagn69t-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MDX0149-2 Doraemon Parody โดราเอม่อน ตอน ฉลองวันเกิดให้ ชิซูกะจัง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-ndf9d9ju-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MDX0149-2 Doraemon Parody โดราเอม่อน ตอน ฉลองวันเกิดให้ ชิซูกะจัง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-ndf9d9ju-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MDX0149-2 Doraemon Parody โดราเอม่อน ตอน ฉลองวันเกิดให้ ชิซูกะจัง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-ndf9d9ju-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "START-056 Documentary ขาวโบ๊ะเป็นเหตุ เรียลเดทสองต่อสอง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-sm963p84-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "START-056 Documentary ขาวโบ๊ะเป็นเหตุ เรียลเดทสองต่อสอง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-sm963p84-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "START-056 Documentary ขาวโบ๊ะเป็นเหตุ เรียลเดทสองต่อสอง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-sm963p84-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MUDR-244 my daughter-in-law อดไม่ไหว ปล่อยไหลข้ามรุ่น [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-npea9h6d-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MUDR-244 my daughter-in-law อดไม่ไหว ปล่อยไหลข้ามรุ่น [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-npea9h6d-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MUDR-244 my daughter-in-law อดไม่ไหว ปล่อยไหลข้ามรุ่น [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-npea9h6d-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "NTRD-016 Netoraseze พ่อดอดมาเปิด จุดกำเนิดเอ็นทีอาร์ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-isdgon1o-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "NTRD-016 Netoraseze พ่อดอดมาเปิด จุดกำเนิดเอ็นทีอาร์ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-isdgon1o-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "NTRD-016 Netoraseze พ่อดอดมาเปิด จุดกำเนิดเอ็นทีอาร์ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-isdgon1o-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "STARS-990 Uncomtrollable ขอฝากรักให้เธอจดจำ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-df3ffd07-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "STARS-990 Uncomtrollable ขอฝากรักให้เธอจดจำ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-df3ffd07-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "STARS-990 Uncomtrollable ขอฝากรักให้เธอจดจำ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-df3ffd07-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUQ-479 Town Camp NTR สุขสันต์แค้มปิ้ง แจกฟักกิ้งยกโขยง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-c9sae0bp-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUQ-479 Town Camp NTR สุขสันต์แค้มปิ้ง แจกฟักกิ้งยกโขยง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-c9sae0bp-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    }
+  ]
+}
