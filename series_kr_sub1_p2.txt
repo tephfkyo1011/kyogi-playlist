@@ -1,0 +1,1281 @@
+{
+  "name": "🇰🇷 ซีรีส์เกาหลี - ปี 2026 (หน้า 2)",
+  "author": "KYO GI",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI24IEE0J2esWOus04A7uTXEYV-ZXta9vJWx15V-DKNw&s=10",
+  "groups": [
+    {
+      "name": "Phantom Lawyer (2026) ทนายสื่อวิญญาณ",
+      "info": "EP 32",
+      "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+      "stations": [
+        {
+          "name": "ตอนที่ 1",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/ea6387d01567ad563ec0454e/ea6387d01567ad563ec0454e.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 1",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/b50b35e78a2d049167ce0cc8/b50b35e78a2d049167ce0cc8.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/96ddc865b9ef9e110e5861b2/96ddc865b9ef9e110e5861b2.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/98f1d9d2285f605363d4a42a/98f1d9d2285f605363d4a42a.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/cf7bda786f75bdf5986585a5/cf7bda786f75bdf5986585a5.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/3a6a7a95a50cd204b8727e2f/3a6a7a95a50cd204b8727e2f.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/1c85913ebf72fa2e52e745ec/1c85913ebf72fa2e52e745ec.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/7cba14ec44e5fd79b2da13bd/7cba14ec44e5fd79b2da13bd.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/bd7b5d0e948acd62fb3da1be/bd7b5d0e948acd62fb3da1be.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/ef64df10f795c132e32d8e14/ef64df10f795c132e32d8e14.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 6",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/38f1ded8625fdbb003c62e68/38f1ded8625fdbb003c62e68.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 6",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/ca04c1074f1240741b81ba11/ca04c1074f1240741b81ba11.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 7",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/4488190d6d31d4de1f7f60c4/4488190d6d31d4de1f7f60c4.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 7",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/21617b087b9aeb2fbd9b91df/21617b087b9aeb2fbd9b91df.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 8",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/06c1331d760a7a9b585cf0a8/06c1331d760a7a9b585cf0a8.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 8",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/2b34476dabf8824c6f407e1a/2b34476dabf8824c6f407e1a.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 9",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/2eb31f18d18f19c38493bb8d/2eb31f18d18f19c38493bb8d.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 9",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/4bd19738bda43aef81131c5e/4bd19738bda43aef81131c5e.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 10",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/27a17ee230518f7b6d2e4130/27a17ee230518f7b6d2e4130.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 10",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/64aa2ef8751fb9d86726b88b/64aa2ef8751fb9d86726b88b.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 11",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/75afa390a8322dc39eda5718/75afa390a8322dc39eda5718.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 11",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/2f8107abfaf73d6ef954dddd/2f8107abfaf73d6ef954dddd.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 12",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/053eead6f47f1f5653c82083/053eead6f47f1f5653c82083.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 12",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/83267b2450169e6ebf1604ef/83267b2450169e6ebf1604ef.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 13",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/99e791f73aff4ab2eabfb3b4/99e791f73aff4ab2eabfb3b4.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 13",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/d43b84f1dad2b5f640f90edb/d43b84f1dad2b5f640f90edb.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 14",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/a9ae44ae0776bf7be63f935d/a9ae44ae0776bf7be63f935d.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 14",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/b40bdebafb107509275c18bb/b40bdebafb107509275c18bb.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 15",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/61b106d6f5d82ac08cb93a83/61b106d6f5d82ac08cb93a83.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 15",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/6695c9c0346590a43f550f79/6695c9c0346590a43f550f79.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 16",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/c60699212c1743c0d5350f84/c60699212c1743c0d5350f84.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 16",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Phantom-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/485fb5e87b4e1388a643144a/485fb5e87b4e1388a643144a.m3u8",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "Filing for Love (2026) ยื่นคำร้องฉบับเลิฟ",
+      "info": "EP 12",
+      "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Filing-for-Love-2026-187x269.jpg",
+      "stations": [
+        {
+          "name": "ตอนที่ 1",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Filing-for-Love-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/3708baa47671aefe352a73ac/3708baa47671aefe352a73ac.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Filing-for-Love-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/8a487a2ac35a8179a929445e/8a487a2ac35a8179a929445e.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Filing-for-Love-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/720a42284a10809e7e39fdef/720a42284a10809e7e39fdef.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Filing-for-Love-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/41580f8fffdc4b4a2464c99a/41580f8fffdc4b4a2464c99a.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Filing-for-Love-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/a89c2f505f9b747c2abf4d75/a89c2f505f9b747c2abf4d75.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 6",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Filing-for-Love-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/16676fec3d6c0be271b43eb0/16676fec3d6c0be271b43eb0.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 7",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Filing-for-Love-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/29dbf0db01f487cdfe7c7eff/29dbf0db01f487cdfe7c7eff.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 8",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Filing-for-Love-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/5b88e31f2e8c60b822e1ecbb/5b88e31f2e8c60b822e1ecbb.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 9",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Filing-for-Love-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/28270310fcbadbdc4ae5cbff/28270310fcbadbdc4ae5cbff.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 10",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Filing-for-Love-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/4b5f5b9230cc7356d016150c/4b5f5b9230cc7356d016150c.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 11",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Filing-for-Love-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/6da43b284a0a44158f2e3f42/6da43b284a0a44158f2e3f42.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 12",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Filing-for-Love-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/42dd1127791d2f469a5cd68d/42dd1127791d2f469a5cd68d.m3u8",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "Zhan Zhao Adventures (2026) จั่นเจาตะลุยยุทธภพ",
+      "info": "EP 37",
+      "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+      "stations": [
+        {
+          "name": "ตอนที่ 1",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/78cf0a76018a322902932cfc/78cf0a76018a322902932cfc.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/2b050b66c8b5585971f93db4/2b050b66c8b5585971f93db4.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/ab27bc1026e42fa42f9c85e1/ab27bc1026e42fa42f9c85e1.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/ed85e5428421f2fee2096932/ed85e5428421f2fee2096932.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/1fe6c7cebd658c6238c71c69/1fe6c7cebd658c6238c71c69.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 6",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/3f394f64898eccb80d9f91e2/3f394f64898eccb80d9f91e2.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 7",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/4095d0922c713e5ff1aa748a/4095d0922c713e5ff1aa748a.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 8",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/028d986165781707d1f9f238/028d986165781707d1f9f238.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 9",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/da6910e040ea813f6800d059/da6910e040ea813f6800d059.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 10",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/e810b2a8f14d5e964bac931b/e810b2a8f14d5e964bac931b.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 11",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/1d6131f907a902e40ffa88cd/1d6131f907a902e40ffa88cd.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 12",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/7b2b5d4236f366e5195c804d/7b2b5d4236f366e5195c804d.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 13",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/25f109ec9b7dec509a462744/25f109ec9b7dec509a462744.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 14",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/6994da9d9cf181a71b837530/6994da9d9cf181a71b837530.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 15",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/9f46f88a7c6a7b955d118d84/9f46f88a7c6a7b955d118d84.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 16",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/288acf8e41f36e27bcc6f933/288acf8e41f36e27bcc6f933.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 17",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/a08a1d5ecb5dcf9ef8bcecb4/a08a1d5ecb5dcf9ef8bcecb4.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 18",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/ff3e2894bb916f9517e54697/ff3e2894bb916f9517e54697.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 19",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/7fbbcaed53ee7ed90f7d87d9/7fbbcaed53ee7ed90f7d87d9.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 20",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/ad474b6e96309216629639ea/ad474b6e96309216629639ea.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 21",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/06f2b0ae75a9874d04f00373/06f2b0ae75a9874d04f00373.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 22",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/99354381a5581cf1716e9998/99354381a5581cf1716e9998.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 23",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/7101a4db4c1bd3118555e2f9/7101a4db4c1bd3118555e2f9.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 24",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/74fb944a219cfb3a2e54b006/74fb944a219cfb3a2e54b006.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 25",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/f51eb6e992dc3865279e1098/f51eb6e992dc3865279e1098.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 26",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/3d9de2168062d0c1f9d4eb29/3d9de2168062d0c1f9d4eb29.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 27",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/7d913af9eb4af9a2e1d471bb/7d913af9eb4af9a2e1d471bb.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 28",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/f10973b2e6c4a638ab1d9f31/f10973b2e6c4a638ab1d9f31.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 29",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/1596aec9d4dcf8b0398a054d/1596aec9d4dcf8b0398a054d.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 30",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/4b1ada170642006c8b23da4c/4b1ada170642006c8b23da4c.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 31",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/12cf46950032444d0a9c5520/12cf46950032444d0a9c5520.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 32",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/67bfe2dc3e98be63de8831fc/67bfe2dc3e98be63de8831fc.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 33",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/bba628474f91b7a26113a590/bba628474f91b7a26113a590.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 34",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/fdf117d16dfd5fbdf24eacf8/fdf117d16dfd5fbdf24eacf8.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 35",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/6ec1092d170af5d246b8e35b/6ec1092d170af5d246b8e35b.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 36",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/8198f0a4e137ef8ac28fce31/8198f0a4e137ef8ac28fce31.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 37",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Zhan-Zhao-Adventures-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/4d4306ec690a7341d75e99ca/4d4306ec690a7341d75e99ca.m3u8",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "Climax (2026) สุดจุดเดือด",
+      "info": "EP 20",
+      "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Climax-2026-187x269.jpg",
+      "stations": [
+        {
+          "name": "ตอนที่ 1",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Climax-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/bc1dfb717b7643e48f5100a7/bc1dfb717b7643e48f5100a7.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 1",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Climax-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/80d0853733b47956a24e5479/80d0853733b47956a24e5479.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Climax-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/6d6175375fcda328ddfa6ad6/6d6175375fcda328ddfa6ad6.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Climax-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/12d50b197e4d737d7f056a28/12d50b197e4d737d7f056a28.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Climax-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/7c14c14fee5c9d8502070f9b/7c14c14fee5c9d8502070f9b.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Climax-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/9ace8bb69a9e12c0a4fcf360/9ace8bb69a9e12c0a4fcf360.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Climax-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/86f1bb1be52f4a7ab50e5983/86f1bb1be52f4a7ab50e5983.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Climax-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/e83e4811685675ec4ec7fdc2/e83e4811685675ec4ec7fdc2.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Climax-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/6119d5006053386f8b77883f/6119d5006053386f8b77883f.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Climax-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/fed4029db8161f3da62c37b6/fed4029db8161f3da62c37b6.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 6",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Climax-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/b74868f7b5c7dfd8f925726f/b74868f7b5c7dfd8f925726f.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 6",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Climax-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/65a0b64edf03141df95211f4/65a0b64edf03141df95211f4.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 7",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Climax-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/3ec90e820784035ee32184c6/3ec90e820784035ee32184c6.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 7",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Climax-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/c1c91ea2a2cba28ef1dd9598/c1c91ea2a2cba28ef1dd9598.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 8",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Climax-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/fbdcb9c12a22341497e5b3bc/fbdcb9c12a22341497e5b3bc.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 8",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Climax-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/9403a2e39b67fd2e071c1606/9403a2e39b67fd2e071c1606.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 9",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Climax-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/e32b02c038bdfb1e3bb210b6/e32b02c038bdfb1e3bb210b6.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 9",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Climax-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/6ba5145f299eab28058fbaa8/6ba5145f299eab28058fbaa8.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 10",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Climax-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/9b9b115f7960c139d1f50570/9b9b115f7960c139d1f50570.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 10",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/03/Climax-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/4ee1d07f3b70ea25eebb661f/4ee1d07f3b70ea25eebb661f.m3u8",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "Sold Out On You (2026) รักเธอหมดใจ",
+      "info": "EP 12",
+      "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Sold-Out-On-You-2026-187x269.jpg",
+      "stations": [
+        {
+          "name": "ตอนที่ 1",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Sold-Out-On-You-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/d447eaf43cad3a7e73729a54/d447eaf43cad3a7e73729a54.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Sold-Out-On-You-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/e7ac64cfbe513eca378606a7/e7ac64cfbe513eca378606a7.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Sold-Out-On-You-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/e2028a0746f30fb40ed911d2/e2028a0746f30fb40ed911d2.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Sold-Out-On-You-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/763cef31388a1a8a50a281d2/763cef31388a1a8a50a281d2.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Sold-Out-On-You-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/9a98ea87f1cfd0ea259078b5/9a98ea87f1cfd0ea259078b5.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 6",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Sold-Out-On-You-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/917f94a94e3f07b4d6f09b52/917f94a94e3f07b4d6f09b52.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 7",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Sold-Out-On-You-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/860e9d98969c4e9558d2c686/860e9d98969c4e9558d2c686.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 8",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Sold-Out-On-You-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/144e98322706e95adb2a5ac9/144e98322706e95adb2a5ac9.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 9",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Sold-Out-On-You-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/fd297fcc7d464f41a856ff1f/fd297fcc7d464f41a856ff1f.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 10",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Sold-Out-On-You-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/3744e039f67568b9ae3f4f9c/3744e039f67568b9ae3f4f9c.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 11",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Sold-Out-On-You-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/15c4f022a074fb5b78fd300e/15c4f022a074fb5b78fd300e.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 12",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Sold-Out-On-You-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/d86e16a7ec3a70d2f3b05bde/d86e16a7ec3a70d2f3b05bde.m3u8",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "Gold Land (2026) แผนล่าท้าคนโลภ",
+      "info": "EP 20",
+      "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Gold-Land-2026-187x269.jpg",
+      "stations": [
+        {
+          "name": "ตอนที่ 1",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Gold-Land-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/f1842989b250c5cd64e4cc08/f1842989b250c5cd64e4cc08.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 1",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Gold-Land-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/50b981005df3402e1b57198c/50b981005df3402e1b57198c.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Gold-Land-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/27fef0a0a60e5c979aff1ba5/27fef0a0a60e5c979aff1ba5.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Gold-Land-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/5774283c6e913a8ab273ade6/5774283c6e913a8ab273ade6.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Gold-Land-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/27a5efcc33125c4d5657688c/27a5efcc33125c4d5657688c.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Gold-Land-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/f0239b156bb318c73ab0c88d/f0239b156bb318c73ab0c88d.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Gold-Land-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/e4c5908a3e81c18e39f45f4c/e4c5908a3e81c18e39f45f4c.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Gold-Land-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/cb6804a5b895c34c20607ad0/cb6804a5b895c34c20607ad0.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Gold-Land-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/4f718f1acd46aa6dbfb0e109/4f718f1acd46aa6dbfb0e109.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Gold-Land-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/dfe889c1c31a3822c69fede6/dfe889c1c31a3822c69fede6.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 6",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Gold-Land-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/87086cf54b12d55114c41a86/87086cf54b12d55114c41a86.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 6",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Gold-Land-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/20225f01ce32e1b1036a8c64/20225f01ce32e1b1036a8c64.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 7",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Gold-Land-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/c9944b62f28a91d60aa67ad3/c9944b62f28a91d60aa67ad3.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 7",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Gold-Land-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/ecbe0e3f8831b2e600d726fb/ecbe0e3f8831b2e600d726fb.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 8",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Gold-Land-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/132eb135b775ef6a4c792ba0/132eb135b775ef6a4c792ba0.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 8",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Gold-Land-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/5f814d38f479ff399e7bb8b5/5f814d38f479ff399e7bb8b5.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 9",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Gold-Land-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/ddaab9a75bea8782be8950d1/ddaab9a75bea8782be8950d1.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 9",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Gold-Land-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/047058e8cfbb58aee070a3df/047058e8cfbb58aee070a3df.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 10",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Gold-Land-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/22324b85ebc5312c7111a808/22324b85ebc5312c7111a808.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 10",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/Gold-Land-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/3cc1c659cc1ff2f48331a3c5/3cc1c659cc1ff2f48331a3c5.m3u8",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "We Are All Trying Here (2026) เราต่างพยายามสุดใจ",
+      "info": "EP 12",
+      "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/We-Are-All-Trying-Here-2026-187x269.jpg",
+      "stations": [
+        {
+          "name": "ตอนที่ 1",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/We-Are-All-Trying-Here-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/0d2e7d13ea53f76183f03c41/0d2e7d13ea53f76183f03c41.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/We-Are-All-Trying-Here-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/45d77a94da20639c7ad57daa/45d77a94da20639c7ad57daa.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/We-Are-All-Trying-Here-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/6f2c3bb67ecf9860a9bca4b4/6f2c3bb67ecf9860a9bca4b4.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/We-Are-All-Trying-Here-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/30485e3024653d81ca4efa01/30485e3024653d81ca4efa01.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/We-Are-All-Trying-Here-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/18c151cefd31f80dc3e01e7c/18c151cefd31f80dc3e01e7c.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 6",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/We-Are-All-Trying-Here-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/a30551c2b2d54dc787d62f0a/a30551c2b2d54dc787d62f0a.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 7",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/We-Are-All-Trying-Here-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/3d5002cc6b7046aec50ef505/3d5002cc6b7046aec50ef505.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 8",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/We-Are-All-Trying-Here-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/d14128a45c314e7a950a66d2/d14128a45c314e7a950a66d2.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 9",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/We-Are-All-Trying-Here-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/0e4d733e8b4312353615d2e0/0e4d733e8b4312353615d2e0.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 10",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/We-Are-All-Trying-Here-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/6b436baaa30947a16200e54f/6b436baaa30947a16200e54f.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 11",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/We-Are-All-Trying-Here-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/9a28c05dc3d142ee83a8125b/9a28c05dc3d142ee83a8125b.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 12",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/04/We-Are-All-Trying-Here-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/11178c26184cd26bd99a7508/11178c26184cd26bd99a7508.m3u8",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "Doctor on the Edge (2026) หมอติดเกาะ รักติดเธอ",
+      "info": "EP 12",
+      "image": "https://www.serieday-z.com/wp-content/uploads/2026/06/Doctor-on-the-Edge-2026-187x269.jpg",
+      "stations": [
+        {
+          "name": "ตอนที่ 1",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/06/Doctor-on-the-Edge-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/ff261be42a82c5668a408e02/ff261be42a82c5668a408e02.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/06/Doctor-on-the-Edge-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/6ac002215d98d67f41054642/6ac002215d98d67f41054642.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/06/Doctor-on-the-Edge-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/5853da0d25c3f37aac4b291a/5853da0d25c3f37aac4b291a.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/06/Doctor-on-the-Edge-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/7db74324540f847d06f0ca87/7db74324540f847d06f0ca87.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/06/Doctor-on-the-Edge-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/d90348e9138709e74b8915cf/d90348e9138709e74b8915cf.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 6",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/06/Doctor-on-the-Edge-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/1ef13a43ec7059178df0de43/1ef13a43ec7059178df0de43.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 7",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/06/Doctor-on-the-Edge-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/a501952ad49189376fd8c7ec/a501952ad49189376fd8c7ec.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 8",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/06/Doctor-on-the-Edge-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/0dd2053d2a41f7e37a62b5b4/0dd2053d2a41f7e37a62b5b4.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 9",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/06/Doctor-on-the-Edge-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/c31b6aafaf88abc0783cf0c1/c31b6aafaf88abc0783cf0c1.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 10",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/06/Doctor-on-the-Edge-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/bc64c118500e1d9b110b3ef6/bc64c118500e1d9b110b3ef6.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 11",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/06/Doctor-on-the-Edge-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/9000f5b5c0733014e863df65/9000f5b5c0733014e863df65.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 12",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/06/Doctor-on-the-Edge-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/4f1e07899cfb0ec334168725/4f1e07899cfb0ec334168725.m3u8",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "Love in Sync (2026) ใจเชื่อมรัก",
+      "info": "EP 16",
+      "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/Love-in-Sync-2026-187x269.jpg",
+      "stations": [
+        {
+          "name": "ตอนที่ 1",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/Love-in-Sync-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/ee00ddddb94094b154d92241/ee00ddddb94094b154d92241.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 1",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/Love-in-Sync-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/a5844e6ff9689f837bd7cb3f/a5844e6ff9689f837bd7cb3f.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/Love-in-Sync-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/3e57aaf09b0f5f8c9e7c8990/3e57aaf09b0f5f8c9e7c8990.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/Love-in-Sync-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/3454de7e8fb81fe4ad1fcce1/3454de7e8fb81fe4ad1fcce1.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/Love-in-Sync-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/85d28b3869c5d7cbafa11656/85d28b3869c5d7cbafa11656.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/Love-in-Sync-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/c02b822ff9a63eb4228ec02f/c02b822ff9a63eb4228ec02f.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/Love-in-Sync-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/b5a00fe2755fdeb66786fd63/b5a00fe2755fdeb66786fd63.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/Love-in-Sync-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/e2bf03ce6ff9232be416925f/e2bf03ce6ff9232be416925f.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/Love-in-Sync-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/faebcdad39cd984b032a7d9f/faebcdad39cd984b032a7d9f.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/Love-in-Sync-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/baae074c701d6107b1dcb03c/baae074c701d6107b1dcb03c.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 6",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/Love-in-Sync-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/3e26b7b05efca89d8802811d/3e26b7b05efca89d8802811d.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 6",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/Love-in-Sync-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/0d8e7ed6d2359586ad7984a1/0d8e7ed6d2359586ad7984a1.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 7",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/Love-in-Sync-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/05a83df01ac66cc8465ccd64/05a83df01ac66cc8465ccd64.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 7",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/Love-in-Sync-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/80d0c22762d306f1396bd94d/80d0c22762d306f1396bd94d.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 8",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/Love-in-Sync-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/45a52376187f388ee5c57863/45a52376187f388ee5c57863.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 8",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/Love-in-Sync-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/0550db29896bed858c3af6da/0550db29896bed858c3af6da.m3u8",
+          "playInNatPlayer": "true"
+        }
+      ]
+    }
+  ]
+}
