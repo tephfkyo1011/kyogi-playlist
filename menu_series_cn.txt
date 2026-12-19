@@ -5,7 +5,7 @@
   "groups": [
     {
       "name": "📂 ปี 2026",
-      "info": "78 เรื่อง (2 หน้า)",
+      "info": "79 เรื่อง (2 หน้า)",
       "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/As-Promised-2026-เมื่อรักเป็นดั่งสัญญา-187x269.jpg",
       "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/series_cn_sub1_menu.txt",
       "import": false
