@@ -13,7 +13,7 @@
     {
       "name": "📄 จีน (หน้า 2)",
       "info": "19 เรื่อง",
-      "image": "https://ww.avsubthai.men/wp-content/uploads/2021/10/91CM-182.webp",
+      "image": "https://ww.avsubthai.men/wp-content/uploads/2024/06/MDX-0236-02.webp",
       "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub4_p2.txt",
       "import": false
     }
