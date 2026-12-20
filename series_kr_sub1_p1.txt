@@ -2028,7 +2028,7 @@
     },
     {
       "name": "The Perfect Lie (2026) รักซ่อนลวง",
-      "info": "EP 24 END",
+      "info": "EP 23 END",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCBxZ-VyQLA0AAAUfAjILCqdBhKU-jwZXrH53UKuUedQ&s=10",
       "stations": [
         {
@@ -2126,14 +2126,6 @@
           "url": "https://main.24playerhd.com/m3u8/be11a2fb37f944e9ce31180f/be11a2fb37f944e9ce31180f438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
-        },
-        {
-          "name": "ตอนที่ 1",
-          "info": "ซับไทย",
-          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCBxZ-VyQLA0AAAUfAjILCqdBhKU-jwZXrH53UKuUedQ&s=10",
-          "url": "https://main.24playerhd.com/m3u8/274d0723155d36cca14895cb/274d0723155d36cca14895cb438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hdc.com"
         },
         {
           "name": "ตอนที่ 2",
