@@ -1,34 +1,1651 @@
 {
-  "name": "🔞 หนัง ผู้ใหญ่ - ฝรั่ง",
+  "name": "🔞 หนัง ผู้ใหญ่ - Fighting XXX",
   "author": "KYO GI",
-  "image": "https://ww.avsubthai.men/wp-content/uploads/2024/03/22fd0c8419b71fc5645844241272bd8581840869.webp",
+  "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
   "groups": [
     {
-      "name": "📄 ฝรั่ง (หน้า 1)",
+      "name": "📄 Fighting XXX (หน้า 1)",
       "info": "50 เรื่อง",
-      "image": "https://ww.avsubthai.men/wp-content/uploads/2024/03/22fd0c8419b71fc5645844241272bd8581840869.webp",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
       "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p1.txt",
       "import": false
     },
     {
-      "name": "📄 ฝรั่ง (หน้า 2)",
+      "name": "📄 Fighting XXX (หน้า 2)",
       "info": "50 เรื่อง",
-      "image": "https://ww.avsubthai.men/wp-content/uploads/2019/11/i0pPgq.webp",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
       "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p2.txt",
       "import": false
     },
     {
-      "name": "📄 ฝรั่ง (หน้า 3)",
+      "name": "📄 Fighting XXX (หน้า 3)",
       "info": "50 เรื่อง",
-      "image": "https://ww.avsubthai.men/wp-content/uploads/2020/08/Jav1014.webp",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
       "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p3.txt",
       "import": false
     },
     {
-      "name": "📄 ฝรั่ง (หน้า 4)",
-      "info": "7 เรื่อง",
-      "image": "https://ww.avsubthai.men/wp-content/uploads/2020/10/Screenshot_1.webp",
+      "name": "📄 Fighting XXX (หน้า 4)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
       "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p4.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 5)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p5.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 6)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p6.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 7)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p7.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 8)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p8.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 9)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p9.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 10)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p10.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 11)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p11.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 12)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p12.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 13)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p13.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 14)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p14.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 15)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p15.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 16)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p16.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 17)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p17.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 18)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p18.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 19)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p19.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 20)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p20.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 21)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p21.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 22)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p22.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 23)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p23.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 24)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p24.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 25)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p25.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 26)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p26.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 27)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p27.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 28)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p28.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 29)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p29.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 30)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p30.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 31)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p31.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 32)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p32.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 33)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p33.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 34)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p34.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 35)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p35.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 36)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p36.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 37)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p37.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 38)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p38.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 39)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p39.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 40)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p40.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 41)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p41.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 42)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p42.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 43)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p43.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 44)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p44.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 45)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p45.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 46)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p46.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 47)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p47.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 48)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p48.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 49)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p49.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 50)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p50.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 51)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p51.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 52)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p52.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 53)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p53.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 54)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p54.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 55)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p55.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 56)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p56.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 57)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p57.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 58)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p58.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 59)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p59.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 60)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p60.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 61)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p61.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 62)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p62.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 63)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p63.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 64)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p64.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 65)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p65.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 66)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p66.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 67)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p67.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 68)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p68.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 69)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p69.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 70)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p70.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 71)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p71.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 72)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p72.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 73)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p73.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 74)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p74.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 75)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p75.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 76)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p76.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 77)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p77.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 78)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p78.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 79)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p79.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 80)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p80.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 81)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p81.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 82)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p82.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 83)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p83.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 84)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p84.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 85)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p85.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 86)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p86.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 87)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p87.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 88)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p88.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 89)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p89.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 90)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p90.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 91)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p91.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 92)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p92.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 93)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p93.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 94)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p94.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 95)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p95.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 96)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p96.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 97)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p97.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 98)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p98.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 99)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p99.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 100)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p100.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 101)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p101.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 102)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p102.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 103)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p103.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 104)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p104.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 105)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p105.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 106)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p106.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 107)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p107.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 108)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p108.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 109)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p109.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 110)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p110.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 111)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p111.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 112)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p112.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 113)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p113.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 114)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p114.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 115)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p115.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 116)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p116.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 117)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p117.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 118)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p118.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 119)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p119.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 120)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p120.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 121)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p121.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 122)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p122.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 123)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p123.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 124)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p124.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 125)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p125.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 126)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p126.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 127)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p127.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 128)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p128.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 129)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p129.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 130)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p130.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 131)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p131.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 132)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p132.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 133)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p133.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 134)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p134.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 135)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p135.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 136)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p136.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 137)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p137.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 138)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p138.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 139)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p139.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 140)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p140.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 141)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p141.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 142)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p142.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 143)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p143.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 144)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p144.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 145)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p145.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 146)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p146.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 147)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p147.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 148)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p148.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 149)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p149.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 150)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p150.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 151)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p151.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 152)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p152.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 153)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p153.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 154)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p154.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 155)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p155.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 156)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p156.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 157)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p157.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 158)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p158.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 159)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p159.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 160)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p160.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 161)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p161.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 162)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p162.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 163)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p163.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 164)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p164.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 165)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p165.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 166)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p166.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 167)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p167.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 168)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p168.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 169)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p169.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 170)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p170.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 171)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p171.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 172)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p172.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 173)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p173.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 174)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p174.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 175)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p175.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 176)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p176.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 177)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p177.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 178)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p178.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 179)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p179.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 180)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p180.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 181)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p181.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 182)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p182.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 183)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p183.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 184)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p184.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 185)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p185.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 186)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p186.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 187)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p187.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 188)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p188.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 189)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p189.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 190)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p190.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 191)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p191.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 192)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p192.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 193)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p193.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 194)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p194.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 195)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p195.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 196)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p196.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 197)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p197.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 198)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p198.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 199)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p199.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 200)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p200.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 201)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p201.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 202)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p202.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 203)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p203.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 204)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p204.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 205)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p205.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 206)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p206.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 207)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p207.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 208)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p208.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 209)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p209.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 210)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p210.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 211)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p211.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 212)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p212.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 213)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p213.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 214)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p214.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 215)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p215.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 216)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p216.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 217)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p217.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 218)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p218.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 219)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p219.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 220)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p220.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 221)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p221.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 222)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p222.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 223)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p223.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 224)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p224.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 225)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p225.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 226)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p226.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 227)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p227.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 228)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p228.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 229)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p229.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 230)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p230.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 231)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p231.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 232)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p232.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 233)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p233.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 234)",
+      "info": "50 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p234.txt",
+      "import": false
+    },
+    {
+      "name": "📄 Fighting XXX (หน้า 235)",
+      "info": "11 เรื่อง",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p235.txt",
       "import": false
     }
   ]
