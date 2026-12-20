@@ -1,0 +1,357 @@
+{
+  "name": "🔞 หนัง ผู้ใหญ่ - Fighting XXX (หน้า 116)",
+  "author": "KYO GI",
+  "image": "https://www.dropbox.com/scl/fi/sfvnom5tjbt5a63vjwwgt/18.gif?rlkey=9zd6s7i6vzi8k6x604mqeklex&dl=1",
+  "stations": [
+    {
+      "name": "JUY-349 เรืออับปาง เสียงครางเยียวยา [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-6oeb1j1t-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUY-349 เรืออับปาง เสียงครางเยียวยา [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-6oeb1j1t-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUY-349 เรืออับปาง เสียงครางเยียวยา [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-6oeb1j1t-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SSNI-757 ผิดห้องเป็นเหตุ ฤทธิ์เดชกลัดมัน [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-i7c4i00m-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SSNI-757 ผิดห้องเป็นเหตุ ฤทธิ์เดชกลัดมัน [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-i7c4i00m-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SSNI-757 ผิดห้องเป็นเหตุ ฤทธิ์เดชกลัดมัน [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-i7c4i00m-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "IPX-410 ถอนหงอกครู ใช้รูสั่งสอน [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-ucff4c08-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "IPX-410 ถอนหงอกครู ใช้รูสั่งสอน [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-ucff4c08-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "IPX-410 ถอนหงอกครู ใช้รูสั่งสอน [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-ucff4c08-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "IPX-201 หอยหมั่นเพียร ขอเวียนคู่ซ้อม [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-pd0fmvvh-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "IPX-201 หอยหมั่นเพียร ขอเวียนคู่ซ้อม [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-pd0fmvvh-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "IPX-201 หอยหมั่นเพียร ขอเวียนคู่ซ้อม [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-pd0fmvvh-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "WANZ-918 เซลล์สาวขายเก่ง เขย่งปิดดีล [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-ibo91q74-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "WANZ-918 เซลล์สาวขายเก่ง เขย่งปิดดีล [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-ibo91q74-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "WANZ-918 เซลล์สาวขายเก่ง เขย่งปิดดีล [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-ibo91q74-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "VAGU-221 ภาวะจำยอม ขอปลอมเป็นหุ่น [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-m0rdkvbu-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "VAGU-221 ภาวะจำยอม ขอปลอมเป็นหุ่น [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-m0rdkvbu-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "VAGU-221 ภาวะจำยอม ขอปลอมเป็นหุ่น [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-m0rdkvbu-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ซื้อให้กินฟินวันเกิดผัว Rae Lil Black [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-rgmgtcs0-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ซื้อให้กินฟินวันเกิดผัว Rae Lil Black [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-rgmgtcs0-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ซื้อให้กินฟินวันเกิดผัว Rae Lil Black [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-rgmgtcs0-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "Tenioha 2 Nee Motto Ecchi na Koto Ippai Shiyo The Animation ตอนที่ 1 [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-snjs4m0e-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "Tenioha 2 Nee Motto Ecchi na Koto Ippai Shiyo The Animation ตอนที่ 1 [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-snjs4m0e-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "Tenioha 2 Nee Motto Ecchi na Koto Ippai Shiyo The Animation ตอนที่ 1 [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-snjs4m0e-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "Tenioha! 2 Limit Over &#8211; Mada Mada Ippai, Ecchi Shiyo The Animation ตอนที่ 1 [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-a3jocv0m-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "Tenioha! 2 Limit Over &#8211; Mada Mada Ippai, Ecchi Shiyo The Animation ตอนที่ 1 [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-a3jocv0m-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "Tenioha! 2 Limit Over &#8211; Mada Mada Ippai, Ecchi Shiyo The Animation ตอนที่ 1 [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-a3jocv0m-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "Chiisana Tsubomi no Sono Oku ni ตอนที่ 1 [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-4menm30l-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "Chiisana Tsubomi no Sono Oku ni ตอนที่ 1 [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-4menm30l-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "Chiisana Tsubomi no Sono Oku ni ตอนที่ 1 [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-4menm30l-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "Enjo Kouhai ตอนที่ 4 [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-kqoq8r00-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "Enjo Kouhai ตอนที่ 4 [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-kqoq8r00-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "Enjo Kouhai ตอนที่ 4 [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-kqoq8r00-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "Enjo Kouhai ตอนที่ 3 [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-1dbt9f0d-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "Enjo Kouhai ตอนที่ 3 [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-1dbt9f0d-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "Enjo Kouhai ตอนที่ 3 [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-1dbt9f0d-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "Enjo Kouhai ตอนที่ 2 [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-l5s7omv3-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "Enjo Kouhai ตอนที่ 2 [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-l5s7omv3-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "Enjo Kouhai ตอนที่ 2 [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-l5s7omv3-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "Enjo Kouhai ตอนที่ 1 [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-mseiven3-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "Enjo Kouhai ตอนที่ 1 [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-mseiven3-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "Enjo Kouhai ตอนที่ 1 [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-mseiven3-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SSNI-765 Countryside เล่ห์รักสกปรก โดนตกทั้งอำเภอ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-s2663tp4-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SSNI-765 Countryside เล่ห์รักสกปรก โดนตกทั้งอำเภอ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-s2663tp4-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SSNI-765 Countryside เล่ห์รักสกปรก โดนตกทั้งอำเภอ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-s2663tp4-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUL-147 คาวชู้มันเค็ม เติมเต็มที่ขาด [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-o83vnqf9-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUL-147 คาวชู้มันเค็ม เติมเต็มที่ขาด [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-o83vnqf9-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUL-147 คาวชู้มันเค็ม เติมเต็มที่ขาด [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-o83vnqf9-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "STARS-231 ลุงบาปหนา ทวงสัญญาเลี้ยงต้อย [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-7u101doq-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "STARS-231 ลุงบาปหนา ทวงสัญญาเลี้ยงต้อย [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-7u101doq-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    }
+  ]
+}
