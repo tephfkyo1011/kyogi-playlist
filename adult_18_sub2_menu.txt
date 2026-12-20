@@ -1587,65 +1587,9 @@
     },
     {
       "name": "📄 Fighting XXX (หน้า 227)",
-      "info": "50 เรื่อง",
-      "image": "https://av24flix.s3.ap-southeast-1.amazonaws.com/preview/1646290133884SDNM-337.jpg",
+      "info": "33 เรื่อง",
+      "image": "https://av24flix.s3.ap-southeast-1.amazonaws.com/preview/1644312849926GETS-060.jpg",
       "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p227.txt",
-      "import": false
-    },
-    {
-      "name": "📄 Fighting XXX (หน้า 228)",
-      "info": "50 เรื่อง",
-      "image": "https://av24flix.s3.ap-southeast-1.amazonaws.com/preview/1645208898621SSNI-965%20%283%29.jpg",
-      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p228.txt",
-      "import": false
-    },
-    {
-      "name": "📄 Fighting XXX (หน้า 229)",
-      "info": "50 เรื่อง",
-      "image": "https://av24flix.s3.ap-southeast-1.amazonaws.com/preview/1644382555202cemd121pl.jpg",
-      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p229.txt",
-      "import": false
-    },
-    {
-      "name": "📄 Fighting XXX (หน้า 230)",
-      "info": "50 เรื่อง",
-      "image": "https://av24flix.s3.ap-southeast-1.amazonaws.com/preview/1643394317337Karen-Ishida-%E0%B9%81%E0%B8%9F%E0%B8%99%E0%B8%87%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%87%E0%B9%88%E0%B8%B2%E0%B8%AA%E0%B8%B0%E0%B9%80%E0%B8%94%E0%B9%88%E0%B8%B2%E0%B8%A1%E0%B8%99%E0%B8%B8%E0%B8%A9%E0%B8%A2%E0%B9%8C%E0%B8%A5%E0%B8%B8%E0%B8%87-DASD-542.jpg",
-      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p230.txt",
-      "import": false
-    },
-    {
-      "name": "📄 Fighting XXX (หน้า 231)",
-      "info": "50 เรื่อง",
-      "image": "https://av24flix.s3.ap-southeast-1.amazonaws.com/preview/1642579660675GVH-346.jpg",
-      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p231.txt",
-      "import": false
-    },
-    {
-      "name": "📄 Fighting XXX (หน้า 232)",
-      "info": "50 เรื่อง",
-      "image": "https://av24flix.s3.ap-southeast-1.amazonaws.com/preview/1641313250680JUFE-358.jpg",
-      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p232.txt",
-      "import": false
-    },
-    {
-      "name": "📄 Fighting XXX (หน้า 233)",
-      "info": "50 เรื่อง",
-      "image": "https://av24flix.s3.ap-southeast-1.amazonaws.com/preview/1639984283139PPPD-987.jpg",
-      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p233.txt",
-      "import": false
-    },
-    {
-      "name": "📄 Fighting XXX (หน้า 234)",
-      "info": "50 เรื่อง",
-      "image": "https://av24flix.s3.ap-southeast-1.amazonaws.com/preview/1638956943864LULU-112.jpg",
-      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p234.txt",
-      "import": false
-    },
-    {
-      "name": "📄 Fighting XXX (หน้า 235)",
-      "info": "11 เรื่อง",
-      "image": "https://av24flix.s3.ap-southeast-1.amazonaws.com/preview/1638005410321JUL-468.jpg",
-      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p235.txt",
       "import": false
     }
   ]
