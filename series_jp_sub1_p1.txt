@@ -81,236 +81,12 @@
           "referer": "https://myserieshd.com/"
         },
         {
-          "name": "ตอนที่ 10",
+          "name": "ตอนที่ 10 END",
           "info": "พากย์ไทย",
           "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRppN-qfXk2lVnEdH-lIj9xXZ_GV6CY4Cc1EDtZSIJgSQ&s=10",
           "url": "https://test1.ok-720.com/api/stream/82b8082b097b2a09e3299fc2df43f79a3ffb5110da61634f016d5f07fe56af80/playerlist.m3u8?token=cecb3f383295787b88f8f42e8f8961898e734d2af48dad21908e59ba2a7dd38f&expires=1795926954&parent=myserieshd.com&sid=735b2495",
           "playInNatPlayer": "true",
           "referer": "https://myserieshd.com/"
-        }
-      ]
-    },
-    {
-      "name": "Plastic Beauty (2026) สวยพลาสติก",
-      "info": "EP 16",
-      "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
-      "stations": [
-        {
-          "name": "ตอนที่ 1",
-          "info": "พากย์ไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/557224f86731792de4551898/557224f86731792de4551898.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 1",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/5f2f3d5574d020e8c5a73818/5f2f3d5574d020e8c5a73818.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 2",
-          "info": "พากย์ไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/b27470f3a0ccb917ad3ca54b/b27470f3a0ccb917ad3ca54b.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 2",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/ca77baeea2e1fde6c684371e/ca77baeea2e1fde6c684371e.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 3",
-          "info": "พากย์ไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/0941ae8cf418446644d9640d/0941ae8cf418446644d9640d.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 3",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/608d799418bffd6942948b65/608d799418bffd6942948b65.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 4",
-          "info": "พากย์ไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/a3a6836371ae61ac63927fa0/a3a6836371ae61ac63927fa0.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 4",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/7da03e6797c89f9084feb008/7da03e6797c89f9084feb008.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 5",
-          "info": "พากย์ไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/02dc30473fd8da93768412e1/02dc30473fd8da93768412e1.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 5",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/5c0479ba323e4a49f5edad10/5c0479ba323e4a49f5edad10.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 6",
-          "info": "พากย์ไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/40d47ed860251883fec77532/40d47ed860251883fec77532.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 6",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/46dfd393612efc9ce748c70b/46dfd393612efc9ce748c70b.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 7",
-          "info": "พากย์ไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/ff8b5965f0e863345b727286/ff8b5965f0e863345b727286.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 7",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/4b26539f074e3f189eda8006/4b26539f074e3f189eda8006.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 8",
-          "info": "พากย์ไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/d9dcaa88caec056c75e510e2/d9dcaa88caec056c75e510e2.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 8",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/903087a7c36d2297fdb430ff/903087a7c36d2297fdb430ff.m3u8",
-          "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
-      "name": "S&X (2026)",
-      "info": "EP 14",
-      "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/SX-2026-187x269.jpg",
-      "stations": [
-        {
-          "name": "ตอนที่ 1",
-          "info": "พากย์ไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/SX-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/e0a285ecc96bec700dba80ef/e0a285ecc96bec700dba80ef.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 1",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/SX-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/06d3c0ef1f65a62c8e16f505/06d3c0ef1f65a62c8e16f505.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 2",
-          "info": "พากย์ไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/SX-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/4740203f63baf3aaf3132da5/4740203f63baf3aaf3132da5.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 2",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/SX-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/f2c94ab8084dd78c8f364791/f2c94ab8084dd78c8f364791.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 3",
-          "info": "พากย์ไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/SX-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/38ab0da46406da8aa1e93b9e/38ab0da46406da8aa1e93b9e.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 3",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/SX-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/a4a025fcfbe9f26339a07c0d/a4a025fcfbe9f26339a07c0d.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 4",
-          "info": "พากย์ไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/SX-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/3e270ba6426020304aa23597/3e270ba6426020304aa23597.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 4",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/SX-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/223302887575fc9aeb99638b/223302887575fc9aeb99638b.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 5",
-          "info": "พากย์ไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/SX-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/8332620d3a99a10a4ff6d28d/8332620d3a99a10a4ff6d28d.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 5",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/SX-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/8bd6cda6053c1ba5610c9609/8bd6cda6053c1ba5610c9609.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 6",
-          "info": "พากย์ไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/SX-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/53b0ef0826ac09e03d54aaca/53b0ef0826ac09e03d54aaca.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 6",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/SX-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/f337b9cf9e3f1e85a362aee4/f337b9cf9e3f1e85a362aee4.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 7",
-          "info": "พากย์ไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/SX-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/957e2c55248250a9e6e75e90/957e2c55248250a9e6e75e90.m3u8",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "ตอนที่ 7",
-          "info": "ซับไทย",
-          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/SX-2026-187x269.jpg",
-          "url": "https://main.24playerhd.com/newplaylist/ba910d2d45ef9680a61233bb/ba910d2d45ef9680a61233bb.m3u8",
-          "playInNatPlayer": "true"
         }
       ]
     },
@@ -418,17 +194,136 @@
           "playInNatPlayer": "true"
         },
         {
-          "name": "ตอนที่ 8",
+          "name": "ตอนที่ 8 END",
           "info": "พากย์ไทย",
           "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/Human-Vapor-2026-187x269.jpg",
           "url": "https://main.24playerhd.com/newplaylist/1fa7b801bb69f0d8400656db/1fa7b801bb69f0d8400656db.m3u8",
           "playInNatPlayer": "true"
         },
         {
-          "name": "ตอนที่ 8",
+          "name": "ตอนที่ 8 END",
           "info": "ซับไทย",
           "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/Human-Vapor-2026-187x269.jpg",
           "url": "https://main.24playerhd.com/newplaylist/b62fea6d24d00eff6697186b/b62fea6d24d00eff6697186b.m3u8",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "Plastic Beauty (2026) สวยพลาสติก",
+      "info": "EP 16",
+      "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
+      "stations": [
+        {
+          "name": "ตอนที่ 1",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/557224f86731792de4551898/557224f86731792de4551898.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 1",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/5f2f3d5574d020e8c5a73818/5f2f3d5574d020e8c5a73818.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/b27470f3a0ccb917ad3ca54b/b27470f3a0ccb917ad3ca54b.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/ca77baeea2e1fde6c684371e/ca77baeea2e1fde6c684371e.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/0941ae8cf418446644d9640d/0941ae8cf418446644d9640d.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/608d799418bffd6942948b65/608d799418bffd6942948b65.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/a3a6836371ae61ac63927fa0/a3a6836371ae61ac63927fa0.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/7da03e6797c89f9084feb008/7da03e6797c89f9084feb008.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/02dc30473fd8da93768412e1/02dc30473fd8da93768412e1.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/5c0479ba323e4a49f5edad10/5c0479ba323e4a49f5edad10.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 6",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/40d47ed860251883fec77532/40d47ed860251883fec77532.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 6",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/46dfd393612efc9ce748c70b/46dfd393612efc9ce748c70b.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 7",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/ff8b5965f0e863345b727286/ff8b5965f0e863345b727286.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 7",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/4b26539f074e3f189eda8006/4b26539f074e3f189eda8006.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 8 END",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/d9dcaa88caec056c75e510e2/d9dcaa88caec056c75e510e2.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 8 END",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Plastic-Beauty-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/903087a7c36d2297fdb430ff/903087a7c36d2297fdb430ff.m3u8",
           "playInNatPlayer": "true"
         }
       ]
@@ -488,10 +383,115 @@
           "playInNatPlayer": "true"
         },
         {
-          "name": "ตอนที่ 8",
+          "name": "ตอนที่ 8 END",
           "info": "ซับไทย",
           "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Song-of-the-Samurai-2026-187x269.jpg",
           "url": "https://main.24playerhd.com/newplaylist/0da17b40554989f80d1a3897/0da17b40554989f80d1a3897.m3u8",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "S&X (2026)",
+      "info": "EP 14",
+      "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/SX-2026-187x269.jpg",
+      "stations": [
+        {
+          "name": "ตอนที่ 1",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/SX-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/e0a285ecc96bec700dba80ef/e0a285ecc96bec700dba80ef.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 1",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/SX-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/06d3c0ef1f65a62c8e16f505/06d3c0ef1f65a62c8e16f505.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/SX-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/4740203f63baf3aaf3132da5/4740203f63baf3aaf3132da5.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/SX-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/f2c94ab8084dd78c8f364791/f2c94ab8084dd78c8f364791.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/SX-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/38ab0da46406da8aa1e93b9e/38ab0da46406da8aa1e93b9e.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/SX-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/a4a025fcfbe9f26339a07c0d/a4a025fcfbe9f26339a07c0d.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/SX-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/3e270ba6426020304aa23597/3e270ba6426020304aa23597.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/SX-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/223302887575fc9aeb99638b/223302887575fc9aeb99638b.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/SX-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/8332620d3a99a10a4ff6d28d/8332620d3a99a10a4ff6d28d.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/SX-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/8bd6cda6053c1ba5610c9609/8bd6cda6053c1ba5610c9609.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 6",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/SX-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/53b0ef0826ac09e03d54aaca/53b0ef0826ac09e03d54aaca.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 6",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/SX-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/f337b9cf9e3f1e85a362aee4/f337b9cf9e3f1e85a362aee4.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 7 END",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/SX-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/957e2c55248250a9e6e75e90/957e2c55248250a9e6e75e90.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 7 END",
+          "info": "ซับไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/SX-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/ba910d2d45ef9680a61233bb/ba910d2d45ef9680a61233bb.m3u8",
           "playInNatPlayer": "true"
         }
       ]
@@ -572,14 +572,14 @@
           "playInNatPlayer": "true"
         },
         {
-          "name": "ตอนที่ 6",
+          "name": "ตอนที่ 6 END",
           "info": "พากย์ไทย",
           "image": "https://www.serieday-z.com/wp-content/uploads/2026/06/Viral-Hit-2026-187x269.jpg",
           "url": "https://main.24playerhd.com/newplaylist/eeeb8144675b4aac6ec88355/eeeb8144675b4aac6ec88355.m3u8",
           "playInNatPlayer": "true"
         },
         {
-          "name": "ตอนที่ 6",
+          "name": "ตอนที่ 6 END",
           "info": "ซับไทย",
           "image": "https://www.serieday-z.com/wp-content/uploads/2026/06/Viral-Hit-2026-187x269.jpg",
           "url": "https://main.24playerhd.com/newplaylist/f37206ba8db79df22213ed8b/f37206ba8db79df22213ed8b.m3u8",
