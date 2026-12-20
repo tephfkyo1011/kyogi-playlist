@@ -1,0 +1,357 @@
+{
+  "name": "🔞 หนัง ผู้ใหญ่ - Fighting XXX (หน้า 127)",
+  "author": "KYO GI",
+  "image": "https://www.dropbox.com/scl/fi/sfvnom5tjbt5a63vjwwgt/18.gif?rlkey=9zd6s7i6vzi8k6x604mqeklex&dl=1",
+  "stations": [
+    {
+      "name": "Aller simple pour le vice 2018 หอบหมีหนีไฟสงคราม [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-s4555fej-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "Aller simple pour le vice 2018 หอบหมีหนีไฟสงคราม [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-s4555fej-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ABP-256 Saddle Surprise นอกสคริปท์ ขมิบไม่ทัน [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-tp4403f2-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ABP-256 Saddle Surprise นอกสคริปท์ ขมิบไม่ทัน [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-tp4403f2-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ABP-256 Saddle Surprise นอกสคริปท์ ขมิบไม่ทัน [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-tp4403f2-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUX-399 เผลอใจ เพราะสามีไม่อยู่ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-cfcg80nn-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUX-399 เผลอใจ เพราะสามีไม่อยู่ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-cfcg80nn-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUX-399 เผลอใจ เพราะสามีไม่อยู่ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-cfcg80nn-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ADN-107 House Of Shame ห้องลับปลุกสวาท [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-7urmgcmj-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ADN-107 House Of Shame ห้องลับปลุกสวาท [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-7urmgcmj-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ADN-107 House Of Shame ห้องลับปลุกสวาท [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-7urmgcmj-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUY-171 เปิดไม่ออก ต้องตอกรู [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-ein9827l-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUY-171 เปิดไม่ออก ต้องตอกรู [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-ein9827l-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUY-171 เปิดไม่ออก ต้องตอกรู [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-ein9827l-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ADN-177 Please Forgive Me &#8230;. Unconscious Desire Kanzaki Poetry ความฝันกับความจริง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-svjm7cmb-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ADN-177 Please Forgive Me &#8230;. Unconscious Desire Kanzaki Poetry ความฝันกับความจริง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-svjm7cmb-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ADN-177 Please Forgive Me &#8230;. Unconscious Desire Kanzaki Poetry ความฝันกับความจริง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-svjm7cmb-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SHKD-568 ฉันเผลอใจ ให้โจรปล้นสวาท [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-248rpu0a-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SHKD-568 ฉันเผลอใจ ให้โจรปล้นสวาท [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-248rpu0a-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SHKD-568 ฉันเผลอใจ ให้โจรปล้นสวาท [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-248rpu0a-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "BNSPS-340 รักแท้ แพ้ใกล้ชิด [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-18e022od-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "BNSPS-340 รักแท้ แพ้ใกล้ชิด [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-18e022od-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "BNSPS-340 รักแท้ แพ้ใกล้ชิด [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-18e022od-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "CND-171 เปิดตัว คุณหนูต้องห้าม [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-mndtvbhb-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "CND-171 เปิดตัว คุณหนูต้องห้าม [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-mndtvbhb-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "CND-171 เปิดตัว คุณหนูต้องห้าม [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-mndtvbhb-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SNIS-048 บ้านนี้มีฟัก [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-evmjgqlt-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SNIS-048 บ้านนี้มีฟัก [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-evmjgqlt-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SNIS-048 บ้านนี้มีฟัก [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-evmjgqlt-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ADN-201 Unforgivable สะใภ้บะลักกั๊ก [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-dp7m7t0i-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ADN-201 Unforgivable สะใภ้บะลักกั๊ก [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-dp7m7t0i-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ADN-201 Unforgivable สะใภ้บะลักกั๊ก [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-dp7m7t0i-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUFE-002 Big Cocks กระบองคู่สู้ไม่ถอย [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-gktkmrfi-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUFE-002 Big Cocks กระบองคู่สู้ไม่ถอย [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-gktkmrfi-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUFE-002 Big Cocks กระบองคู่สู้ไม่ถอย [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-gktkmrfi-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ADN-053 แอบรักรุ่นพี่..ตีแสกท้ายครัว [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-4cms1klp-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ADN-053 แอบรักรุ่นพี่..ตีแสกท้ายครัว [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-4cms1klp-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ADN-053 แอบรักรุ่นพี่..ตีแสกท้ายครัว [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-4cms1klp-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUY-618 เรื่องมันเศร้าขอเด้าเข้มๆ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-51kkb3c0-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUY-618 เรื่องมันเศร้าขอเด้าเข้มๆ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-51kkb3c0-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUY-618 เรื่องมันเศร้าขอเด้าเข้มๆ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-51kkb3c0-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUY-577 My Sister ไฟดับ กระหน่ำแทง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-fi15bncf-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUY-577 My Sister ไฟดับ กระหน่ำแทง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-fi15bncf-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUY-577 My Sister ไฟดับ กระหน่ำแทง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-fi15bncf-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "DASD-491 เปรียบกับพี่ ใหญ่เท่าขอนไม้ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-d07vembv-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "DASD-491 เปรียบกับพี่ ใหญ่เท่าขอนไม้ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-d07vembv-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "DASD-491 เปรียบกับพี่ ใหญ่เท่าขอนไม้ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-d07vembv-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ABP-821 คิดการใหญ่จัดให้ 52 แท่ง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/360p-512.png",
+      "url": "https://ezycdn.com/playlist-mhuvd5et-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ABP-821 คิดการใหญ่จัดให้ 52 แท่ง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/720p-512.png",
+      "url": "https://ezycdn.com/playlist-mhuvd5et-SD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ABP-821 คิดการใหญ่จัดให้ 52 แท่ง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-mhuvd5et-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    }
+  ]
+}
