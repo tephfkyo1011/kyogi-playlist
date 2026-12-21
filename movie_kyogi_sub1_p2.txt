@@ -854,7 +854,7 @@
     },
     {
       "name": "X-men ศึกมนุษย์พลังเหนือโลก",
-      "info": "EP 15",
+      "info": "EP 12",
       "image": "https://www.123-hd.com/wp-content/uploads/2020/09/The-New-Mutants-2020-300x450.png",
       "stations": [
         {
@@ -922,36 +922,12 @@
           "referer": "https://www.123-hdr.com/"
         },
         {
-          "name": "X-Men 5 First Class",
-          "info": "ซับไทย",
-          "image": "https://www.123-hd.com/wp-content/uploads/2019/12/X-Men-5-First-Class-2011-เอ็กซ์-เม็น-รุ่น-1-250x350.png",
-          "url": "https://hot.24playerhd.com/autoplaylist/29555a355993f27c46fc691243d4d23c/29555a355993f27c46fc691243d4d23c.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hd.com/"
-        },
-        {
           "name": "X-Men 4 Origins Wolverine กำเนิดวูล์ฟเวอรีน (2009)",
           "info": "พากย์ไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2019/12/X-Men-4-Origins-Wolverine-2009-%E0%B8%81%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B4%E0%B8%94%E0%B8%A7%E0%B8%B9%E0%B8%A5%E0%B9%8C%E0%B8%9F%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B8%B5%E0%B8%99-250x350.png",
           "url": "https://main.24playerhd.com/m3u8/fa3a26bb935c842fc9963b8a/fa3a26bb935c842fc9963b8a438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
-        },
-        {
-          "name": "X-Men 4 Origins Wolverine",
-          "info": "ซับไทย",
-          "image": "https://www.123-hd.com/wp-content/uploads/2019/12/X-Men-4-Origins-Wolverine-2009-กำเนิดวูล์ฟเวอรีน-250x350.png",
-          "url": "https://hot.24playerhd.com/autoplaylist/8ea82aaa540c664d0ab42bb045c7eaf4/8ea82aaa540c664d0ab42bb045c7eaf4.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hd.com/"
-        },
-        {
-          "name": "X-Men 3 The Last Stand",
-          "info": "พากย์ไทย",
-          "image": "https://www.123-hd.com/wp-content/uploads/2019/12/X-Men-3-The-Last-Stand-2006-รวมพลังประจัญบาน-250x350.png",
-          "url": "https://hot.24playerhd.com/autoplaylist/d70b2af43ebcb1257f3535d186370b38/d70b2af43ebcb1257f3535d186370b38.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hd.com/"
         },
         {
           "name": "X-Men 3 The Last Stand รวมพลังประจัญบาน (2006)",
