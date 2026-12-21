@@ -1025,18 +1025,20 @@
           "referer": "https://www.123-hdr.com/"
         },
         {
-          "name": "xXx ภาค 2",
+          "name": "xXx 2 State of the Union (2005) ทริปเปิ้นเอ็กซ์ พยัคฆ์ร้ายพันธุ์ดุ ภาค 2",
           "info": "พากย์ไทย",
-          "image": "https://www.123-hd.com/wp-content/uploads/2022/07/xXx-2-State-of-the-Union-2005-%E0%B8%97%E0%B8%A3%E0%B8%B4%E0%B8%9B%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B9%89%E0%B8%99%E0%B9%80%E0%B8%AD%E0%B9%87%E0%B8%81%E0%B8%8B%E0%B9%8C-%E0%B8%9E%E0%B8%A2%E0%B8%B1%E0%B8%84%E0%B8%86%E0%B9%8C%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%B8%E0%B9%8C%E0%B8%94%E0%B8%B8-2-300x450.png",
-          "url": "https://hot.24playerhd.com/autoplaylist/41361bd28ab36e5d99223b5be8256c39/41361bd28ab36e5d99223b5be8256c39.m3u8",
-          "playInNatPlayer": "true"
+          "image": "https://www.123-hdr.com/wp-content/uploads/2022/07/xXx-2-State-of-the-Union-2005-%E0%B8%97%E0%B8%A3%E0%B8%B4%E0%B8%9B%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B9%89%E0%B8%99%E0%B9%80%E0%B8%AD%E0%B9%87%E0%B8%81%E0%B8%8B%E0%B9%8C-%E0%B8%9E%E0%B8%A2%E0%B8%B1%E0%B8%84%E0%B8%86%E0%B9%8C%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%B8%E0%B9%8C%E0%B8%94%E0%B8%B8-2-300x450.png",
+          "url": "https://main.24playerhd.com/m3u8/156bb3c3caed4a8c1165182d/156bb3c3caed4a8c1165182d438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdr.com/"
         },
         {
-          "name": "xXx ภาค 3",
+          "name": "xXx 3 Return of Xander Cage (2017) ทลายแผนยึดโลก ภาค 3",
           "info": "พากย์ไทย",
-          "image": "https://www.123-hd.com/wp-content/uploads/2022/07/xXx-Return-of-Xander-Cage-2017-xXx-%E0%B8%97%E0%B8%A5%E0%B8%B2%E0%B8%A2%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%A2%E0%B8%B6%E0%B8%94%E0%B9%82%E0%B8%A5%E0%B8%81-300x450.png",
-          "url": "https://main.24playerhd.com/newplaylist/5c7fe1ecd390fc87dc9c1802/5c7fe1ecd390fc87dc9c1802.m3u8",
-          "playInNatPlayer": "true"
+          "image": "https://www.123-hdr.com/wp-content/uploads/2022/07/xXx-Return-of-Xander-Cage-2017-xXx-%E0%B8%97%E0%B8%A5%E0%B8%B2%E0%B8%A2%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%A2%E0%B8%B6%E0%B8%94%E0%B9%82%E0%B8%A5%E0%B8%81-300x450.png",
+          "url": "https://main.24playerhd.com/m3u8/377c62c044c3a0067124dac9/377c62c044c3a0067124dac9438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdr.com/"
         }
       ]
     }
