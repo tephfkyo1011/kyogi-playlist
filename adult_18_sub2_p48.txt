@@ -4,41 +4,6 @@
   "image": "https://www.dropbox.com/scl/fi/sfvnom5tjbt5a63vjwwgt/18.gif?rlkey=9zd6s7i6vzi8k6x604mqeklex&dl=1",
   "stations": [
     {
-      "name": "เพื่อนฉันมันไปด้วยกัน [พากย์ไทย]",
-      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
-      "url": "https://ezycdn.com/playlist-68shc42j-FHD.m3u8",
-      "playInNatPlayer": "true",
-      "referer": "https://ezycdn.com/"
-    },
-    {
-      "name": "แฟนทิ้งเลยหนีมาสิงใต้สะพาน [พากย์ไทย]",
-      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
-      "url": "https://ezycdn.com/playlist-r2djq40m-FHD.m3u8",
-      "playInNatPlayer": "true",
-      "referer": "https://ezycdn.com/"
-    },
-    {
-      "name": "เมียไม่ใช่เมีย 2018 [พากย์ไทย]",
-      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
-      "url": "https://ezycdn.com/playlist-0hp4o5dq-FHD.m3u8",
-      "playInNatPlayer": "true",
-      "referer": "https://ezycdn.com/"
-    },
-    {
-      "name": "เซอร์ไพรส์ช็อกโกแลตวาเลนไทน์ [พากย์ไทย]",
-      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
-      "url": "https://ezycdn.com/playlist-dta85vr6-FHD.m3u8",
-      "playInNatPlayer": "true",
-      "referer": "https://ezycdn.com/"
-    },
-    {
-      "name": "ATID-331 พลาดครั้งเดียว เสียวยันลูกบวช [พากย์ไทย]",
-      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
-      "url": "https://ezycdn.com/playlist-bj9v0c52-FHD.m3u8",
-      "playInNatPlayer": "true",
-      "referer": "https://ezycdn.com/"
-    },
-    {
       "name": "MIDE-670 ขอปรี้แบบแมนๆ พี่แฟนเป็นดารา [พากย์ไทย]",
       "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
       "url": "https://ezycdn.com/playlist-qsj41ftk-FHD.m3u8",
@@ -350,6 +315,41 @@
       "name": "SSNI-434 ซอยถี่ยิบทริปเปลืองตัว [พากย์ไทย]",
       "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
       "url": "https://ezycdn.com/playlist-v40cp9d5-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "Eroge! H mo Game mo Kaihatsu Zanmai ผมชอบเอโรเกะ EP.2 [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-k6oan0uf-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "Eroge! H mo Game mo Kaihatsu Zanmai ผมชอบเอโรเกะ EP.1 [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-ijn934uk-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "Please Rape Me ข่มขืนฉันที ตอนที่ 2 [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-i16ib0tn-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "Please Rape Me ข่มขืนฉันที ตอนที่ 1 [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-0lf9n4tr-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ชีวิตประจำวันในโรงอาบน้ำ ตอนที่ 8 [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-3bvab8ev-FHD.m3u8",
       "playInNatPlayer": "true",
       "referer": "https://ezycdn.com/"
     }
