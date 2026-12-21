@@ -4,41 +4,6 @@
   "image": "https://www.dropbox.com/scl/fi/sfvnom5tjbt5a63vjwwgt/18.gif?rlkey=9zd6s7i6vzi8k6x604mqeklex&dl=1",
   "stations": [
     {
-      "name": "STARS-228 ดีลงานเพลินโคกเนินกระตุ้นยา [พากย์ไทย]",
-      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
-      "url": "https://ezycdn.com/playlist-kg4frkj-FHD.m3u8",
-      "playInNatPlayer": "true",
-      "referer": "https://ezycdn.com/"
-    },
-    {
-      "name": "JUL-926 สายนวดสั่งมาต่อเวลาฟ้าเหลือง [พากย์ไทย]",
-      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
-      "url": "https://ezycdn.com/playlist-r08jbmnd-FHD.m3u8",
-      "playInNatPlayer": "true",
-      "referer": "https://ezycdn.com/"
-    },
-    {
-      "name": "SSNI-529 Bijin Boss เลยตามเลยลงเอยที่บอส [พากย์ไทย]",
-      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
-      "url": "https://ezycdn.com/playlist-ppjq3let-FHD.m3u8",
-      "playInNatPlayer": "true",
-      "referer": "https://ezycdn.com/"
-    },
-    {
-      "name": "SSIS-434 Super Gorgeous VVVIP สนองการแตกสิบแขกวีไอพี [พากย์ไทย]",
-      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
-      "url": "https://ezycdn.com/playlist-tv7oos6a-FHD.m3u8",
-      "playInNatPlayer": "true",
-      "referer": "https://ezycdn.com/"
-    },
-    {
-      "name": "RBD-830 Slave Color 36 สังเวยกายหยาบ มหากาพย์กามา [พากย์ไทย]",
-      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
-      "url": "https://ezycdn.com/playlist-83bqi4nt-FHD.m3u8",
-      "playInNatPlayer": "true",
-      "referer": "https://ezycdn.com/"
-    },
-    {
       "name": "IPX-811 ตื๊อหมดหลอดหยอดยาสวาท [พากย์ไทย]",
       "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
       "url": "https://ezycdn.com/playlist-luh39m55-FHD.m3u8",
@@ -350,6 +315,41 @@
       "name": "NACS-004 ติดใจคนขับรถ ชู้คนใหม่ใหญ่คูณสอง [พากย์ไทย]",
       "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
       "url": "https://ezycdn.com/playlist-74k5g9v9-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MIDE-492 Weak Point แบ๊วไม่ไหว ไหมันสั่น [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-mv0u65gb-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUY-217 บทลงโทษของคนขี้ขโมย [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-8h78l4eq-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ADN-113 ไฮโซแท้แพ้ลุงรีไซเคิล [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-e8b734q7-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUY-425 คนกำลังเศร้ามาเด้าทำไม [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-s7jggpu-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MIAE-189 My Sister แค่ลองยาแต่เสียท่าซะเอง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-q8i7kgb0-FHD.m3u8",
       "playInNatPlayer": "true",
       "referer": "https://ezycdn.com/"
     }
