@@ -442,11 +442,12 @@
           "referer": "https://www.123-hdr.com/"
         },
         {
-          "name": "Blade  ภาค 2",
+          "name": "Blade 2 (2002) เบลด 2 นักล่าพันธุ์อมตะ ภาค 2",
           "info": "พากย์ไทย",
-          "image": "https://www.123-hd.com/wp-content/uploads/2022/04/Blade-2-2002-%E0%B9%80%E0%B8%9A%E0%B8%A5%E0%B8%94-2-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%B8%E0%B9%8C%E0%B8%AD%E0%B8%A1%E0%B8%95%E0%B8%B0-300x450.png",
-          "url": "https://hot.24playerhd.com/autoplaylist/04ee6bcd6b0f389a8bef050167b76832/04ee6bcd6b0f389a8bef050167b76832.m3u8",
-          "playInNatPlayer": "true"
+          "image": "https://www.123-hdr.com/wp-content/uploads/2022/04/Blade-2-2002-%E0%B9%80%E0%B8%9A%E0%B8%A5%E0%B8%94-2-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%B8%E0%B9%8C%E0%B8%AD%E0%B8%A1%E0%B8%95%E0%B8%B0-300x450.png",
+          "url": "https://main.24playerhd.com/m3u8/69f4a81ef515cba667bdbfb2/69f4a81ef515cba667bdbfb2438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdr.com/"
         },
         {
           "name": "Blade  ภาค 3",
