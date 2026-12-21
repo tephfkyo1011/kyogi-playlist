@@ -4,41 +4,6 @@
   "image": "https://www.dropbox.com/scl/fi/sfvnom5tjbt5a63vjwwgt/18.gif?rlkey=9zd6s7i6vzi8k6x604mqeklex&dl=1",
   "stations": [
     {
-      "name": "Eroge! H mo Game mo Kaihatsu Zanmai ผมชอบเอโรเกะ EP.2 [พากย์ไทย]",
-      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
-      "url": "https://ezycdn.com/playlist-k6oan0uf-FHD.m3u8",
-      "playInNatPlayer": "true",
-      "referer": "https://ezycdn.com/"
-    },
-    {
-      "name": "Eroge! H mo Game mo Kaihatsu Zanmai ผมชอบเอโรเกะ EP.1 [พากย์ไทย]",
-      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
-      "url": "https://ezycdn.com/playlist-ijn934uk-FHD.m3u8",
-      "playInNatPlayer": "true",
-      "referer": "https://ezycdn.com/"
-    },
-    {
-      "name": "Please Rape Me ข่มขืนฉันที ตอนที่ 2 [พากย์ไทย]",
-      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
-      "url": "https://ezycdn.com/playlist-i16ib0tn-FHD.m3u8",
-      "playInNatPlayer": "true",
-      "referer": "https://ezycdn.com/"
-    },
-    {
-      "name": "Please Rape Me ข่มขืนฉันที ตอนที่ 1 [พากย์ไทย]",
-      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
-      "url": "https://ezycdn.com/playlist-0lf9n4tr-FHD.m3u8",
-      "playInNatPlayer": "true",
-      "referer": "https://ezycdn.com/"
-    },
-    {
-      "name": "ชีวิตประจำวันในโรงอาบน้ำ ตอนที่ 8 [พากย์ไทย]",
-      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
-      "url": "https://ezycdn.com/playlist-3bvab8ev-FHD.m3u8",
-      "playInNatPlayer": "true",
-      "referer": "https://ezycdn.com/"
-    },
-    {
       "name": "ชีวิตประจำวันในโรงอาบน้ำ ตอนที่ 7 [พากย์ไทย]",
       "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
       "url": "https://ezycdn.com/playlist-mkah1d6a-FHD.m3u8",
@@ -350,6 +315,41 @@
       "name": "XVSR-054 เรื่องวุ่นๆของคุณพยาบาล [พากย์ไทย]",
       "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
       "url": "https://ezycdn.com/playlist-qftjv6sc-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SSNI-068 Demon Sister น้องนวดเมื่อยกว่าเดิม [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-vapj5urs-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "ADN-095 ความช่วยเหลือ..ที่มาพร้อมแผนร้าย [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-ptp7uhtp-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "SGA-091 สาวใหญ่ไม่กลัวฝน [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-6qg9n6tc-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MEYD-248 สอนสวาท หนุ่มขี้อาย [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-gob6m2aa-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MEYD-226 ลิ้มรสคนข้างบ้าน [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-b3id9lo9-FHD.m3u8",
       "playInNatPlayer": "true",
       "referer": "https://ezycdn.com/"
     }
