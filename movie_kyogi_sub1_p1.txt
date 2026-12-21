@@ -431,14 +431,15 @@
     {
       "name": "Blade เบลด พันธุ์ฆ่าอมตะ",
       "info": "EP 3",
-      "image": "https://www.123-hd.com/wp-content/uploads/2022/04/Blade-1998-%E0%B9%80%E0%B8%9A%E0%B8%A5%E0%B8%94-%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%B8%E0%B9%8C%E0%B8%86%E0%B9%88%E0%B8%B2%E0%B8%AD%E0%B8%A1%E0%B8%95%E0%B8%B0-300x450.png",
+      "image": "https://www.123-hdr.com/wp-content/uploads/2022/04/Blade-1998-%E0%B9%80%E0%B8%9A%E0%B8%A5%E0%B8%94-%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%B8%E0%B9%8C%E0%B8%86%E0%B9%88%E0%B8%B2%E0%B8%AD%E0%B8%A1%E0%B8%95%E0%B8%B0-300x450.png",
       "stations": [
         {
-          "name": "Blade  ภาค 1",
+          "name": "Blade (1998) เบลด พันธุ์ฆ่าอมตะ ภาค 1",
           "info": "พากย์ไทย",
-          "image": "https://www.123-hd.com/wp-content/uploads/2022/04/Blade-1998-%E0%B9%80%E0%B8%9A%E0%B8%A5%E0%B8%94-%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%B8%E0%B9%8C%E0%B8%86%E0%B9%88%E0%B8%B2%E0%B8%AD%E0%B8%A1%E0%B8%95%E0%B8%B0-300x450.png",
-          "url": "https://hot.24playerhd.com/autoplaylist/49f2b7d672cf987b48887ef57656667d/49f2b7d672cf987b48887ef57656667d.m3u8",
-          "playInNatPlayer": "true"
+          "image": "https://www.123-hdr.com/wp-content/uploads/2022/04/Blade-1998-%E0%B9%80%E0%B8%9A%E0%B8%A5%E0%B8%94-%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%B8%E0%B9%8C%E0%B8%86%E0%B9%88%E0%B8%B2%E0%B8%AD%E0%B8%A1%E0%B8%95%E0%B8%B0-300x450.png",
+          "url": "https://main.24playerhd.com/m3u8/c6c4a3113d9da8ca67e8eeee/c6c4a3113d9da8ca67e8eeee438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdr.com/"
         },
         {
           "name": "Blade  ภาค 2",
