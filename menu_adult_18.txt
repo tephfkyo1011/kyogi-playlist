@@ -12,14 +12,14 @@
     },
     {
       "name": "📂 XXX",
-      "info": "81 เรื่อง (2 หน้า)",
+      "info": "80 เรื่อง (2 หน้า)",
       "image": "https://www.dropbox.com/scl/fi/sfvnom5tjbt5a63vjwwgt/18.gif?rlkey=9zd6s7i6vzi8k6x604mqeklex&dl=1",
       "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub1_menu.txt",
       "import": false
     },
     {
       "name": "📂 Fighting XXX",
-      "info": "11333 เรื่อง (227 หน้า)",
+      "info": "2838 เรื่อง (57 หน้า)",
       "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
       "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_menu.txt",
       "import": false
