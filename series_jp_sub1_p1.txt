@@ -28,9 +28,9 @@
           "name": "ตอนที่ 3",
           "info": "พากย์ไทย",
           "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRppN-qfXk2lVnEdH-lIj9xXZ_GV6CY4Cc1EDtZSIJgSQ&s=10",
-          "url": "https://test1.ok-720.com/api/stream/d0bb0a7f0a7c2908e07b98c68640a0cb3cfb03468f67601d013c0a0fac53f98b/playerlist.m3u8?token=e4b8646150a6a4fb09238d8e4103c1f8245894adc13960886909b23dd3ab4783&expires=1795926750&parent=myserieshd.com&sid=735b2495",
+          "url": "https://getplay-cdn.com/api/stream/bf2047715a37969a55469189212ac6d5416a8191642fa138213c8fa6e56c64d6/index.m3u8",
           "playInNatPlayer": "true",
-          "referer": "https://myserieshd.com/"
+          "referer": "https://wow-drama.com/"
         },
         {
           "name": "ตอนที่ 4",
