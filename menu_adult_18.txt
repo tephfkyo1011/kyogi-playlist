@@ -19,7 +19,7 @@
     },
     {
       "name": "📂 Fighting XXX",
-      "info": "2838 เรื่อง (57 หน้า)",
+      "info": "2833 เรื่อง (57 หน้า)",
       "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
       "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_menu.txt",
       "import": false
