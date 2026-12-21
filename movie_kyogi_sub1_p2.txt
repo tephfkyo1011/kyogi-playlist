@@ -866,12 +866,12 @@
           "referer": "https://www.123-hd.com/"
         },
         {
-          "name": "X-Men Dark Phoenix",
+          "name": "X-Men Dark Phoenix (2019) เอ็กเม็น ดาร์ก ฟีนิกซ์",
           "info": "พากย์ไทย",
-          "image": "https://www.123-hd.com/wp-content/uploads/2019/12/X-Men-Dark-Phoenix-2019-X-เม็น-ดาร์ก-ฟีนิกซ์-250x350.png",
-          "url": "https://hot.24playerhd.com/autoplaylist/8a3baf4cc237248387582e5ba25ffb3d/8a3baf4cc237248387582e5ba25ffb3d.m3u8",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2019/12/X-Men-Dark-Phoenix-2019-X-%E0%B9%80%E0%B8%A1%E0%B9%87%E0%B8%99-%E0%B8%94%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%81-%E0%B8%9F%E0%B8%B5%E0%B8%99%E0%B8%B4%E0%B8%81%E0%B8%8B%E0%B9%8C-250x350.png",
+          "url": "https://main.24playerhd.com/m3u8/01666c66f6473cb3f717b3c7/01666c66f6473cb3f717b3c7438.m3u8",
           "playInNatPlayer": "true",
-          "referer": "https://www.123-hd.com/"
+          "referer": "https://www.123-hdr.com/"
         },
         {
           "name": "Logan (2017) โลแกน เดอะ วูล์ฟเวอรีน",
