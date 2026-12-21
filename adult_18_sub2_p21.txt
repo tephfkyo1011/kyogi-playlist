@@ -4,41 +4,6 @@
   "image": "https://www.dropbox.com/scl/fi/sfvnom5tjbt5a63vjwwgt/18.gif?rlkey=9zd6s7i6vzi8k6x604mqeklex&dl=1",
   "stations": [
     {
-      "name": "MIDE-492 Weak Point แบ๊วไม่ไหว ไหมันสั่น [พากย์ไทย]",
-      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
-      "url": "https://ezycdn.com/playlist-mv0u65gb-FHD.m3u8",
-      "playInNatPlayer": "true",
-      "referer": "https://ezycdn.com/"
-    },
-    {
-      "name": "JUY-217 บทลงโทษของคนขี้ขโมย [พากย์ไทย]",
-      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
-      "url": "https://ezycdn.com/playlist-8h78l4eq-FHD.m3u8",
-      "playInNatPlayer": "true",
-      "referer": "https://ezycdn.com/"
-    },
-    {
-      "name": "ADN-113 ไฮโซแท้แพ้ลุงรีไซเคิล [พากย์ไทย]",
-      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
-      "url": "https://ezycdn.com/playlist-e8b734q7-FHD.m3u8",
-      "playInNatPlayer": "true",
-      "referer": "https://ezycdn.com/"
-    },
-    {
-      "name": "JUY-425 คนกำลังเศร้ามาเด้าทำไม [พากย์ไทย]",
-      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
-      "url": "https://ezycdn.com/playlist-s7jggpu-FHD.m3u8",
-      "playInNatPlayer": "true",
-      "referer": "https://ezycdn.com/"
-    },
-    {
-      "name": "MIAE-189 My Sister แค่ลองยาแต่เสียท่าซะเอง [พากย์ไทย]",
-      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
-      "url": "https://ezycdn.com/playlist-q8i7kgb0-FHD.m3u8",
-      "playInNatPlayer": "true",
-      "referer": "https://ezycdn.com/"
-    },
-    {
       "name": "DVDES-970 Tits Mom คุณแม่หลงเด็ก [พากย์ไทย]",
       "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
       "url": "https://ezycdn.com/playlist-u349ve9k-FHD.m3u8",
@@ -350,6 +315,41 @@
       "name": "JUC-959 Endless Love ค่ำคืนแห่งการสังเวย [พากย์ไทย]",
       "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
       "url": "https://ezycdn.com/playlist-phkho1k3-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MKMP-320 จรรยาบรรณแหกขอแตกคาวอร์ด [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-s2bhk8sq-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "DASD-542 แฟนงี่เง่าสะเด่ามนุษย์ลุง [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-4aaktu8e-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUX-304 แรงแค้นแรงพิศวาส [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-a8ovupht-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "JUY-863 รัวไม่หยุดสุดที่ลูกสะใภ้ [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-7fgaa1hn-FHD.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://ezycdn.com/"
+    },
+    {
+      "name": "MIAA-106 สอนเพื่อนขึ้นครูช่างไม่รู้อะไรบ้างเลย [พากย์ไทย]",
+      "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
+      "url": "https://ezycdn.com/playlist-b604qhfc-FHD.m3u8",
       "playInNatPlayer": "true",
       "referer": "https://ezycdn.com/"
     }
