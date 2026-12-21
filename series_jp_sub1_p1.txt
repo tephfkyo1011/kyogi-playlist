@@ -60,9 +60,9 @@
           "name": "ตอนที่ 7",
           "info": "พากย์ไทย",
           "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRppN-qfXk2lVnEdH-lIj9xXZ_GV6CY4Cc1EDtZSIJgSQ&s=10",
-          "url": "https://test1.ok-720.com/api/stream/d5bc0375587b780cb7289dc1d243f6983cab07118b67651b066d5b0ef904af89/playerlist.m3u8?token=c66de6ad69232a367b861bb3331c25e7dcd7c9c68490af2e41a4cb02410e1557&expires=1795926884&parent=myserieshd.com&sid=735b2495",
+          "url": "https://getplay-cdn.com/api/stream/ba7641205535cd9a541397de7c779080143b89966323a56c746889a7b73a3681/index.m3u8",
           "playInNatPlayer": "true",
-          "referer": "https://myserieshd.com/"
+          "referer": "https://wow-drama.com/"
         },
         {
           "name": "ตอนที่ 8",
