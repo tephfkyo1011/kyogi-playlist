@@ -397,7 +397,7 @@
     },
     {
       "name": "📄 Fighting XXX (หน้า 57)",
-      "info": "38 เรื่อง",
+      "info": "33 เรื่อง",
       "image": "https://cdn3.iconfinder.com/data/icons/video-icons-2/299/1080p-512.png",
       "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/adult_18_sub2_p57.txt",
       "import": false
