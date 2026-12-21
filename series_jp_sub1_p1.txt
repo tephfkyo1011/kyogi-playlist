@@ -68,17 +68,17 @@
           "name": "ตอนที่ 8",
           "info": "พากย์ไทย",
           "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRppN-qfXk2lVnEdH-lIj9xXZ_GV6CY4Cc1EDtZSIJgSQ&s=10",
-          "url": "https://test1.ok-720.com/api/stream/d3bc0b290d2d775ce526c09cde43acc16fae0215d163301a03385f5dad50a7d8/playerlist.m3u8?token=7dce6a0302caeb8fe3752dc677f2a58e0c4317c6cb106416e8c8899912a137dd&expires=1795926910&parent=myserieshd.com&sid=735b2495",
+          "url": "https://getplay-cdn.com/api/stream/e72d1b205533c2cc5815c4897c72c2d4436c8cc06e73a56e2568ddf0e06c3383/index.m3u8",
           "playInNatPlayer": "true",
-          "referer": "https://myserieshd.com/"
+          "referer": "https://wow-drama.com/"
         },
         {
           "name": "ตอนที่ 9",
           "info": "พากย์ไทย",
           "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRppN-qfXk2lVnEdH-lIj9xXZ_GV6CY4Cc1EDtZSIJgSQ&s=10",
-          "url": "https://test1.ok-720.com/api/stream/d0b80878587a2a0cb42bcd94df1dacca39ac5e40d0316618033f5a0aab5dafdf/playerlist.m3u8?token=e80f8d907551f90c34f696903d73928bebb341b32b72148d21bc851852931e79&expires=1795926929&parent=myserieshd.com&sid=735b2495",
+          "url": "https://getplay-cdn.com/api/stream/bb21127d013ccc985f4691dc7d26c0d2473fdcc46226f93a29698ba6e16b668f/index.m3u8",
           "playInNatPlayer": "true",
-          "referer": "https://myserieshd.com/"
+          "referer": "https://wow-drama.com/"
         },
         {
           "name": "ตอนที่ 10 END",
