@@ -854,7 +854,7 @@
     },
     {
       "name": "X-men ศึกมนุษย์พลังเหนือโลก",
-      "info": "EP 12",
+      "info": "EP 11",
       "image": "https://www.123-hdr.com/wp-content/uploads/2020/09/The-New-Mutants-2020-300x450.png",
       "stations": [
         {
@@ -906,14 +906,6 @@
           "referer": "https://www.123-hdr.com/"
         },
         {
-          "name": "The Wolverine",
-          "info": "ซับไทย",
-          "image": "https://www.123-hd.com/wp-content/uploads/2019/12/X-Men-6-The-Wolverine-2013-เดอะ-วูล์ฟเวอรีน-250x350.png",
-          "url": "https://hot.24playerhd.com/autoplaylist/9e1f96638b48b4064b6a1a837b471350/9e1f96638b48b4064b6a1a837b471350.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.123-hd.com/"
-        },
-        {
           "name": "X-Men 5 First Class (2011) เอ็กซ์ เม็น รุ่น 1",
           "info": "พากย์ไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2019/12/X-Men-5-First-Class-2011-%E0%B9%80%E0%B8%AD%E0%B9%87%E0%B8%81%E0%B8%8B%E0%B9%8C-%E0%B9%80%E0%B8%A1%E0%B9%87%E0%B8%99-%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99-1-250x350.png",
@@ -946,7 +938,7 @@
           "referer": "https://www.123-hdr.com/"
         },
         {
-          "name": "X-Men 1 ศึกมนุษย์พลังเหนือโลก (2000)",
+          "name": "X-Men 1 ศึกมนุษย์พลังเหนือโลก (2000) ภาค 1",
           "info": "พากย์ไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2019/12/X-Men-1-2000-%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A1%E0%B8%99%E0%B8%B8%E0%B8%A9%E0%B8%A2%E0%B9%8C%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B7%E0%B8%AD%E0%B9%82%E0%B8%A5%E0%B8%81-250x350.png",
           "url": "https://main.24playerhd.com/m3u8/9d7391ef9dd18fa3688496f3/9d7391ef9dd18fa3688496f3438.m3u8",
