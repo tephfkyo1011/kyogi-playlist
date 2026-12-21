@@ -20,9 +20,9 @@
           "name": "ตอนที่ 2",
           "info": "พากย์ไทย",
           "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRppN-qfXk2lVnEdH-lIj9xXZ_GV6CY4Cc1EDtZSIJgSQ&s=10",
-          "url": "https://test1.ok-720.com/api/stream/d7bd59780d2c7659b128ccc0d647a6c93efc0345da31351a5f6f0e5af953ab88/playerlist.m3u8?token=9636ede59670341b06a7d42ce9f0be4ac8a5ed8f342213a12fac62dd49bebf41&expires=1795926672&parent=myserieshd.com&sid=735b2495",
+          "url": "https://getplay-cdn.com/api/stream/e92315205b30c6c90c42c78d20269dd8163b8cc36025a56825398cf5e56f3785/index.m3u8",
           "playInNatPlayer": "true",
-          "referer": "https://myserieshd.com/"
+          "referer": "https://wow-drama.com/"
         },
         {
           "name": "ตอนที่ 3",
