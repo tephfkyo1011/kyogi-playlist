@@ -840,15 +840,15 @@
     {
       "name": "Final Destination โกงความตาย แล้วต้องตาย",
       "info": "EP 6",
-      "image": "https://www.123-hd.com/wp-content/uploads/2022/03/Final-Destination-2000-7-%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%95%E0%B8%B2%E0%B8%A2-%E0%B9%82%E0%B8%81%E0%B8%87%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%95%E0%B8%B2%E0%B8%A2-300x450.png",
+      "image": "https://www.123-hdr.com/wp-content/uploads/2022/03/Final-Destination-2000-7-%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%95%E0%B8%B2%E0%B8%A2-%E0%B9%82%E0%B8%81%E0%B8%87%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%95%E0%B8%B2%E0%B8%A2-300x450.png",
       "stations": [
         {
-          "name": "Final Destination ภาค 1",
+          "name": "Final Destination (2000) 7 ต้องตาย โกงความตาย ภาค 1",
           "info": "พากย์ไทย",
-          "image": "https://www.123-hd.com/wp-content/uploads/2022/03/Final-Destination-2000-7-%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%95%E0%B8%B2%E0%B8%A2-%E0%B9%82%E0%B8%81%E0%B8%87%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%95%E0%B8%B2%E0%B8%A2-300x450.png",
-          "url": "https://m1free.inwstream.com:1936/movie3/Final_Destination_2000/Final_Destination_2000_th_1080.mp4/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xLzIwMjUgMzoyNDoyMCBQTSZoYXNoX3ZhbHVlPXV1eDc2QkNmd1hBYkxqTmZSUE5qeVE9PSZ2YWxpZG1pbnV0ZXM9NQ==",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2022/03/Final-Destination-2000-7-%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%95%E0%B8%B2%E0%B8%A2-%E0%B9%82%E0%B8%81%E0%B8%87%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%95%E0%B8%B2%E0%B8%A2-300x450.png",
+          "url": "https://main.24playerhd.com/m3u8/e523c1fe5ddc90d714a3283f/e523c1fe5ddc90d714a3283f438.m3u8",
           "playInNatPlayer": "true",
-          "referer": "https://fw4free.com/"
+          "referer": "https://www.123-hdr.com/"
         },
         {
           "name": "Final Destination ภาค 2",
