@@ -938,12 +938,12 @@
           "referer": "https://www.123-hd.com/"
         },
         {
-          "name": "X-Men 5 First Class",
+          "name": "X-Men 5 First Class (2011) เอ็กซ์ เม็น รุ่น 1",
           "info": "พากย์ไทย",
-          "image": "https://www.123-hd.com/wp-content/uploads/2019/12/X-Men-5-First-Class-2011-เอ็กซ์-เม็น-รุ่น-1-250x350.png",
-          "url": "https://hot.24playerhd.com/autoplaylist/a5ee153ac2a858d89f28c97336adaa95/a5ee153ac2a858d89f28c97336adaa95.m3u8",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2019/12/X-Men-5-First-Class-2011-%E0%B9%80%E0%B8%AD%E0%B9%87%E0%B8%81%E0%B8%8B%E0%B9%8C-%E0%B9%80%E0%B8%A1%E0%B9%87%E0%B8%99-%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99-1-250x350.png",
+          "url": "https://main.24playerhd.com/m3u8/923669d02c92475626d42429/923669d02c92475626d42429438.m3u8",
           "playInNatPlayer": "true",
-          "referer": "https://www.123-hd.com/"
+          "referer": "https://www.123-hdr.com/"
         },
         {
           "name": "X-Men 5 First Class",
