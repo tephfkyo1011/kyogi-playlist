@@ -875,20 +875,20 @@
           "referer": "https://www.123-hdr.com/"
         },
         {
-          "name": "Final Destination ภาค 5",
+          "name": "Final Destination 5 (2011) ไฟนอล เดสติเนชั่น 5 โกงตายสุดขีด ภาค 5",
           "info": "พากย์ไทย",
-          "image": "https://www.123-hd.com/wp-content/uploads/2022/03/Final-Destination-5-2011-%E0%B9%84%E0%B8%9F%E0%B8%99%E0%B8%AD%E0%B8%A5-%E0%B9%80%E0%B8%94%E0%B8%AA%E0%B8%95%E0%B8%B4%E0%B9%80%E0%B8%99%E0%B8%8A%E0%B8%B1%E0%B9%88%E0%B8%99-5-%E0%B9%82%E0%B8%81%E0%B8%87%E0%B8%95%E0%B8%B2%E0%B8%A2%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B8%82%E0%B8%B5%E0%B8%94-300x450.png",
-          "url": "https://m1free.inwstream.com:1936/movie3/Final_Destination_5_2011/Final_Destination_5_2011_th_1080.mp4/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xLzIwMjUgMzoyOTo0MiBQTSZoYXNoX3ZhbHVlPUFNMWFHNVhEek5YSnd0aERHOUJQdmc9PSZ2YWxpZG1pbnV0ZXM9NQ==",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2022/03/Final-Destination-5-2011-%E0%B9%84%E0%B8%9F%E0%B8%99%E0%B8%AD%E0%B8%A5-%E0%B9%80%E0%B8%94%E0%B8%AA%E0%B8%95%E0%B8%B4%E0%B9%80%E0%B8%99%E0%B8%8A%E0%B8%B1%E0%B9%88%E0%B8%99-5-%E0%B9%82%E0%B8%81%E0%B8%87%E0%B8%95%E0%B8%B2%E0%B8%A2%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B8%82%E0%B8%B5%E0%B8%94-300x450.png",
+          "url": "https://main.24playerhd.com/m3u8/3f152ba552679da79d704a3f/3f152ba552679da79d704a3f438.m3u8",
           "playInNatPlayer": "true",
-          "referer": "https://fw4free.com/"
+          "referer": "https://www.123-hdr.com/"
         },
         {
-          "name": "Final Destination Bloodlines ไฟนอล เดสติเนชั่น ทายาทโกงตาย (2025)",
-          "info": "พากย์ไทย",
-          "image": "https://img.fw4free.com/postor/202505222129306WxhEvFsauuACfv8HyoVX6mZKFj.jpg",
-          "url": "https://m1free.inwstream.com:1936/movie4/Final_Destination_Bloodlines_2025/Final_Destination_Bloodlines_2025_th_1080.mp4/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xLzIwMjUgMzozMToyOCBQTSZoYXNoX3ZhbHVlPVNybHR1VnNvc0hWcy9nSE56Tmg1YXc9PSZ2YWxpZG1pbnV0ZXM9NQ==",
+          "name": "Final Destination Bloodlines (2025) ไฟนอล เดสติเนชั่น ทายาทโกงตาย",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2025/06/Final-Destination-Bloodlines-2025-%E0%B9%84%E0%B8%9F%E0%B8%99%E0%B8%AD%E0%B8%A5-%E0%B9%80%E0%B8%94%E0%B8%AA%E0%B8%95%E0%B8%B4%E0%B9%80%E0%B8%99%E0%B8%8A%E0%B8%B1%E0%B9%88%E0%B8%99-%E0%B8%97%E0%B8%B2%E0%B8%A2%E0%B8%B2%E0%B8%97%E0%B9%82%E0%B8%81%E0%B8%87%E0%B8%95%E0%B8%B2%E0%B8%A2-300x450.png",
+          "url": "https://main.24playerhd.com/m3u8/1a280dc278d6e411bf95b91e/1a280dc278d6e411bf95b91e438.m3u8",
           "playInNatPlayer": "true",
-          "referer": "https://fw4free.com/"
+          "referer": "https://www.123-hdr.com/"
         }
       ]
     },
