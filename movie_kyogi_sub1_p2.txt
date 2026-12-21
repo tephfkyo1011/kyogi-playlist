@@ -994,12 +994,12 @@
           "referer": "https://www.123-hd.com/"
         },
         {
-          "name": "Xmen ภาค 2",
-          "info": "ซับไทย",
-          "image": "https://www.123-hd.com/wp-content/uploads/2019/12/X-Men-2-2003-ศึกมนุษย์พลังเหนือโลก-2-250x350.png",
-          "url": "https://hot.24playerhd.com/autoplaylist/55c2186a942868c3b1df46055227e8cc/55c2186a942868c3b1df46055227e8cc.m3u8",
+          "name": "X-Men 2 ศึกมนุษย์พลังเหนือโลก ภาค 2",
+          "info": "พากย์ไทย",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2019/12/X-Men-2-2003-%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A1%E0%B8%99%E0%B8%B8%E0%B8%A9%E0%B8%A2%E0%B9%8C%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B7%E0%B8%AD%E0%B9%82%E0%B8%A5%E0%B8%81-2-250x350.png",
+          "url": "https://main.24playerhd.com/m3u8/748f5d64dbf5fe39f39e791e/748f5d64dbf5fe39f39e791e438.m3u8",
           "playInNatPlayer": "true",
-          "referer": "https://www.123-hd.com/"
+          "referer": "https://www.123-hdr.com/"
         },
         {
           "name": "X-Men 1 ศึกมนุษย์พลังเหนือโลก (2000)",
