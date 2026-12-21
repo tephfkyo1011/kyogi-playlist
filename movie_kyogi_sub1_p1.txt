@@ -859,12 +859,12 @@
           "referer": "https://www.123-hdr.com/"
         },
         {
-          "name": "Final Destination ภาค 3",
+          "name": "Final Destination 3 (2006) ไฟนอล เดสติเนชั่น 3 โกงความตาย เย้ยความตายภาค 3",
           "info": "พากย์ไทย",
-          "image": "https://www.123-hd.com/wp-content/uploads/2022/03/Final-Destination-3-2006-%E0%B9%84%E0%B8%9F%E0%B8%99%E0%B8%AD%E0%B8%A5-%E0%B9%80%E0%B8%94%E0%B8%AA%E0%B8%95%E0%B8%B4%E0%B9%80%E0%B8%99%E0%B8%8A%E0%B8%B1%E0%B9%88%E0%B8%99-3-%E0%B9%82%E0%B8%81%E0%B8%87%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%95%E0%B8%B2%E0%B8%A2-%E0%B9%80%E0%B8%A2%E0%B9%89%E0%B8%A2%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%95%E0%B8%B2%E0%B8%A2-300x450.png",
-          "url": "https://m1free.inwstream.com:1936/movie3/Final_Destination_3_2006/Final_Destination_3_2006_th_1080.mp4/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xLzIwMjUgMzoyODo0NiBQTSZoYXNoX3ZhbHVlPW9YTktsMVdNclQ0VE9leHlWcmY0UHc9PSZ2YWxpZG1pbnV0ZXM9NQ==",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2022/03/Final-Destination-3-2006-%E0%B9%84%E0%B8%9F%E0%B8%99%E0%B8%AD%E0%B8%A5-%E0%B9%80%E0%B8%94%E0%B8%AA%E0%B8%95%E0%B8%B4%E0%B9%80%E0%B8%99%E0%B8%8A%E0%B8%B1%E0%B9%88%E0%B8%99-3-%E0%B9%82%E0%B8%81%E0%B8%87%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%95%E0%B8%B2%E0%B8%A2-%E0%B9%80%E0%B8%A2%E0%B9%89%E0%B8%A2%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%95%E0%B8%B2%E0%B8%A2-300x450.png",
+          "url": "https://main.24playerhd.com/m3u8/b72aeeba9e54a4c66652bcc0/b72aeeba9e54a4c66652bcc0438.m3u8",
           "playInNatPlayer": "true",
-          "referer": "https://fw4free.com/"
+          "referer": "https://www.123-hdr.com/"
         },
         {
           "name": "Final Destination ภาค 4",
