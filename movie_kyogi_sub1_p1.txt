@@ -1976,7 +1976,7 @@
     },
     {
       "name": "Scary Movie ยําหนังจี้ หวีดดีไหมหว่า",
-      "info": "EP 4",
+      "info": "EP 5",
       "image": "https://www.123-hd.com/wp-content/uploads/2022/08/Scary-Movie-1-2000-%E0%B8%A2%E0%B9%8D%E0%B8%B2%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%87%E0%B8%88%E0%B8%B5%E0%B9%89-%E0%B8%AB%E0%B8%A7%E0%B8%B5%E0%B8%94%E0%B8%94%E0%B8%B5%E0%B9%84%E0%B8%AB%E0%B8%A1%E0%B8%AB%E0%B8%A7%E0%B9%88%E0%B8%B2-300x450.png",
       "stations": [
         {
@@ -1999,6 +1999,14 @@
           "image": "https://www.123-hd.com/wp-content/uploads/2022/08/Scary-Movie-3-2003-%E0%B8%AA%E0%B8%A2%E0%B8%AD%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B5%E0%B8%94%E0%B8%88%E0%B8%B5%E0%B9%89-%E0%B8%94%E0%B8%B5%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B9%88%E0%B8%B2-300x450.png",
           "url": "https://hot.24playerhd.com/autoplaylist/8634c65d2b1d4977b1a57b3d1720ccb6/8634c65d2b1d4977b1a57b3d1720ccb6.m3u8",
           "playInNatPlayer": "true"
+        },
+        {
+          "name": "Scary Movie 4 (2006) ยําหนังจี้ หวีดดีไหมหว่า ภาค 4",
+          "info": "พากย์ไทย",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2022/08/Scary-Movie-4-2006-%E0%B8%A2%E0%B9%8D%E0%B8%B2%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%87%E0%B8%88%E0%B8%B5%E0%B9%89-%E0%B8%AB%E0%B8%A7%E0%B8%B5%E0%B8%94%E0%B8%94%E0%B8%B5%E0%B9%84%E0%B8%AB%E0%B8%A1%E0%B8%AB%E0%B8%A7%E0%B9%88%E0%B8%B2-300x450.png",
+          "url": "https://main.24playerhd.com/m3u8/6167d64e17093dfe0369b539/6167d64e17093dfe0369b539438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdr.com/"
         },
         {
           "name": "Scary Movie ภาค 5",
