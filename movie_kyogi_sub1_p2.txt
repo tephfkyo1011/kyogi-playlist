@@ -855,12 +855,12 @@
     {
       "name": "X-men ศึกมนุษย์พลังเหนือโลก",
       "info": "EP 12",
-      "image": "https://www.123-hd.com/wp-content/uploads/2020/09/The-New-Mutants-2020-300x450.png",
+      "image": "https://www.123-hdr.com/wp-content/uploads/2020/09/The-New-Mutants-2020-300x450.png",
       "stations": [
         {
           "name": "The New Mutants (2020) มิวแทนท์รุ่นใหม่",
           "info": "พากย์ไทย",
-          "image": "https://www.123-hd.com/wp-content/uploads/2020/09/The-New-Mutants-2020-300x450.png",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2020/09/The-New-Mutants-2020-300x450.png",
           "url": "https://hot.24playerhd.com/autoplaylist/ddfa801c18952e6f93ca18c1da3d9f8d/ddfa801c18952e6f93ca18c1da3d9f8d.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hd.com/"
@@ -898,12 +898,12 @@
           "referer": "https://www.123-hdr.com/"
         },
         {
-          "name": "The Wolverine",
+          "name": "X-Men 6 The Wolverine (2013) เดอะ วูล์ฟเวอรีน",
           "info": "พากย์ไทย",
-          "image": "https://www.123-hd.com/wp-content/uploads/2019/12/X-Men-6-The-Wolverine-2013-เดอะ-วูล์ฟเวอรีน-250x350.png",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2019/12/X-Men-6-The-Wolverine-2013-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%A7%E0%B8%B9%E0%B8%A5%E0%B9%8C%E0%B8%9F%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B8%B5%E0%B8%99-250x350.png",
           "url": "https://hot.24playerhd.com/autoplaylist/0197685ce6ebcb1467416c222c7e5467/0197685ce6ebcb1467416c222c7e5467.m3u8",
           "playInNatPlayer": "true",
-          "referer": "https://www.123-hd.com/"
+          "referer": "https://www.123-hdr.com/"
         },
         {
           "name": "The Wolverine",
