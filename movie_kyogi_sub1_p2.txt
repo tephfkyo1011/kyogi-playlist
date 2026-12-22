@@ -900,10 +900,10 @@
         {
           "name": "X-Men 6 The Wolverine (2013) เดอะ วูล์ฟเวอรีน",
           "info": "พากย์ไทย",
-          "image": "https://www.123-hdr.com/wp-content/uploads/2019/12/X-Men-6-The-Wolverine-2013-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%A7%E0%B8%B9%E0%B8%A5%E0%B9%8C%E0%B8%9F%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B8%B5%E0%B8%99-250x350.png",
-          "url": "https://hot.24playerhd.com/autoplaylist/0197685ce6ebcb1467416c222c7e5467/0197685ce6ebcb1467416c222c7e5467.m3u8",
+          "image": "https://www.24-hdr.com/wp-content/uploads/2023/09/X-Men-6-The-Wolverine-2013-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%A7%E0%B8%B9%E0%B8%A5%E0%B9%8C%E0%B8%9F%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B8%B5%E0%B8%99-187x269.jpg",
+          "url": "https://main.24playerhd.com/m3u8/6f1656db83092d47968a6dfa/6f1656db83092d47968a6dfa438.m3u8",
           "playInNatPlayer": "true",
-          "referer": "https://www.123-hdr.com/"
+          "referer": "https://www.24-hdr.com/"
         },
         {
           "name": "X-Men 5 First Class (2011) เอ็กซ์ เม็น รุ่น 1",
