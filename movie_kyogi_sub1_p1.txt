@@ -45,11 +45,12 @@
           "referer": "https://www.24-hdr.com/"
         },
         {
-          "name": "After ภาค 2",
-          "info": "พากย์ไทย",
-          "image": "https://www.123-hd.com/wp-content/uploads/2023/01/After-We-Collided-2020-300x450.png",
-          "url": "https://main.24playerhd.com/newplaylist/4bb981d165d270988e44c434/4bb981d165d270988e44c434.m3u8",
-          "playInNatPlayer": "true"
+          "name": "After We Collided (2020) ภาค 2",
+          "info": "ซับไทย",
+          "image": "https://www.24-hdr.com/wp-content/uploads/2024/02/After-We-Collided-2020-187x269.jpg",
+          "url": "https://main.24playerhd.com/m3u8/4bb981d165d270988e44c434/4bb981d165d270988e44c434438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.24-hdr.com/"
         },
         {
           "name": "After ภาค 3",
