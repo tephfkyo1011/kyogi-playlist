@@ -1,0 +1,6 @@
+{
+  "name": "ซีรีส์สั้นหรือหนังแนวตั้ง",
+  "author": "KYO GI",
+  "image": "https://cdn-icons-png.flaticon.com/512/2503/2503508.png",
+  "groups": []
+}
