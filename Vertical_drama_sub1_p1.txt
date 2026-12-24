@@ -1,0 +1,22 @@
+{
+  "name": "ซีรีส์สั้นหรือหนังแนวตั้ง - ปี 2026",
+  "author": "KYO GI",
+  "image": "https://cdn-icons-png.flaticon.com/512/2503/2503508.png",
+  "groups": [
+    {
+      "name": "น้ำแข็งและไฟ พาลาดินหวนคืน (2026)",
+      "info": "EP 1",
+      "image": "https://www.123-hdr.com/wp-content/uploads/2026/12/%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B9%81%E0%B8%82%E0%B9%87%E0%B8%87%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%84%E0%B8%9F-%E0%B8%9E%E0%B8%B2%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%AB%E0%B8%A7%E0%B8%99%E0%B8%84%E0%B8%B7%E0%B8%99%E0%B8%9E%E0%B8%B2%E0%B8%81%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B8%87-DramaWave-300x450.jpg",
+      "stations": [
+        {
+          "name": "น้ำแข็งและไฟ พาลาดินหวนคืน (2026) [พากย์ไทย]",
+          "info": "พากย์ไทย",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2026/12/%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B9%81%E0%B8%82%E0%B9%87%E0%B8%87%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%84%E0%B8%9F-%E0%B8%9E%E0%B8%B2%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%AB%E0%B8%A7%E0%B8%99%E0%B8%84%E0%B8%B7%E0%B8%99%E0%B8%9E%E0%B8%B2%E0%B8%81%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B8%87-DramaWave-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/d2bde018f8d5cbfb691c683c/d2bde018f8d5cbfb691c683c438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdr.com/"
+        }
+      ]
+    }
+  ]
+}
