@@ -105,6 +105,13 @@
       "url": "https://main.24playerhd.com/m3u8/6ffa800421ef0671a9dff6b6/6ffa800421ef0671a9dff6b6438.m3u8",
       "playInNatPlayer": "true",
       "referer": "https://www.123-hdc.com"
+    },
+    {
+      "name": "Bad Day (2026) วันซวย [พากย์ไทย]",
+      "image": "https://www.123-hdr.com/wp-content/uploads/2026/12/Bad-Day-2026-%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%8B%E0%B8%A7%E0%B8%A2-300x450.png",
+      "url": "https://main.24playerhd.com/m3u8/79e4a3b597a9b1b6c6ace294/79e4a3b597a9b1b6c6ace294438.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://www.123-hdr.com/"
     }
   ]
 }
