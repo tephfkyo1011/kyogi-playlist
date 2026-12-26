@@ -1,5 +1,5 @@
 {
-  "name": "🇰🇷 ซีรีส์เกาหลี - ปี 2026",
+  "name": "🇰🇷 ซีรีส์เกาหลี - ปี 2026 (หน้า 1)",
   "author": "KYO GI",
   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI24IEE0J2esWOus04A7uTXEYV-ZXta9vJWx15V-DKNw&s=10",
   "groups": [
