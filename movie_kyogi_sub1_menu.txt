@@ -12,7 +12,7 @@
     },
     {
       "name": "📄 หนังภาคต่อ (หน้า 2)",
-      "info": "18 เรื่อง",
+      "info": "19 เรื่อง",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG9xOkvAX3Cbqz1LVqFtRHzZlSCumq6twMZ7taG-qIaw&s=10",
       "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/movie_kyogi_sub1_p2.txt",
       "import": false
