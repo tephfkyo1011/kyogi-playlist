@@ -5,9 +5,9 @@
   "groups": [
     {
       "name": "📂 ปี 2026",
-      "info": "50 เรื่อง",
+      "info": "51 เรื่อง (2 หน้า)",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI24IEE0J2esWOus04A7uTXEYV-ZXta9vJWx15V-DKNw&s=10",
-      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/series_kr_sub1_p1.txt",
+      "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/series_kr_sub1_menu.txt",
       "import": false
     },
     {
