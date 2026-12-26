@@ -1,21 +1,615 @@
 {
-  "name": "🇹🇭 ซีรีส์ไทย - รวมทั้งหมด",
+  "name": "🇹🇭 ซีรีส์ไทย - ปี 2026",
   "author": "KYO GI",
-  "image": "https://flagcdn.com/w320/th.png",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTL-G7pyUS5No8XQJdYI6CqbEZjIbtFIcqlWIic43_tjA&s=10",
   "groups": [
     {
-      "name": "เป็นต่อ 2024",
-      "info": "EP 1",
-      "image": "https://www.serie-day.com/wp-content/uploads/2024/01/Pentor-2024-207x300.jpg",
+      "name": "Brothers (2026) สองหัวใจ",
+      "info": "EP 16",
+      "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/Brothers-2026-สองหัวใจ-187x269.jpg",
       "stations": [
         {
-          "name": "เป็นต่อ 2024 Ep.32 (Full Ep) | ตอน “คุณชาย บ๊อบ มาร์เลิฟ” | 8 ส.ค. 67 | one31",
+          "name": "ตอนที่ 1",
           "info": "พากย์ไทย",
-          "image": "https://www.serie-day.com/wp-content/uploads/2024/01/Pentor-2024-207x300.jpg",
-          "url": "https://www.youtube.com/embed/0gq8KoOtFp8?autoplay=1&playsinline=0",
-          "embed": "true",
-          "referer": "https://www.youtube.com/",
-          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/Brothers-2026-สองหัวใจ-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/f55afca1009f2cc4cd75d2f0/f55afca1009f2cc4cd75d2f0.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/Brothers-2026-สองหัวใจ-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/574fe665affca40210f84bb5/574fe665affca40210f84bb5.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/Brothers-2026-สองหัวใจ-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/d7d1a461c3b943124ec5b36c/d7d1a461c3b943124ec5b36c.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/Brothers-2026-สองหัวใจ-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/60e1064a3defba0f1891a518/60e1064a3defba0f1891a518.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/Brothers-2026-สองหัวใจ-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/3e4bca756c64cc1679edb60f/3e4bca756c64cc1679edb60f.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 6",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/Brothers-2026-สองหัวใจ-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/5157e9a79151ba52f73335ec/5157e9a79151ba52f73335ec.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 7",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/Brothers-2026-สองหัวใจ-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/34c28039ad8932192f56aa41/34c28039ad8932192f56aa41.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 8",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/Brothers-2026-สองหัวใจ-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/1d42a0fbc0b2fd3491f3974c/1d42a0fbc0b2fd3491f3974c.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 9",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/Brothers-2026-สองหัวใจ-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/7960724dedcb8a49db2f9091/7960724dedcb8a49db2f9091.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 10",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/Brothers-2026-สองหัวใจ-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/b8e70ab7390b8fb7a2b58c2f/b8e70ab7390b8fb7a2b58c2f.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 11",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/Brothers-2026-สองหัวใจ-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/ac48c3e1007e9c50d9b0d47a/ac48c3e1007e9c50d9b0d47a.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 12",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/Brothers-2026-สองหัวใจ-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/1d7523a3b368b1d20ff9c202/1d7523a3b368b1d20ff9c202.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 13",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/Brothers-2026-สองหัวใจ-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/dc5b53b698ae89d8cf70faf4/dc5b53b698ae89d8cf70faf4.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 14",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/Brothers-2026-สองหัวใจ-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/27d1e88aa4ca23fa4a6247c0/27d1e88aa4ca23fa4a6247c0.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 15",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/Brothers-2026-สองหัวใจ-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/80b24b7bc7cdcd27b219d980/80b24b7bc7cdcd27b219d980.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 16 END",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/08/Brothers-2026-สองหัวใจ-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/035bce70c60c299c9f41637b/035bce70c60c299c9f41637b.m3u8",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "Crash Course in Romance (2026) คอร์ส(ลัด)สูตรโรแมนซ์",
+      "info": "EP 16",
+      "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Crash-Course-in-Romance-2026-คอร์สลัดสูตรโรแมนซ์-187x269.jpg",
+      "stations": [
+        {
+          "name": "ตอนที่ 1",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Crash-Course-in-Romance-2026-คอร์สลัดสูตรโรแมนซ์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/8dd5ad7ec35d4fbe07e3b46f/8dd5ad7ec35d4fbe07e3b46f.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Crash-Course-in-Romance-2026-คอร์สลัดสูตรโรแมนซ์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/9b2cb4a83f43e79222f77b88/9b2cb4a83f43e79222f77b88.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Crash-Course-in-Romance-2026-คอร์สลัดสูตรโรแมนซ์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/f684d720b432a5db22ef8d92/f684d720b432a5db22ef8d92.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Crash-Course-in-Romance-2026-คอร์สลัดสูตรโรแมนซ์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/6ac1a76487fcefc2fc4475dc/6ac1a76487fcefc2fc4475dc.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Crash-Course-in-Romance-2026-คอร์สลัดสูตรโรแมนซ์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/7c342b1eb729279456d32223/7c342b1eb729279456d32223.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 6",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Crash-Course-in-Romance-2026-คอร์สลัดสูตรโรแมนซ์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/4e987968cba18fe12581cb48/4e987968cba18fe12581cb48.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 7",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Crash-Course-in-Romance-2026-คอร์สลัดสูตรโรแมนซ์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/f82bdb2eeb0e26e67201110a/f82bdb2eeb0e26e67201110a.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 8",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Crash-Course-in-Romance-2026-คอร์สลัดสูตรโรแมนซ์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/1838e39a7909d244a1dafda6/1838e39a7909d244a1dafda6.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 9",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Crash-Course-in-Romance-2026-คอร์สลัดสูตรโรแมนซ์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/9f41dd852cf83655ed6182ae/9f41dd852cf83655ed6182ae.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 10",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Crash-Course-in-Romance-2026-คอร์สลัดสูตรโรแมนซ์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/c017c2126e2612004c166720/c017c2126e2612004c166720.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 11",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Crash-Course-in-Romance-2026-คอร์สลัดสูตรโรแมนซ์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/cb2336a2e2a96ff23032815f/cb2336a2e2a96ff23032815f.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 12",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Crash-Course-in-Romance-2026-คอร์สลัดสูตรโรแมนซ์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/802f81fb8da4eb68f1265659/802f81fb8da4eb68f1265659.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 13",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Crash-Course-in-Romance-2026-คอร์สลัดสูตรโรแมนซ์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/de02866fc7b7e9f33beb6cee/de02866fc7b7e9f33beb6cee.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 14",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Crash-Course-in-Romance-2026-คอร์สลัดสูตรโรแมนซ์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/6f5285a6040a817ff878fdfb/6f5285a6040a817ff878fdfb.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 15",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Crash-Course-in-Romance-2026-คอร์สลัดสูตรโรแมนซ์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/bcc9262829e6a23324c04cc9/bcc9262829e6a23324c04cc9.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 16 END",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/05/Crash-Course-in-Romance-2026-คอร์สลัดสูตรโรแมนซ์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/041e8b3e3ebf70cf9042d309/041e8b3e3ebf70cf9042d309.m3u8",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "Delusion (2026) ภาพลวงตาย",
+      "info": "EP 6",
+      "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Delusion-2026-187x269.jpg",
+      "stations": [
+        {
+          "name": "ตอนที่ 1",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Delusion-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/5d6be38197fd57b745d1c625/5d6be38197fd57b745d1c625.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Delusion-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/9ef7c9a3358a62c78c45373d/9ef7c9a3358a62c78c45373d.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Delusion-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/ffdf0cb38260863fcb7b1569/ffdf0cb38260863fcb7b1569.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Delusion-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/829c3874f0d90fab3cff3b61/829c3874f0d90fab3cff3b61.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Delusion-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/45f77d79478cb93dbdabf28a/45f77d79478cb93dbdabf28a.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 6 END",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Delusion-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/b154fc8401246b17677f6a99/b154fc8401246b17677f6a99.m3u8",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "The Evil Lawyer (2026) ทนายปีศาจ",
+      "info": "EP 8",
+      "image": "https://www.serieday-z.com/wp-content/uploads/2026/06/The-Evil-Lawyer-2026-187x269.jpg",
+      "stations": [
+        {
+          "name": "ตอนที่ 1",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/06/The-Evil-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/c9a94f78c568f0c9c137d5b1/c9a94f78c568f0c9c137d5b1.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/06/The-Evil-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/1ed914adea1c0b0efdf2d7e3/1ed914adea1c0b0efdf2d7e3.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/06/The-Evil-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/c560f2f0ae3efa60dbead1e8/c560f2f0ae3efa60dbead1e8.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/06/The-Evil-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/b9403c1410a8cfddf37fedc4/b9403c1410a8cfddf37fedc4.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/06/The-Evil-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/b82e207ede12c1c0a83dbabe/b82e207ede12c1c0a83dbabe.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 6",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/06/The-Evil-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/c3047d98043a5fa995127498/c3047d98043a5fa995127498.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 7",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/06/The-Evil-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/2de2b27c3076bf6451df6c81/2de2b27c3076bf6451df6c81.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 8 END",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/06/The-Evil-Lawyer-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/c4edafb2a1180a9883c86c2a/c4edafb2a1180a9883c86c2a.m3u8",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "The Outlaws: Tigers Wrath (2026) สี่เสือแดนสยาม: โจรพันธุ์เสือ",
+      "info": "EP 6",
+      "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/The-Outlaws-Tigers-Wrath-2026-187x269.jpg",
+      "stations": [
+        {
+          "name": "ตอนที่ 1",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/The-Outlaws-Tigers-Wrath-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/5997fb1b39f5cc4b127d78a7/5997fb1b39f5cc4b127d78a7.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/The-Outlaws-Tigers-Wrath-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/39db0c9565e2bc094a563dec/39db0c9565e2bc094a563dec.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/The-Outlaws-Tigers-Wrath-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/3b7e8fe56309fddb009e407c/3b7e8fe56309fddb009e407c.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/The-Outlaws-Tigers-Wrath-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/150ee8ce8831c8aeb2af48bd/150ee8ce8831c8aeb2af48bd.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/The-Outlaws-Tigers-Wrath-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/b95cc892fc09b9ce7b486ddd/b95cc892fc09b9ce7b486ddd.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 6 END",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/10/The-Outlaws-Tigers-Wrath-2026-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/cc538f96ed639c7d5e375b98/cc538f96ed639c7d5e375b98.m3u8",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "The Rules (2026) กฎหลังเที่ยงคืน",
+      "info": "EP 8 END",
+      "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Rules-2026-%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%87%E0%B8%84%E0%B8%B7%E0%B8%99-300x450.jpg",
+      "stations": [
+        {
+          "name": "ตอนที่ 1",
+          "info": "พากย์ไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Rules-2026-%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%87%E0%B8%84%E0%B8%B7%E0%B8%99-300x450.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/31cf307d75a2fcbba8093e5a/31cf307d75a2fcbba8093e5a438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "พากย์ไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Rules-2026-%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%87%E0%B8%84%E0%B8%B7%E0%B8%99-300x450.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/0e097274b6d2817f8a6bcd2a/0e097274b6d2817f8a6bcd2a438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "พากย์ไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Rules-2026-%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%87%E0%B8%84%E0%B8%B7%E0%B8%99-300x450.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/2a3eb68b530ae5494ebcacab/2a3eb68b530ae5494ebcacab438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "พากย์ไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Rules-2026-%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%87%E0%B8%84%E0%B8%B7%E0%B8%99-300x450.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/3f128067130108024b887f30/3f128067130108024b887f30438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "พากย์ไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Rules-2026-%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%87%E0%B8%84%E0%B8%B7%E0%B8%99-300x450.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/4e016c6bd162d0ab828b6243/4e016c6bd162d0ab828b6243438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 6",
+          "info": "พากย์ไทย",
+          "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Rules-2026-%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%87%E0%B8%84%E0%B8%B7%E0%B8%99-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/595c12b9010e4daf827e34a7/595c12b9010e4daf827e34a7438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 7",
+          "info": "พากย์ไทย",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2026/10/The-Rules-2026-%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%87%E0%B8%84%E0%B8%B7%E0%B8%99-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/842f5b9a6a452155cf3cc34b/842f5b9a6a452155cf3cc34b438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        },
+        {
+          "name": "ตอนที่ 8 END",
+          "info": "พากย์ไทย",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2026/10/The-Rules-2026-%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%87%E0%B8%84%E0%B8%B7%E0%B8%99-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/4b4dceaf04f08f9962703064/4b4dceaf04f08f9962703064438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdc.com"
+        }
+      ]
+    },
+    {
+      "name": "The Scammer Games (2026) เกมส์โกงเกมส์",
+      "info": "EP 19",
+      "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/The-Scammer-Games-2026-เกมส์โกงเกมส์-187x269.jpg",
+      "stations": [
+        {
+          "name": "ตอนที่ 1",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/The-Scammer-Games-2026-เกมส์โกงเกมส์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/bcf092cc3b4f8a7a90f4de0a/bcf092cc3b4f8a7a90f4de0a.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 2",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/The-Scammer-Games-2026-เกมส์โกงเกมส์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/dc922000beb2211d19739f37/dc922000beb2211d19739f37.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 3",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/The-Scammer-Games-2026-เกมส์โกงเกมส์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/d313c9ae152d7f007c076fe6/d313c9ae152d7f007c076fe6.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 4",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/The-Scammer-Games-2026-เกมส์โกงเกมส์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/6d8ec2fa6baa00dffcdcd2c7/6d8ec2fa6baa00dffcdcd2c7.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 5",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/The-Scammer-Games-2026-เกมส์โกงเกมส์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/d089cf9ec66c541c2a3ef092/d089cf9ec66c541c2a3ef092.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 6",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/The-Scammer-Games-2026-เกมส์โกงเกมส์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/9b21f45001489390b6875fac/9b21f45001489390b6875fac.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 7",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/The-Scammer-Games-2026-เกมส์โกงเกมส์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/5d093c71361de607938fcf5d/5d093c71361de607938fcf5d.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 8",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/The-Scammer-Games-2026-เกมส์โกงเกมส์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/d9af9a5ce20aa92b990e7ff0/d9af9a5ce20aa92b990e7ff0.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 9",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/The-Scammer-Games-2026-เกมส์โกงเกมส์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/3d62ad2b7ce635682a8cfa82/3d62ad2b7ce635682a8cfa82.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 10",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/The-Scammer-Games-2026-เกมส์โกงเกมส์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/fce5edbe02bd944e13f777c9/fce5edbe02bd944e13f777c9.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 11",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/The-Scammer-Games-2026-เกมส์โกงเกมส์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/566cb45cce162e92ee03e487/566cb45cce162e92ee03e487.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 12",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/The-Scammer-Games-2026-เกมส์โกงเกมส์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/3e0bde01848fa20cbfb8c468/3e0bde01848fa20cbfb8c468.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 13",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/The-Scammer-Games-2026-เกมส์โกงเกมส์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/e57ddce7d03b51481afab42c/e57ddce7d03b51481afab42c.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 14",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/The-Scammer-Games-2026-เกมส์โกงเกมส์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/3d9c05b456ae608e6fde2f52/3d9c05b456ae608e6fde2f52.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 15",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/The-Scammer-Games-2026-เกมส์โกงเกมส์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/6b197d299f5caf52a29ee325/6b197d299f5caf52a29ee325.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 16",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/The-Scammer-Games-2026-เกมส์โกงเกมส์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/e154a3df9842ccbf124130ad/e154a3df9842ccbf124130ad.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 17",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/The-Scammer-Games-2026-เกมส์โกงเกมส์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/e5f29dafdd1f364d2ffb6ad2/e5f29dafdd1f364d2ffb6ad2.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 18",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/The-Scammer-Games-2026-เกมส์โกงเกมส์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/483355734ee897ddd6d561f2/483355734ee897ddd6d561f2.m3u8",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "ตอนที่ 19 END",
+          "info": "พากย์ไทย",
+          "image": "https://www.serieday-z.com/wp-content/uploads/2026/07/The-Scammer-Games-2026-เกมส์โกงเกมส์-187x269.jpg",
+          "url": "https://main.24playerhd.com/newplaylist/fcd6263b61be43092f86e95b/fcd6263b61be43092f86e95b.m3u8",
+          "playInNatPlayer": "true"
         }
       ]
     }
