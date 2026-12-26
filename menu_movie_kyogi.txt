@@ -5,7 +5,7 @@
   "groups": [
     {
       "name": "📂 หนังภาคต่อ",
-      "info": "68 เรื่อง (2 หน้า)",
+      "info": "69 เรื่อง (2 หน้า)",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG9xOkvAX3Cbqz1LVqFtRHzZlSCumq6twMZ7taG-qIaw&s=10",
       "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/movie_kyogi_sub1_menu.txt",
       "import": false
