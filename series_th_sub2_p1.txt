@@ -17,12 +17,13 @@
           "referer": "https://www.serie-day.com/"
         },
         {
-          "name": "เป็นต่อ 2024 Ep.33",
+          "name": "เป็นต่อ 2024 Ep.33 (Full Ep) | ตอน “ซวยแล้วเพื่อน” | 15 ส.ค. 67 | one31",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2024/01/Pentor-2024-207x300.jpg",
-          "url": "https://main.24playerhd.com/m3u8/2d7278ededc6a201cd1261b9/2d7278ededc6a201cd1261b9438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.serie-day.com/"
+          "url": "https://www.youtube.com/embed/M5G1iLXj2Ck?autoplay=1&playsinline=0",
+          "embed": "true",
+          "referer": "https://www.youtube.com/",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
         },
         {
           "name": "เป็นต่อ 2024 Ep.34 (Full Ep) | ตอน “ดิว ดรีม ดี” | 22 ส.ค. 67 | one31",
