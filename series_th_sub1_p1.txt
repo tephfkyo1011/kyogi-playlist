@@ -796,12 +796,13 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/61.0.3163.79 Safari/537.36 Maxthon/5.2.7.3000"
         },
         {
-          "name": "เป็นต่อ 2024 Ep.01",
+          "name": "เป็นต่อ 2024 Ep.01 (Full Ep) | ตอน “วาสนาผู้ใด” | 4 ม.ค. 67 | one31",
           "info": "พากย์ไทย",
           "image": "https://www.serie-day.com/wp-content/uploads/2024/01/Pentor-2024-207x300.jpg",
-          "url": "https://main.24playerhd.com/m3u8/0ab8f1a6be8cc902ae85577d/0ab8f1a6be8cc902ae85577d438.m3u8",
-          "playInNatPlayer": "true",
-          "referer": "https://www.serie-day.com/"
+          "url": "https://www.youtube.com/embed/JWOfTwCwnCo?autoplay=1&playsinline=0",
+          "embed": "true",
+          "referer": "https://www.youtube.com/",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Mobile/15E148 Safari/604.1"
         },
         {
           "name": "เป็นต่อ 2024 Ep.02",
