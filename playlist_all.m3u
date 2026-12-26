@@ -299,9 +299,9 @@ https://ok.ru/video/6372448012859
 #EXTVLCOPT:http-referrer=https://www.seriesday.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/61.0.3163.79 Safari/537.36 Maxthon/5.2.7.3000
 https://www.serie-day.com/pentor-2024/
-#EXTINF:-1 tvg-name="เป็นต่อ 2024 - เป็นต่อ 2024 Ep.01" tvg-logo="https://www.serie-day.com/wp-content/uploads/2024/01/Pentor-2024-207x300.jpg" group-title="🇹🇭 ซีรีส์ไทย - เป็นต่อ",เป็นต่อ 2024 - เป็นต่อ 2024 Ep.01
-#EXTVLCOPT:http-referrer=https://www.serie-day.com/
-https://main.24playerhd.com/m3u8/0ab8f1a6be8cc902ae85577d/0ab8f1a6be8cc902ae85577d438.m3u8
+#EXTINF:-1 tvg-name="เป็นต่อ 2024 - เป็นต่อ 2024 Ep.01 (Full Ep) | ตอน “วาสนาผู้ใด” | 4 ม.ค. 67 | one31 [พากย์ไทย]" tvg-logo="https://www.serie-day.com/wp-content/uploads/2024/01/Pentor-2024-207x300.jpg" group-title="🇹🇭 ซีรีส์ไทย - เป็นต่อ",เป็นต่อ 2024 - เป็นต่อ 2024 Ep.01 (Full Ep) | ตอน “วาสนาผู้ใด” | 4 ม.ค. 67 | one31 [พากย์ไทย]
+#EXTVLCOPT:http-referrer=https://www.youtube.com/
+https://www.youtube.com/watch?v=JWOfTwCwnCo
 #EXTINF:-1 tvg-name="เป็นต่อ 2024 - เป็นต่อ 2024 Ep.02" tvg-logo="https://www.serie-day.com/wp-content/uploads/2024/01/Pentor-2024-207x300.jpg" group-title="🇹🇭 ซีรีส์ไทย - เป็นต่อ",เป็นต่อ 2024 - เป็นต่อ 2024 Ep.02
 #EXTVLCOPT:http-referrer=https://www.serie-day.com/
 https://main.24playerhd.com/m3u8/4671f9370884af3253c6ec64/4671f9370884af3253c6ec64438.m3u8
