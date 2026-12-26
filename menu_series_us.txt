@@ -5,7 +5,7 @@
   "groups": [
     {
       "name": "📂 ปี 2026",
-      "info": "14 เรื่อง",
+      "info": "15 เรื่อง",
       "image": "https://www.serieday-z.com/wp-content/uploads/2026/09/Abyss-2026-เหวลึกไร้จุดจบ-187x269.jpg",
       "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/series_us_sub1_p1.txt",
       "import": false
