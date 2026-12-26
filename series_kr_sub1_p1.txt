@@ -4335,7 +4335,7 @@
     },
     {
       "name": "Tantara (2026) คนบันเทิงเริงฝัน",
-      "info": "EP 18",
+      "info": "EP 19",
       "image": "https://www.123-hdr.com/wp-content/uploads/2026/12/Tantara-2026-%E0%B8%84%E0%B8%99%E0%B8%9A%E0%B8%B1%E0%B8%99%E0%B9%80%E0%B8%97%E0%B8%B4%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B8%87%E0%B8%9D%E0%B8%B1%E0%B8%99-300x450.jpg",
       "stations": [
         {
@@ -4479,6 +4479,14 @@
           "info": "ซับไทย",
           "image": "https://www.123-hdr.com/wp-content/uploads/2026/12/Tantara-2026-%E0%B8%84%E0%B8%99%E0%B8%9A%E0%B8%B1%E0%B8%99%E0%B9%80%E0%B8%97%E0%B8%B4%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B8%87%E0%B8%9D%E0%B8%B1%E0%B8%99-300x450.jpg",
           "url": "https://main.24playerhd.com/m3u8/042d772d3a6456758cd08b98/042d772d3a6456758cd08b98438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdr.com/"
+        },
+        {
+          "name": "ตอนที่ 18",
+          "info": "ซับไทย",
+          "image": "https://www.123-hdr.com/wp-content/uploads/2026/12/Tantara-2026-%E0%B8%84%E0%B8%99%E0%B8%9A%E0%B8%B1%E0%B8%99%E0%B9%80%E0%B8%97%E0%B8%B4%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B8%87%E0%B8%9D%E0%B8%B1%E0%B8%99-300x450.jpg",
+          "url": "https://main.24playerhd.com/m3u8/7f51b7c13c92d81672075c44/7f51b7c13c92d81672075c44438.m3u8",
           "playInNatPlayer": "true",
           "referer": "https://www.123-hdr.com/"
         }
