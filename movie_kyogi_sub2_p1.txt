@@ -112,6 +112,13 @@
       "url": "https://main.24playerhd.com/m3u8/79e4a3b597a9b1b6c6ace294/79e4a3b597a9b1b6c6ace294438.m3u8",
       "playInNatPlayer": "true",
       "referer": "https://www.123-hdr.com/"
+    },
+    {
+      "name": "Avengers Endgame Encore (2026) [ซับไทย]",
+      "image": "https://www.123-hdr.com/wp-content/uploads/2026/11/Avengers-Endgame-Encore-2026-300x450.png",
+      "url": "https://main.24playerhd.com/m3u8/d88cec162c70198ad860311f/d88cec162c70198ad860311f438.m3u8",
+      "playInNatPlayer": "true",
+      "referer": "https://www.123-hdr.com/"
     }
   ]
 }
