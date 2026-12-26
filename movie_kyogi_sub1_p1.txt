@@ -6,14 +6,15 @@
     {
       "name": "28 Days Later 28 วันให้หลัง เชื้อเขมือบคน",
       "info": "EP 3",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNvD8xGroRmXNGQY7kxs3VHaLJO722-DoCH4RqsSpy1w&s=10",
+      "image": "https://www.123-hdr.com/wp-content/uploads/2020/01/28-Days-Later-2002-28-%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87-%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B9%80%E0%B8%82%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%9A%E0%B8%84%E0%B8%99-250x350.png",
       "stations": [
         {
-          "name": "28 Days Later 28 วันให้หลัง เชื้อเขมือบคน ภาค 1 (2002)",
+          "name": "28 Days Later (2002) 28 วันให้หลัง เชื้อเขมือบคน ภาค 1",
           "info": "พากย์ไทย",
-          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNvD8xGroRmXNGQY7kxs3VHaLJO722-DoCH4RqsSpy1w&s=10",
-          "url": "https://main.24playerhd.com/newplaylist/70827cbc9b08be34c5917b47/70827cbc9b08be34c5917b47.m3u8",
-          "playInNatPlayer": "true"
+          "image": "https://www.123-hdr.com/wp-content/uploads/2020/01/28-Days-Later-2002-28-%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87-%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B9%80%E0%B8%82%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%9A%E0%B8%84%E0%B8%99-250x350.png",
+          "url": "https://main.24playerhd.com/m3u8/70827cbc9b08be34c5917b47/70827cbc9b08be34c5917b47438.m3u8",
+          "playInNatPlayer": "true",
+          "referer": "https://www.123-hdr.com/"
         },
         {
           "name": "28 Weeks Later มหันตภัยเชื้อนรกถล่มเมือง ภาค 2 (2007)",
