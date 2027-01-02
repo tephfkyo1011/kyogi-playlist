@@ -12,7 +12,7 @@
     },
     {
       "name": "📄 ปี 2026 (หน้า 2)",
-      "info": "1 เรื่อง",
+      "info": "2 เรื่อง",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI24IEE0J2esWOus04A7uTXEYV-ZXta9vJWx15V-DKNw&s=10",
       "url": "https://raw.githubusercontent.com/tephfkyo1011/kyogi-playlist/main/series_kr_sub1_p2.txt",
       "import": false
